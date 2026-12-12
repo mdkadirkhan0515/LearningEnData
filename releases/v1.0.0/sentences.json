@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "dataVersion": "v1.0.0",
   "date": "2026-12-12",
-  "topic": "LearningEn Foundation Release",
+  "topic": "Daily Spoken English Sentences",
   "ttsPolicy": {
     "provider": "auto",
     "defaultEnglishLang": "en-US",
@@ -11,255 +11,55 @@
     "cacheAudio": true
   },
   "sentences": [
-    {
-      "sl": 1,
-      "en": "Good morning.",
-      "bn": "সুপ্রভাত।"
-    },
-    {
-      "sl": 2,
-      "en": "How are you today?",
-      "bn": "আজ আপনি কেমন আছেন?"
-    },
-    {
-      "sl": 3,
-      "en": "I am doing well, thank you.",
-      "bn": "আমি ভালো আছি, ধন্যবাদ।"
-    },
-    {
-      "sl": 4,
-      "en": "What is your name?",
-      "bn": "আপনার নাম কী?"
-    },
-    {
-      "sl": 5,
-      "en": "My name is Rahim.",
-      "bn": "আমার নাম রহিম।"
-    },
-    {
-      "sl": 6,
-      "en": "Where do you live?",
-      "bn": "আপনি কোথায় থাকেন?"
-    },
-    {
-      "sl": 7,
-      "en": "I live in Bangladesh.",
-      "bn": "আমি বাংলাদেশে থাকি।"
-    },
-    {
-      "sl": 8,
-      "en": "Could you help me, please?",
-      "bn": "আপনি কি দয়া করে আমাকে সাহায্য করবেন?"
-    },
-    {
-      "sl": 9,
-      "en": "Please speak a little slowly.",
-      "bn": "দয়া করে একটু ধীরে কথা বলুন।"
-    },
-    {
-      "sl": 10,
-      "en": "I understand what you mean.",
-      "bn": "আপনি কী বোঝাতে চাইছেন তা আমি বুঝতে পারছি।"
-    },
-    {
-      "sl": 11,
-      "en": "I do not know the answer.",
-      "bn": "আমি উত্তরটি জানি না।"
-    },
-    {
-      "sl": 12,
-      "en": "Let me think for a moment.",
-      "bn": "আমাকে একটু ভাবতে দিন।"
-    },
-    {
-      "sl": 13,
-      "en": "What time is it now?",
-      "bn": "এখন কয়টা বাজে?"
-    },
-    {
-      "sl": 14,
-      "en": "I will call you later.",
-      "bn": "আমি আপনাকে পরে ফোন করব।"
-    },
-    {
-      "sl": 15,
-      "en": "Please wait here for a minute.",
-      "bn": "দয়া করে এখানে এক মিনিট অপেক্ষা করুন।"
-    },
-    {
-      "sl": 16,
-      "en": "Where is the nearest bus stop?",
-      "bn": "নিকটতম বাসস্টপ কোথায়?"
-    },
-    {
-      "sl": 17,
-      "en": "How much does this cost?",
-      "bn": "এটার দাম কত?"
-    },
-    {
-      "sl": 18,
-      "en": "That sounds like a good idea.",
-      "bn": "এটা ভালো ধারণা মনে হচ্ছে।"
-    },
-    {
-      "sl": 19,
-      "en": "I am learning English every day.",
-      "bn": "আমি প্রতিদিন ইংরেজি শিখছি।"
-    },
-    {
-      "sl": 20,
-      "en": "Practice makes progress.",
-      "bn": "অনুশীলন করলে উন্নতি হয়।"
-    },
-    {
-      "sl": 21,
-      "en": "Could you repeat the question?",
-      "bn": "আপনি কি প্রশ্নটি আবার বলবেন?"
-    },
-    {
-      "sl": 22,
-      "en": "I agree with your opinion.",
-      "bn": "আমি আপনার মতের সঙ্গে একমত।"
-    },
-    {
-      "sl": 23,
-      "en": "I have finished my homework.",
-      "bn": "আমি আমার বাড়ির কাজ শেষ করেছি।"
-    },
-    {
-      "sl": 24,
-      "en": "The weather is pleasant today.",
-      "bn": "আজ আবহাওয়া মনোরম।"
-    },
-    {
-      "sl": 25,
-      "en": "Please turn off the light.",
-      "bn": "দয়া করে বাতিটি বন্ধ করুন।"
-    },
-    {
-      "sl": 26,
-      "en": "Keep your books on the table.",
-      "bn": "তোমার বইগুলো টেবিলের ওপর রাখো।"
-    },
-    {
-      "sl": 27,
-      "en": "We are going to the market.",
-      "bn": "আমরা বাজারে যাচ্ছি।"
-    },
-    {
-      "sl": 28,
-      "en": "She is reading a useful book.",
-      "bn": "সে একটি উপকারী বই পড়ছে।"
-    },
-    {
-      "sl": 29,
-      "en": "They arrived early this morning.",
-      "bn": "তারা আজ সকালে তাড়াতাড়ি পৌঁছেছে।"
-    },
-    {
-      "sl": 30,
-      "en": "I would like a glass of water.",
-      "bn": "আমি এক গ্লাস পানি চাই।"
-    },
-    {
-      "sl": 31,
-      "en": "Do you have any questions?",
-      "bn": "আপনার কি কোনো প্রশ্ন আছে?"
-    },
-    {
-      "sl": 32,
-      "en": "The meeting starts at ten.",
-      "bn": "সভাটি দশটায় শুরু হবে।"
-    },
-    {
-      "sl": 33,
-      "en": "I need some time to prepare.",
-      "bn": "প্রস্তুতি নেওয়ার জন্য আমার কিছু সময় দরকার।"
-    },
-    {
-      "sl": 34,
-      "en": "Please write your answer clearly.",
-      "bn": "দয়া করে আপনার উত্তরটি পরিষ্কারভাবে লিখুন।"
-    },
-    {
-      "sl": 35,
-      "en": "This road leads to the station.",
-      "bn": "এই রাস্তা স্টেশনের দিকে গেছে।"
-    },
-    {
-      "sl": 36,
-      "en": "My family supports my studies.",
-      "bn": "আমার পরিবার আমার পড়াশোনায় সহায়তা করে।"
-    },
-    {
-      "sl": 37,
-      "en": "We should respect other people.",
-      "bn": "আমাদের অন্য মানুষকে সম্মান করা উচিত।"
-    },
-    {
-      "sl": 38,
-      "en": "The train is running late.",
-      "bn": "ট্রেনটি দেরিতে চলছে।"
-    },
-    {
-      "sl": 39,
-      "en": "I forgot to bring my notebook.",
-      "bn": "আমি আমার খাতা আনতে ভুলে গেছি।"
-    },
-    {
-      "sl": 40,
-      "en": "Can I borrow your pen?",
-      "bn": "আমি কি আপনার কলমটি ধার নিতে পারি?"
-    },
-    {
-      "sl": 41,
-      "en": "Please check the spelling again.",
-      "bn": "দয়া করে বানানটি আবার পরীক্ষা করুন।"
-    },
-    {
-      "sl": 42,
-      "en": "The children are playing outside.",
-      "bn": "শিশুরা বাইরে খেলছে।"
-    },
-    {
-      "sl": 43,
-      "en": "Honesty is an important quality.",
-      "bn": "সততা একটি গুরুত্বপূর্ণ গুণ।"
-    },
-    {
-      "sl": 44,
-      "en": "I usually wake up early.",
-      "bn": "আমি সাধারণত ভোরে ঘুম থেকে উঠি।"
-    },
-    {
-      "sl": 45,
-      "en": "We have enough food for everyone.",
-      "bn": "সবার জন্য আমাদের যথেষ্ট খাবার আছে।"
-    },
-    {
-      "sl": 46,
-      "en": "The shop closes at night.",
-      "bn": "দোকানটি রাতে বন্ধ হয়।"
-    },
-    {
-      "sl": 47,
-      "en": "I am happy to meet you.",
-      "bn": "আপনার সঙ্গে দেখা হয়ে আমি আনন্দিত।"
-    },
-    {
-      "sl": 48,
-      "en": "Please keep the room clean.",
-      "bn": "দয়া করে ঘরটি পরিষ্কার রাখুন।"
-    },
-    {
-      "sl": 49,
-      "en": "Success comes through regular effort.",
-      "bn": "নিয়মিত প্রচেষ্টার মাধ্যমে সাফল্য আসে।"
-    },
-    {
-      "sl": 50,
-      "en": "See you again tomorrow.",
-      "bn": "আগামীকাল আবার দেখা হবে।"
-    }
+    {"sl": 1, "en": "How are you?", "ipa": "/haʊ ɑːr juː/", "bn": "তুমি কেমন আছো?", "bnIpa": "/t̪umi kæmon atʃʰo/", "tts": {"en": {"lang": "en-US", "text": "How are you?"}, "bn": {"lang": "bn-BD", "text": "তুমি কেমন আছো?"}}},
+    {"sl": 2, "en": "I am fine, thank you.", "ipa": "/aɪ æm faɪn θæŋk juː/", "bn": "আমি ভালো আছি, ধন্যবাদ।", "bnIpa": "/ami bʰalo atʃʰi d̪ʰonːobad̪/", "tts": {"en": {"lang": "en-US", "text": "I am fine, thank you."}, "bn": {"lang": "bn-BD", "text": "আমি ভালো আছি, ধন্যবাদ।"}}},
+    {"sl": 3, "en": "What is your name?", "ipa": "/wɒt ɪz jɔːr neɪm/", "bn": "তোমার নাম কী?", "bnIpa": "/t̪omar nam ki/", "tts": {"en": {"lang": "en-US", "text": "What is your name?"}, "bn": {"lang": "bn-BD", "text": "তোমার নাম কী?"}}},
+    {"sl": 4, "en": "Nice to meet you.", "ipa": "/naɪs tuː miːt juː/", "bn": "তোমার সাথে দেখা হয়ে ভালো লাগলো।", "bnIpa": "/t̪omar ʃat̪ʰe d̪ækʰa ɦoe̯e bʰalo laɡlo/", "tts": {"en": {"lang": "en-US", "text": "Nice to meet you."}, "bn": {"lang": "bn-BD", "text": "তোমার সাথে দেখা হয়ে ভালো লাগলো।"}}},
+    {"sl": 5, "en": "Where are you from?", "ipa": "/weər ɑːr juː frɒm/", "bn": "তুমি কোথা থেকে এসেছো?", "bnIpa": "/t̪umi kot̪ʰa t̪ʰeke eʃetʃʰo/", "tts": {"en": {"lang": "en-US", "text": "Where are you from?"}, "bn": {"lang": "bn-BD", "text": "তুমি কোথা থেকে এসেছো?"}}},
+    {"sl": 6, "en": "Please help me.", "ipa": "/pliːz help miː/", "bn": "দয়া করে আমাকে সাহায্য করুন।", "bnIpa": "/d̪ɔe̯a kɔre amake ʃaɦadʒːo korun/", "tts": {"en": {"lang": "en-US", "text": "Please help me."}, "bn": {"lang": "bn-BD", "text": "দয়া করে আমাকে সাহায্য করুন।"}}},
+    {"sl": 7, "en": "Excuse me, what time is it?", "ipa": "/ɪkˈskjuːz miː wɒt taɪm ɪz ɪt/", "bn": "মাফ করবেন, এখন কয়টা বাজে?", "bnIpa": "/mapʰ korben ækʰon kɔe̯ʈa badʒe/", "tts": {"en": {"lang": "en-US", "text": "Excuse me, what time is it?"}, "bn": {"lang": "bn-BD", "text": "মাফ করবেন, এখন কয়টা বাজে?"}}},
+    {"sl": 8, "en": "I do not understand.", "ipa": "/aɪ duː nɒt ˌʌndərˈstænd/", "bn": "আমি বুঝতে পারছি না।", "bnIpa": "/ami budʒʰt̪e partʃʰi na/", "tts": {"en": {"lang": "en-US", "text": "I do not understand."}, "bn": {"lang": "bn-BD", "text": "আমি বুঝতে পারছি না।"}}},
+    {"sl": 9, "en": "Could you speak slowly?", "ipa": "/kʊd juː spiːk ˈsləʊli/", "bn": "আপনি কি একটু ধীরে কথা বলবেন?", "bnIpa": "/apni ki ekʈu d̪ʰire kɔt̪ʰa bolben/", "tts": {"en": {"lang": "en-US", "text": "Could you speak slowly?"}, "bn": {"lang": "bn-BD", "text": "আপনি কি একটু ধীরে কথা বলবেন?"}}},
+    {"sl": 10, "en": "I am learning English.", "ipa": "/aɪ æm ˈlɜːrnɪŋ ˈɪŋɡlɪʃ/", "bn": "আমি ইংরেজি শিখছি।", "bnIpa": "/ami iŋredʒi ʃikʰtʃʰi/", "tts": {"en": {"lang": "en-US", "text": "I am learning English."}, "bn": {"lang": "bn-BD", "text": "আমি ইংরেজি শিখছি।"}}},
+    {"sl": 11, "en": "Where is the nearest station?", "ipa": "/weər ɪz ðə ˈnɪərɪst ˈsteɪʃn/", "bn": "সবচেয়ে কাছের স্টেশনটি কোথায়?", "bnIpa": "/ʃɔbtʃee̯e katʃʰer sʈeʃonʈi kot̪ʰai̯/", "tts": {"en": {"lang": "en-US", "text": "Where is the nearest station?"}, "bn": {"lang": "bn-BD", "text": "সবচেয়ে কাছের স্টেশনটি কোথায়?"}}},
+    {"sl": 12, "en": "How much does this cost?", "ipa": "/haʊ mʌtʃ dʌz ðɪs kɒst/", "bn": "এটার দাম কত?", "bnIpa": "/eʈar d̪am kɔt̪o/", "tts": {"en": {"lang": "en-US", "text": "How much does this cost?"}, "bn": {"lang": "bn-BD", "text": "এটার দাম কত?"}}},
+    {"sl": 13, "en": "I am very hungry.", "ipa": "/aɪ æm ˈveri ˈhʌŋɡri/", "bn": "আমার খুব খিদে পেয়েছে।", "bnIpa": "/amar kʰub kʰid̪e pee̯etʃʰe/", "tts": {"en": {"lang": "en-US", "text": "I am very hungry."}, "bn": {"lang": "bn-BD", "text": "আমার খুব খিদে পেয়েছে।"}}},
+    {"sl": 14, "en": "Give me a glass of water.", "ipa": "/ɡɪv miː ə ɡlɑːs əv ˈwɔːtər/", "bn": "আমাকে এক গ্লাস পানি দিন।", "bnIpa": "/amake æk ɡlas pani d̪in/", "tts": {"en": {"lang": "en-US", "text": "Give me a glass of water."}, "bn": {"lang": "bn-BD", "text": "আমাকে এক গ্লাস পানি দিন।"}}},
+    {"sl": 15, "en": "Have a safe journey.", "ipa": "/hæv ə seɪf ˈdʒɜːrni/", "bn": "তোমার যাত্রা নিরাপদ হোক।", "bnIpa": "/t̪omar dʒat̪ra nirapɔd̪ ɦok/", "tts": {"en": {"lang": "en-US", "text": "Have a safe journey."}, "bn": {"lang": "bn-BD", "text": "তোমার যাত্রা নিরাপদ হোক।"}}},
+    {"sl": 16, "en": "I am sorry for being late.", "ipa": "/aɪ æm ˈsɒri fɔːr ˈbiːɪŋ leɪt/", "bn": "দেরি হওয়ার জন্য আমি দুঃখিত।", "bnIpa": "/d̪eri ɦɔo̯ar dʒonːo ami d̪ukʰːit̪o/", "tts": {"en": {"lang": "en-US", "text": "I am sorry for being late."}, "bn": {"lang": "bn-BD", "text": "দেরি হওয়ার জন্য আমি দুঃখিত।"}}},
+    {"sl": 17, "en": "It does not matter.", "ipa": "/ɪt dʌz nɒt ˈmætər/", "bn": "এতে কিছু যায় আসে না।", "bnIpa": "/et̪e kitʃʰu dʒai̯ aʃe na/", "tts": {"en": {"lang": "en-US", "text": "It does not matter."}, "bn": {"lang": "bn-BD", "text": "এতে কিছু যায় আসে না।"}}},
+    {"sl": 18, "en": "What do you do?", "ipa": "/wɒt duː juː duː/", "bn": "আপনি কী করেন?", "bnIpa": "/apni ki kɔren/", "tts": {"en": {"lang": "en-US", "text": "What do you do?"}, "bn": {"lang": "bn-BD", "text": "আপনি কী করেন?"}}},
+    {"sl": 19, "en": "I work as a teacher.", "ipa": "/aɪ wɜːrk æz ə ˈtiːtʃər/", "bn": "আমি একজন শিক্ষক হিসেবে কাজ করি।", "bnIpa": "/ami ækdʒon ʃikʰːok ɦiʃebe kadʒ kori/", "tts": {"en": {"lang": "en-US", "text": "I work as a teacher."}, "bn": {"lang": "bn-BD", "text": "আমি একজন শিক্ষক হিসেবে কাজ করি।"}}},
+    {"sl": 20, "en": "See you tomorrow.", "ipa": "/siː juː təˈmɒrəʊ/", "bn": "আগামীকাল দেখা হবে।", "bnIpa": "/aɡamikal d̪ækʰa ɦɔbe/", "tts": {"en": {"lang": "en-US", "text": "See you tomorrow."}, "bn": {"lang": "bn-BD", "text": "আগামীকাল দেখা হবে।"}}},
+    {"sl": 21, "en": "Take care of yourself.", "ipa": "/teɪk keər əv jɔːrˈself/", "bn": "নিজের যত্ন নিও।", "bnIpa": "/nidʒer dʒɔt̪no nio/", "tts": {"en": {"lang": "en-US", "text": "Take care of yourself."}, "bn": {"lang": "bn-BD", "text": "নিজের যত্ন নিও।"}}},
+    {"sl": 22, "en": "Today is a sunny day.", "ipa": "/təˈdeɪ ɪz ə ˈsʌni deɪ/", "bn": "আজ একটি রৌদ্রোজ্জ্বল দিন।", "bnIpa": "/adʒ ækʈi roud̪rodʒːɔl d̪in/", "tts": {"en": {"lang": "en-US", "text": "Today is a sunny day."}, "bn": {"lang": "bn-BD", "text": "আজ একটি রৌদ্রোজ্জ্বল দিন।"}}},
+    {"sl": 23, "en": "It is raining outside.", "ipa": "/ɪt ɪz ˈreɪnɪŋ ˌaʊtˈsaɪd/", "bn": "বাইরে বৃষ্টি হচ্ছে।", "bnIpa": "/baire briʃʈi ɦotʃʰːe/", "tts": {"en": {"lang": "en-US", "text": "It is raining outside."}, "bn": {"lang": "bn-BD", "text": "বাইরে বৃষ্টি হচ্ছে।"}}},
+    {"sl": 24, "en": "Close the door please.", "ipa": "/kləʊz ðə dɔːr pliːz/", "bn": "দয়া করে দরজাটি বন্ধ করুন।", "bnIpa": "/d̪ɔe̯a kɔre d̪ɔrdʒaʈi bɔnd̪ʰo korun/", "tts": {"en": {"lang": "en-US", "text": "Close the door please."}, "bn": {"lang": "bn-BD", "text": "দয়া করে দরজাটি বন্ধ করুন।"}}},
+    {"sl": 25, "en": "Open the window.", "ipa": "/ˈəʊpən ðə ˈwɪndəʊ/", "bn": "জানালাটি খোলো।", "bnIpa": "/dʒanalaʈi kʰolo/", "tts": {"en": {"lang": "en-US", "text": "Open the window."}, "bn": {"lang": "bn-BD", "text": "জানালাটি খোলো।"}}},
+    {"sl": 26, "en": "I wake up early in the morning.", "ipa": "/aɪ weɪk ʌp ˈɜːrli ɪn ðə ˈmɔːrnɪŋ/", "bn": "আমি খুব সকালে ঘুম থেকে উঠি।", "bnIpa": "/ami kʰub ʃɔkale ɡʰum t̪ʰeke uʈʰi/", "tts": {"en": {"lang": "en-US", "text": "I wake up early in the morning."}, "bn": {"lang": "bn-BD", "text": "আমি খুব সকালে ঘুম থেকে উঠি।"}}},
+    {"sl": 27, "en": "Do you need any help?", "ipa": "/duː juː niːd ˈeni help/", "bn": "আপনার কি কোনো সাহায্য প্রয়োজন?", "bnIpa": "/apnar ki kono ʃaɦadʒːo proe̯odʒon/", "tts": {"en": {"lang": "en-US", "text": "Do you need any help?"}, "bn": {"lang": "bn-BD", "text": "আপনার কি কোনো সাহায্য প্রয়োজন?"}}},
+    {"sl": 28, "en": "That is a great idea.", "ipa": "/ðæt ɪz ə ɡreɪt aɪˈdɪə/", "bn": "এটি একটি দারুণ বুদ্ধি।", "bnIpa": "/eʈi ækʈi d̪arun bud̪ːʰi/", "tts": {"en": {"lang": "en-US", "text": "That is a great idea."}, "bn": {"lang": "bn-BD", "text": "এটি একটি দারুণ বুদ্ধি।"}}},
+    {"sl": 29, "en": "I agree with you.", "ipa": "/aɪ əˈɡriː wɪð juː/", "bn": "আমি তোমার সাথে একমত।", "bnIpa": "/ami t̪omar ʃat̪ʰe ækmɔt̪/", "tts": {"en": {"lang": "en-US", "text": "I agree with you."}, "bn": {"lang": "bn-BD", "text": "আমি তোমার সাথে একমত।"}}},
+    {"sl": 30, "en": "Please wait a moment.", "ipa": "/pliːz weɪt ə ˈməʊmənt/", "bn": "দয়া করে একটু অপেক্ষা করুন।", "bnIpa": "/d̪ɔe̯a kɔre ekʈu ɔpekʰːa korun/", "tts": {"en": {"lang": "en-US", "text": "Please wait a moment."}, "bn": {"lang": "bn-BD", "text": "দয়া করে একটু অপেক্ষা করুন।"}}},
+    {"sl": 31, "en": "I am feeling tired today.", "ipa": "/aɪ æm ˈfiːlɪŋ ˈtaɪərd təˈdeɪ/", "bn": "আমি আজ ক্লান্ত বোধ করছি।", "bnIpa": "/ami adʒ klant̪o bod̪ʰ kortʃʰi/", "tts": {"en": {"lang": "en-US", "text": "I am feeling tired today."}, "bn": {"lang": "bn-BD", "text": "আমি আজ ক্লান্ত বোধ করছি।"}}},
+    {"sl": 32, "en": "Call me when you reach home.", "ipa": "/kɔːl miː wen juː riːtʃ həʊm/", "bn": "বাড়ি পৌঁছে আমাকে ফোন করো।", "bnIpa": "/baɽi põutʃʰe amake pʰon kɔro/", "tts": {"en": {"lang": "en-US", "text": "Call me when you reach home."}, "bn": {"lang": "bn-BD", "text": "বাড়ি পৌঁছে আমাকে ফোন করো।"}}},
+    {"sl": 33, "en": "What is your phone number?", "ipa": "/wɒt ɪz jɔːr fəʊn ˈnʌmbər/", "bn": "তোমার ফোন নম্বর কত?", "bnIpa": "/t̪omar pʰon nɔmbor kɔt̪o/", "tts": {"en": {"lang": "en-US", "text": "What is your phone number?"}, "bn": {"lang": "bn-BD", "text": "তোমার ফোন নম্বর কত?"}}},
+    {"sl": 34, "en": "I will try my best.", "ipa": "/aɪ wɪl traɪ maɪ best/", "bn": "আমি আমার সর্বোচ্চ চেষ্টা করবো।", "bnIpa": "/ami amar ʃɔrbotʃːo tʃeʃʈa korbo/", "tts": {"en": {"lang": "en-US", "text": "I will try my best."}, "bn": {"lang": "bn-BD", "text": "আমি আমার সর্বোচ্চ চেষ্টা করবো।"}}},
+    {"sl": 35, "en": "Never give up hope.", "ipa": "/ˈnevər ɡɪv ʌp həʊp/", "bn": "কখনো আশা ছেড়ো না।", "bnIpa": "/kɔkʰono aʃa tʃʰeɽo na/", "tts": {"en": {"lang": "en-US", "text": "Never give up hope."}, "bn": {"lang": "bn-BD", "text": "কখনো আশা ছেড়ো না।"}}},
+    {"sl": 36, "en": "Honesty is the best policy.", "ipa": "/ˈɒnɪsti ɪz ðə best ˈpɒləsi/", "bn": "সততাই সর্বোৎকৃষ্ট পন্থা।", "bnIpa": "/ʃɔt̪ot̪ai ʃɔrbot̪kriʃʈo pɔnt̪ʰa/", "tts": {"en": {"lang": "en-US", "text": "Honesty is the best policy."}, "bn": {"lang": "bn-BD", "text": "সততাই সর্বোৎকৃষ্ট পন্থা।"}}},
+    {"sl": 37, "en": "Knowledge is power.", "ipa": "/ˈnɒlɪdʒ ɪz ˈpaʊər/", "bn": "জ্ঞানই শক্তি।", "bnIpa": "/ɡæ̃ni ʃokt̪i/", "tts": {"en": {"lang": "en-US", "text": "Knowledge is power."}, "bn": {"lang": "bn-BD", "text": "জ্ঞানই শক্তি।"}}},
+    {"sl": 38, "en": "Time and tide wait for none.", "ipa": "/taɪm ænd taɪd weɪt fɔːr nʌn/", "bn": "সময় ও নদীর স্রোত কারো জন্য অপেক্ষা করে না।", "bnIpa": "/ʃɔmoi̯ o nod̪ir srot̪ karo dʒonːo ɔpekʰːa kɔre na/", "tts": {"en": {"lang": "en-US", "text": "Time and tide wait for none."}, "bn": {"lang": "bn-BD", "text": "সময় ও নদীর স্রোত কারো জন্য অপেক্ষা করে না।"}}},
+    {"sl": 39, "en": "Where did you put my keys?", "ipa": "/weər dɪd juː pʊt maɪ kiːz/", "bn": "তুমি আমার চাবিগুলো কোথায় রেখেছো?", "bnIpa": "/t̪umi amar tʃabiɡulo kot̪ʰai̯ rekʰetʃʰo/", "tts": {"en": {"lang": "en-US", "text": "Where did you put my keys?"}, "bn": {"lang": "bn-BD", "text": "তুমি আমার চাবিগুলো কোথায় রেখেছো?"}}},
+    {"sl": 40, "en": "I forgot to bring my umbrella.", "ipa": "/aɪ fərˈɡɒt tuː brɪŋ maɪ ʌmˈbrelə/", "bn": "আমি আমার ছাতা আনতে ভুলে গেছি।", "bnIpa": "/ami amar tʃʰat̪a ant̪e bʰule ɡetʃʰi/", "tts": {"en": {"lang": "en-US", "text": "I forgot to bring my umbrella."}, "bn": {"lang": "bn-BD", "text": "আমি আমার ছাতা আনতে ভুলে গেছি।"}}},
+    {"sl": 41, "en": "Turn off the lights before sleeping.", "ipa": "/tɜːrn ɒf ðə laɪts bɪˈfɔːr ˈsliːpɪŋ/", "bn": "ঘুমানোর আগে বাতি নিভিয়ে দাও।", "bnIpa": "/ɡʰumanor aɡe bat̪i nibʰie̯e d̪ao/", "tts": {"en": {"lang": "en-US", "text": "Turn off the lights before sleeping."}, "bn": {"lang": "bn-BD", "text": "ঘুমানোর আগে বাতি নিভিয়ে দাও।"}}},
+    {"sl": 42, "en": "She speaks English fluently.", "ipa": "/ʃiː spiːks ˈɪŋɡlɪʃ ˈfluːəntli/", "bn": "সে সাবলীলভাবে ইংরেজি বলে।", "bnIpa": "/ʃe ʃabolilbʰabe iŋredʒi bɔle/", "tts": {"en": {"lang": "en-US", "text": "She speaks English fluently."}, "bn": {"lang": "bn-BD", "text": "সে সাবলীলভাবে ইংরেজি বলে।"}}},
+    {"sl": 43, "en": "We should respect our elders.", "ipa": "/wiː ʃʊd rɪˈspekt aʊər ˈeldərz/", "bn": "আমাদের বড়দের সম্মান করা উচিত।", "bnIpa": "/amad̪er bɔɽod̪er ʃɔmːan kɔra utʃit̪/", "tts": {"en": {"lang": "en-US", "text": "We should respect our elders."}, "bn": {"lang": "bn-BD", "text": "আমাদের বড়দের সম্মান করা উচিত।"}}},
+    {"sl": 44, "en": "Keep your surroundings clean.", "ipa": "/kiːp jɔːr səˈraʊndɪŋz kliːn/", "bn": "তোমার চারপাশ পরিষ্কার রাখো।", "bnIpa": "/t̪omar tʃarpaʃ poriʃkar rakʰo/", "tts": {"en": {"lang": "en-US", "text": "Keep your surroundings clean."}, "bn": {"lang": "bn-BD", "text": "তোমার চারপাশ পরিষ্কার রাখো।"}}},
+    {"sl": 45, "en": "Health is wealth.", "ipa": "/helθ ɪz welθ/", "bn": "স্বাস্থ্যই সম্পদ।", "bnIpa": "/ʃast̪ʰoi ʃɔmpɔd̪/", "tts": {"en": {"lang": "en-US", "text": "Health is wealth."}, "bn": {"lang": "bn-BD", "text": "স্বাস্থ্যই সম্পদ।"}}},
+    {"sl": 46, "en": "Can you repeat that please?", "ipa": "/kæn juː rɪˈpiːt ðæt pliːz/", "bn": "আপনি কি দয়া করে কথাটি আবার বলবেন?", "bnIpa": "/apni ki d̪ɔe̯a kɔre kɔt̪ʰaʈi abar bolben/", "tts": {"en": {"lang": "en-US", "text": "Can you repeat that please?"}, "bn": {"lang": "bn-BD", "text": "আপনি কি দয়া করে কথাটি আবার বলবেন?"}}},
+    {"sl": 47, "en": "Congratulations on your success!", "ipa": "/kənˌɡrætʃʊˈleɪʃnz ɒn jɔːr səkˈses/", "bn": "তোমার সাফল্যের জন্য অভিনন্দন!", "bnIpa": "/t̪omar ʃapʰolːer dʒonːo obʰinɔnd̪on/", "tts": {"en": {"lang": "en-US", "text": "Congratulations on your success!"}, "bn": {"lang": "bn-BD", "text": "তোমার সাফল্যের জন্য অভিনন্দন!"}}},
+    {"sl": 48, "en": "I love reading books.", "ipa": "/aɪ lʌv ˈriːdɪŋ bʊks/", "bn": "আমি বই পড়তে ভালোবাসি।", "bnIpa": "/ami boi poɽt̪e bʰalobaʃi/", "tts": {"en": {"lang": "en-US", "text": "I love reading books."}, "bn": {"lang": "bn-BD", "text": "আমি বই পড়তে ভালোবাসি।"}}},
+    {"sl": 49, "en": "Everything will be alright.", "ipa": "/ˈevriθɪŋ wɪl biː ɔːlˈraɪt/", "bn": "সবকিছু ঠিক হয়ে যাবে।", "bnIpa": "/ʃɔbkitʃʰu ʈʰik ɦoe̯e dʒabe/", "tts": {"en": {"lang": "en-US", "text": "Everything will be alright."}, "bn": {"lang": "bn-BD", "text": "সবকিছু ঠিক হয়ে যাবে।"}}},
+    {"sl": 50, "en": "Thank you very much for your time.", "ipa": "/θæŋk juː ˈveri mʌtʃ fɔːr jɔːr taɪm/", "bn": "আপনার মূল্যবান সময়ের জন্য অনেক ধন্যবাদ।", "bnIpa": "/apnar mulːoban ʃɔmoe̯er dʒonːo ɔnek d̪ʰonːobad̪/", "tts": {"en": {"lang": "en-US", "text": "Thank you very much for your time."}, "bn": {"lang": "bn-BD", "text": "আপনার মূল্যবান সময়ের জন্য অনেক ধন্যবাদ।"}}}
   ]
 }
