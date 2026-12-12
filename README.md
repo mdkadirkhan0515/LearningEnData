@@ -1,14 +1,11 @@
-# LearningEn Data Package — v1.0.1
+# LearningEn GitHub Data — v1.0.0
 
-Second sequential release for LearningEn.
-- Schema: 1.0.0
-- Data version: v1.0.1
-- Categories: 10
-- Items: 50 per category (500 total)
+First immutable sequential release.
 
-## GitHub publishing
-Upload `manifest.json` to the repository root and upload the `releases/v1.0.1/` folder.
-Keep the existing `releases/v1.0.0/` folder unchanged. This manifest retains both release entries and points `files` to v1.0.1.
+- `manifest.json` is the permanent manifest.
+- `releases/v1.0.0/` contains all 10 category JSON files.
+- `deliveryMode` is `sequential`; `updateIntervalHours` is 24.
+- A fresh install starts from the first entry in `releases` (v1.0.0).
+- Keep previous release folders unchanged; append future releases to the end of the manifest `releases` array.
 
-Raw manifest:
-https://raw.githubusercontent.com/mdkadirkhan0515/LearningEnData/main/manifest.json
+Each category JSON contains `schemaVersion`, `dataVersion`, `date`, `topic`, `ttsPolicy`, and a category-named array with exactly 50 rows.

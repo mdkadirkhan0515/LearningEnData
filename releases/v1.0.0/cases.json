@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "dataVersion": "v1.0.0",
   "date": "2026-12-12",
-  "topic": "Cases",
+  "topic": "LearningEn Foundation Release",
   "ttsPolicy": {
     "provider": "auto",
     "defaultEnglishLang": "en-US",
@@ -16,1250 +16,350 @@
       "nominative": "I",
       "objective": "me",
       "possessive": "my",
-      "bn": "আমি / আমাকে / আমার",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "I"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "me"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "my"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমি / আমাকে / আমার"
-        }
-      }
+      "bn": "আমি / আমাকে / আমার"
     },
     {
       "sl": 2,
       "nominative": "we",
       "objective": "us",
       "possessive": "our",
-      "bn": "আমরা / আমাদেরকে / আমাদের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "we"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "us"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "our"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমরা / আমাদেরকে / আমাদের"
-        }
-      }
+      "bn": "আমরা / আমাদের / আমাদের"
     },
     {
       "sl": 3,
       "nominative": "you",
       "objective": "you",
       "possessive": "your",
-      "bn": "তুমি / তোমাকে / তোমার",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "you"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "you"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "your"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "তুমি / তোমাকে / তোমার"
-        }
-      }
+      "bn": "তুমি বা আপনি / তোমাকে বা আপনাকে / তোমার বা আপনার"
     },
     {
       "sl": 4,
       "nominative": "he",
       "objective": "him",
       "possessive": "his",
-      "bn": "সে / তাকে / তার",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "he"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "him"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "his"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "সে / তাকে / তার"
-        }
-      }
+      "bn": "সে / তাকে / তার"
     },
     {
       "sl": 5,
       "nominative": "she",
       "objective": "her",
       "possessive": "her",
-      "bn": "সে / তাকে / তার",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "she"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "her"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "her"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "সে / তাকে / তার"
-        }
-      }
+      "bn": "সে / তাকে / তার"
     },
     {
       "sl": 6,
       "nominative": "they",
       "objective": "them",
       "possessive": "their",
-      "bn": "তারা / তাদেরকে / তাদের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "they"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "them"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "their"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "তারা / তাদেরকে / তাদের"
-        }
-      }
+      "bn": "তারা / তাদের / তাদের"
     },
     {
       "sl": 7,
       "nominative": "it",
       "objective": "it",
       "possessive": "its",
-      "bn": "এটি / এটিকে / এর",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "it"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "it"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "its"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "এটি / এটিকে / এর"
-        }
-      }
+      "bn": "এটি / এটিকে / এর"
     },
     {
       "sl": 8,
       "nominative": "who",
       "objective": "whom",
       "possessive": "whose",
-      "bn": "কে / কাকে / কার",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "who"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "whom"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "whose"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "কে / কাকে / কার"
-        }
-      }
+      "bn": "কে / কাকে / কার"
     },
     {
       "sl": 9,
       "nominative": "someone",
       "objective": "someone",
       "possessive": "someone's",
-      "bn": "কেউ / কাউকে / কারও",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "someone"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "someone"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "someone's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "কেউ / কাউকে / কারও"
-        }
-      }
+      "bn": "কেউ / কাউকে / কারও"
     },
     {
       "sl": 10,
       "nominative": "everyone",
       "objective": "everyone",
       "possessive": "everyone's",
-      "bn": "সবাই / সবাইকে / সবার",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "everyone"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "everyone"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "everyone's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "সবাই / সবাইকে / সবার"
-        }
-      }
+      "bn": "সবাই / সবাইকে / সবার"
     },
     {
       "sl": 11,
       "nominative": "anyone",
       "objective": "anyone",
       "possessive": "anyone's",
-      "bn": "যে কেউ / যে কাউকে / যে কারও",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "anyone"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "anyone"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "anyone's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "যে কেউ / যে কাউকে / যে কারও"
-        }
-      }
+      "bn": "যে কেউ / যে কাউকে / যে কারও"
     },
     {
       "sl": 12,
       "nominative": "nobody",
       "objective": "nobody",
       "possessive": "nobody's",
-      "bn": "কেউ নয় / কাউকে নয় / কারও নয়",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "nobody"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "nobody"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "nobody's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "কেউ নয় / কাউকে নয় / কারও নয়"
-        }
-      }
+      "bn": "কেউ নয় / কাউকে নয় / কারও নয়"
     },
     {
       "sl": 13,
-      "nominative": "this",
-      "objective": "this",
-      "possessive": "this",
-      "bn": "এটি / এটিকে / এটির",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "this"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "this"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "this"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "এটি / এটিকে / এটির"
-        }
-      }
+      "nominative": "somebody",
+      "objective": "somebody",
+      "possessive": "somebody's",
+      "bn": "কেউ একজন / কাউকে / কারও"
     },
     {
       "sl": 14,
-      "nominative": "that",
-      "objective": "that",
-      "possessive": "that",
-      "bn": "ওটি / ওটিকে / ওটির",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "that"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "that"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "that"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "ওটি / ওটিকে / ওটির"
-        }
-      }
+      "nominative": "each person",
+      "objective": "each person",
+      "possessive": "each person's",
+      "bn": "প্রত্যেক ব্যক্তি / প্রত্যেক ব্যক্তিকে / প্রত্যেক ব্যক্তির"
     },
     {
       "sl": 15,
-      "nominative": "these",
-      "objective": "these",
-      "possessive": "these",
-      "bn": "এগুলো / এগুলোকে / এগুলোর",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "these"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "these"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "these"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "এগুলো / এগুলোকে / এগুলোর"
-        }
-      }
+      "nominative": "the teacher",
+      "objective": "the teacher",
+      "possessive": "the teacher's",
+      "bn": "শিক্ষক / শিক্ষককে / শিক্ষকের"
     },
     {
       "sl": 16,
-      "nominative": "those",
-      "objective": "those",
-      "possessive": "those",
-      "bn": "ওগুলো / ওগুলোকে / ওগুলোর",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "those"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "those"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "those"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "ওগুলো / ওগুলোকে / ওগুলোর"
-        }
-      }
+      "nominative": "the student",
+      "objective": "the student",
+      "possessive": "the student's",
+      "bn": "শিক্ষার্থী / শিক্ষার্থীকে / শিক্ষার্থীর"
     },
     {
       "sl": 17,
       "nominative": "the boy",
       "objective": "the boy",
       "possessive": "the boy's",
-      "bn": "ছেলেটি / ছেলেটিকে / ছেলেটির",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the boy"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the boy"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the boy's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "ছেলেটি / ছেলেটিকে / ছেলেটির"
-        }
-      }
+      "bn": "ছেলেটি / ছেলেটিকে / ছেলেটির"
     },
     {
       "sl": 18,
       "nominative": "the girl",
       "objective": "the girl",
       "possessive": "the girl's",
-      "bn": "মেয়েটি / মেয়েটিকে / মেয়েটির",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the girl"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the girl"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the girl's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "মেয়েটি / মেয়েটিকে / মেয়েটির"
-        }
-      }
+      "bn": "মেয়েটি / মেয়েটিকে / মেয়েটির"
     },
     {
       "sl": 19,
-      "nominative": "the teacher",
-      "objective": "the teacher",
-      "possessive": "the teacher's",
-      "bn": "শিক্ষক / শিক্ষককে / শিক্ষকের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the teacher"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the teacher"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the teacher's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "শিক্ষক / শিক্ষককে / শিক্ষকের"
-        }
-      }
-    },
-    {
-      "sl": 20,
-      "nominative": "the student",
-      "objective": "the student",
-      "possessive": "the student's",
-      "bn": "শিক্ষার্থী / শিক্ষার্থীকে / শিক্ষার্থীর",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the student"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the student"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the student's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "শিক্ষার্থী / শিক্ষার্থীকে / শিক্ষার্থীর"
-        }
-      }
-    },
-    {
-      "sl": 21,
-      "nominative": "the doctor",
-      "objective": "the doctor",
-      "possessive": "the doctor's",
-      "bn": "চিকিৎসক / চিকিৎসককে / চিকিৎসকের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the doctor"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the doctor"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the doctor's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "চিকিৎসক / চিকিৎসককে / চিকিৎসকের"
-        }
-      }
-    },
-    {
-      "sl": 22,
-      "nominative": "the farmer",
-      "objective": "the farmer",
-      "possessive": "the farmer's",
-      "bn": "কৃষক / কৃষককে / কৃষকের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the farmer"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the farmer"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the farmer's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "কৃষক / কৃষককে / কৃষকের"
-        }
-      }
-    },
-    {
-      "sl": 23,
       "nominative": "the child",
       "objective": "the child",
       "possessive": "the child's",
-      "bn": "শিশু / শিশুকে / শিশুর",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the child"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the child"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the child's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "শিশু / শিশুকে / শিশুর"
-        }
-      }
+      "bn": "শিশুটি / শিশুটিকে / শিশুটির"
     },
     {
-      "sl": 24,
+      "sl": 20,
       "nominative": "the man",
       "objective": "the man",
       "possessive": "the man's",
-      "bn": "পুরুষ / পুরুষকে / পুরুষের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the man"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the man"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the man's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "পুরুষ / পুরুষকে / পুরুষের"
-        }
-      }
+      "bn": "লোকটি / লোকটিকে / লোকটির"
     },
     {
-      "sl": 25,
+      "sl": 21,
       "nominative": "the woman",
       "objective": "the woman",
       "possessive": "the woman's",
-      "bn": "নারী / নারীকে / নারীর",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the woman"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the woman"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the woman's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "নারী / নারীকে / নারীর"
-        }
-      }
+      "bn": "মহিলাটি / মহিলাটিকে / মহিলাটির"
+    },
+    {
+      "sl": 22,
+      "nominative": "the doctor",
+      "objective": "the doctor",
+      "possessive": "the doctor's",
+      "bn": "ডাক্তার / ডাক্তারকে / ডাক্তারের"
+    },
+    {
+      "sl": 23,
+      "nominative": "the farmer",
+      "objective": "the farmer",
+      "possessive": "the farmer's",
+      "bn": "কৃষক / কৃষককে / কৃষকের"
+    },
+    {
+      "sl": 24,
+      "nominative": "the driver",
+      "objective": "the driver",
+      "possessive": "the driver's",
+      "bn": "চালক / চালককে / চালকের"
+    },
+    {
+      "sl": 25,
+      "nominative": "the singer",
+      "objective": "the singer",
+      "possessive": "the singer's",
+      "bn": "গায়ক / গায়ককে / গায়কের"
     },
     {
       "sl": 26,
-      "nominative": "the king",
-      "objective": "the king",
-      "possessive": "the king's",
-      "bn": "রাজা / রাজাকে / রাজার",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the king"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the king"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the king's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "রাজা / রাজাকে / রাজার"
-        }
-      }
+      "nominative": "the writer",
+      "objective": "the writer",
+      "possessive": "the writer's",
+      "bn": "লেখক / লেখককে / লেখকের"
     },
     {
       "sl": 27,
-      "nominative": "the queen",
-      "objective": "the queen",
-      "possessive": "the queen's",
-      "bn": "রানি / রানিকে / রানির",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the queen"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the queen"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the queen's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "রানি / রানিকে / রানির"
-        }
-      }
-    },
-    {
-      "sl": 28,
-      "nominative": "the cat",
-      "objective": "the cat",
-      "possessive": "the cat's",
-      "bn": "বিড়াল / বিড়ালকে / বিড়ালের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the cat"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the cat"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the cat's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "বিড়াল / বিড়ালকে / বিড়ালের"
-        }
-      }
-    },
-    {
-      "sl": 29,
-      "nominative": "the dog",
-      "objective": "the dog",
-      "possessive": "the dog's",
-      "bn": "কুকুর / কুকুরকে / কুকুরের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the dog"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the dog"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the dog's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "কুকুর / কুকুরকে / কুকুরের"
-        }
-      }
-    },
-    {
-      "sl": 30,
-      "nominative": "the bird",
-      "objective": "the bird",
-      "possessive": "the bird's",
-      "bn": "পাখি / পাখিকে / পাখির",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the bird"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the bird"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the bird's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "পাখি / পাখিকে / পাখির"
-        }
-      }
-    },
-    {
-      "sl": 31,
-      "nominative": "the players",
-      "objective": "the players",
-      "possessive": "the players'",
-      "bn": "খেলোয়াড়রা / খেলোয়াড়দের / খেলোয়াড়দের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the players"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the players"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the players'"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "খেলোয়াড়রা / খেলোয়াড়দের / খেলোয়াড়দের"
-        }
-      }
-    },
-    {
-      "sl": 32,
-      "nominative": "the workers",
-      "objective": "the workers",
-      "possessive": "the workers'",
-      "bn": "কর্মীরা / কর্মীদের / কর্মীদের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the workers"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the workers"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the workers'"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "কর্মীরা / কর্মীদের / কর্মীদের"
-        }
-      }
-    },
-    {
-      "sl": 33,
-      "nominative": "the parents",
-      "objective": "the parents",
-      "possessive": "the parents'",
-      "bn": "মা-বাবারা / মা-বাবাদের / মা-বাবাদের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the parents"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the parents"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the parents'"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "মা-বাবারা / মা-বাবাদের / মা-বাবাদের"
-        }
-      }
-    },
-    {
-      "sl": 34,
-      "nominative": "the friends",
-      "objective": "the friends",
-      "possessive": "the friends'",
-      "bn": "বন্ধুরা / বন্ধুদের / বন্ধুদের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the friends"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the friends"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the friends'"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "বন্ধুরা / বন্ধুদের / বন্ধুদের"
-        }
-      }
-    },
-    {
-      "sl": 35,
-      "nominative": "the children",
-      "objective": "the children",
-      "possessive": "the children's",
-      "bn": "শিশুরা / শিশুদের / শিশুদের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the children"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the children"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the children's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "শিশুরা / শিশুদের / শিশুদের"
-        }
-      }
-    },
-    {
-      "sl": 36,
-      "nominative": "the women",
-      "objective": "the women",
-      "possessive": "the women's",
-      "bn": "নারীরা / নারীদের / নারীদের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the women"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the women"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the women's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "নারীরা / নারীদের / নারীদের"
-        }
-      }
-    },
-    {
-      "sl": 37,
-      "nominative": "the men",
-      "objective": "the men",
-      "possessive": "the men's",
-      "bn": "পুরুষরা / পুরুষদের / পুরুষদের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the men"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the men"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the men's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "পুরুষরা / পুরুষদের / পুরুষদের"
-        }
-      }
-    },
-    {
-      "sl": 38,
-      "nominative": "the people",
-      "objective": "the people",
-      "possessive": "the people's",
-      "bn": "মানুষ / মানুষকে / মানুষের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the people"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the people"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the people's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "মানুষ / মানুষকে / মানুষের"
-        }
-      }
-    },
-    {
-      "sl": 39,
-      "nominative": "the team",
-      "objective": "the team",
-      "possessive": "the team's",
-      "bn": "দল / দলকে / দলের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the team"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the team"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the team's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "দল / দলকে / দলের"
-        }
-      }
-    },
-    {
-      "sl": 40,
-      "nominative": "the company",
-      "objective": "the company",
-      "possessive": "the company's",
-      "bn": "কোম্পানি / কোম্পানিকে / কোম্পানির",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the company"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the company"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the company's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "কোম্পানি / কোম্পানিকে / কোম্পানির"
-        }
-      }
-    },
-    {
-      "sl": 41,
-      "nominative": "the country",
-      "objective": "the country",
-      "possessive": "the country's",
-      "bn": "দেশ / দেশকে / দেশের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the country"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the country"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the country's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "দেশ / দেশকে / দেশের"
-        }
-      }
-    },
-    {
-      "sl": 42,
-      "nominative": "the city",
-      "objective": "the city",
-      "possessive": "the city's",
-      "bn": "শহর / শহরকে / শহরের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the city"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the city"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the city's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "শহর / শহরকে / শহরের"
-        }
-      }
-    },
-    {
-      "sl": 43,
-      "nominative": "the school",
-      "objective": "the school",
-      "possessive": "the school's",
-      "bn": "বিদ্যালয় / বিদ্যালয়কে / বিদ্যালয়ের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the school"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the school"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the school's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "বিদ্যালয় / বিদ্যালয়কে / বিদ্যালয়ের"
-        }
-      }
-    },
-    {
-      "sl": 44,
-      "nominative": "the family",
-      "objective": "the family",
-      "possessive": "the family's",
-      "bn": "পরিবার / পরিবারকে / পরিবারের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the family"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the family"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the family's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "পরিবার / পরিবারকে / পরিবারের"
-        }
-      }
-    },
-    {
-      "sl": 45,
       "nominative": "the mother",
       "objective": "the mother",
       "possessive": "the mother's",
-      "bn": "মা / মাকে / মায়ের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the mother"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the mother"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the mother's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "মা / মাকে / মায়ের"
-        }
-      }
+      "bn": "মা / মাকে / মায়ের"
     },
     {
-      "sl": 46,
+      "sl": 28,
       "nominative": "the father",
       "objective": "the father",
       "possessive": "the father's",
-      "bn": "বাবা / বাবাকে / বাবার",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the father"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the father"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the father's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "বাবা / বাবাকে / বাবার"
-        }
-      }
+      "bn": "বাবা / বাবাকে / বাবার"
+    },
+    {
+      "sl": 29,
+      "nominative": "the friend",
+      "objective": "the friend",
+      "possessive": "the friend's",
+      "bn": "বন্ধু / বন্ধুকে / বন্ধুর"
+    },
+    {
+      "sl": 30,
+      "nominative": "the neighbor",
+      "objective": "the neighbor",
+      "possessive": "the neighbor's",
+      "bn": "প্রতিবেশী / প্রতিবেশীকে / প্রতিবেশীর"
+    },
+    {
+      "sl": 31,
+      "nominative": "the king",
+      "objective": "the king",
+      "possessive": "the king's",
+      "bn": "রাজা / রাজাকে / রাজার"
+    },
+    {
+      "sl": 32,
+      "nominative": "the queen",
+      "objective": "the queen",
+      "possessive": "the queen's",
+      "bn": "রানি / রানিকে / রানির"
+    },
+    {
+      "sl": 33,
+      "nominative": "the dog",
+      "objective": "the dog",
+      "possessive": "the dog's",
+      "bn": "কুকুর / কুকুরকে / কুকুরের"
+    },
+    {
+      "sl": 34,
+      "nominative": "the cat",
+      "objective": "the cat",
+      "possessive": "the cat's",
+      "bn": "বিড়াল / বিড়ালকে / বিড়ালের"
+    },
+    {
+      "sl": 35,
+      "nominative": "the bird",
+      "objective": "the bird",
+      "possessive": "the bird's",
+      "bn": "পাখি / পাখিটিকে / পাখির"
+    },
+    {
+      "sl": 36,
+      "nominative": "the student group",
+      "objective": "the student group",
+      "possessive": "the student group's",
+      "bn": "শিক্ষার্থীদের দল / দলটিকে / দলের"
+    },
+    {
+      "sl": 37,
+      "nominative": "the family",
+      "objective": "the family",
+      "possessive": "the family's",
+      "bn": "পরিবার / পরিবারকে / পরিবারের"
+    },
+    {
+      "sl": 38,
+      "nominative": "the team",
+      "objective": "the team",
+      "possessive": "the team's",
+      "bn": "দল / দলকে / দলের"
+    },
+    {
+      "sl": 39,
+      "nominative": "the company",
+      "objective": "the company",
+      "possessive": "the company's",
+      "bn": "কোম্পানি / কোম্পানিকে / কোম্পানির"
+    },
+    {
+      "sl": 40,
+      "nominative": "the country",
+      "objective": "the country",
+      "possessive": "the country's",
+      "bn": "দেশ / দেশকে / দেশের"
+    },
+    {
+      "sl": 41,
+      "nominative": "the city",
+      "objective": "the city",
+      "possessive": "the city's",
+      "bn": "শহর / শহরকে / শহরের"
+    },
+    {
+      "sl": 42,
+      "nominative": "the school",
+      "objective": "the school",
+      "possessive": "the school's",
+      "bn": "স্কুল / স্কুলকে / স্কুলের"
+    },
+    {
+      "sl": 43,
+      "nominative": "the village",
+      "objective": "the village",
+      "possessive": "the village's",
+      "bn": "গ্রাম / গ্রামকে / গ্রামের"
+    },
+    {
+      "sl": 44,
+      "nominative": "the river",
+      "objective": "the river",
+      "possessive": "the river's",
+      "bn": "নদী / নদীকে / নদীর"
+    },
+    {
+      "sl": 45,
+      "nominative": "the book",
+      "objective": "the book",
+      "possessive": "the book's",
+      "bn": "বই / বইটিকে / বইয়ের"
+    },
+    {
+      "sl": 46,
+      "nominative": "the car",
+      "objective": "the car",
+      "possessive": "the car's",
+      "bn": "গাড়ি / গাড়িটিকে / গাড়ির"
     },
     {
       "sl": 47,
-      "nominative": "the brother",
-      "objective": "the brother",
-      "possessive": "the brother's",
-      "bn": "ভাই / ভাইকে / ভাইয়ের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the brother"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the brother"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the brother's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "ভাই / ভাইকে / ভাইয়ের"
-        }
-      }
+      "nominative": "the house",
+      "objective": "the house",
+      "possessive": "the house's",
+      "bn": "বাড়ি / বাড়িটিকে / বাড়ির"
     },
     {
       "sl": 48,
-      "nominative": "the sister",
-      "objective": "the sister",
-      "possessive": "the sister's",
-      "bn": "বোন / বোনকে / বোনের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the sister"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the sister"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the sister's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "বোন / বোনকে / বোনের"
-        }
-      }
+      "nominative": "the tree",
+      "objective": "the tree",
+      "possessive": "the tree's",
+      "bn": "গাছ / গাছটিকে / গাছের"
     },
     {
       "sl": 49,
-      "nominative": "the leader",
-      "objective": "the leader",
-      "possessive": "the leader's",
-      "bn": "নেতা / নেতাকে / নেতার",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the leader"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the leader"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the leader's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "নেতা / নেতাকে / নেতার"
-        }
-      }
+      "nominative": "the computer",
+      "objective": "the computer",
+      "possessive": "the computer's",
+      "bn": "কম্পিউটার / কম্পিউটারটিকে / কম্পিউটারের"
     },
     {
       "sl": 50,
-      "nominative": "the author",
-      "objective": "the author",
-      "possessive": "the author's",
-      "bn": "লেখক / লেখককে / লেখকের",
-      "tts": {
-        "nominative": {
-          "lang": "en-US",
-          "text": "the author"
-        },
-        "objective": {
-          "lang": "en-US",
-          "text": "the author"
-        },
-        "possessive": {
-          "lang": "en-US",
-          "text": "the author's"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "লেখক / লেখককে / লেখকের"
-        }
-      }
+      "nominative": "the organization",
+      "objective": "the organization",
+      "possessive": "the organization's",
+      "bn": "সংস্থা / সংস্থাটিকে / সংস্থার"
     }
   ]
 }

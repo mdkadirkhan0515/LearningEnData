@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "dataVersion": "v1.0.0",
   "date": "2026-12-12",
-  "topic": "Verbs",
+  "topic": "LearningEn Foundation Release",
   "ttsPolicy": {
     "provider": "auto",
     "defaultEnglishLang": "en-US",
@@ -16,1250 +16,350 @@
       "v1": "be",
       "v2": "was/were",
       "v3": "been",
-      "bn": "হওয়া",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "be"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "was/were"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "been"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "হওয়া"
-        }
-      }
+      "bn": "হওয়া"
     },
     {
       "sl": 2,
       "v1": "become",
       "v2": "became",
       "v3": "become",
-      "bn": "হয়ে ওঠা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "become"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "became"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "become"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "হয়ে ওঠা"
-        }
-      }
+      "bn": "হয়ে ওঠা"
     },
     {
       "sl": 3,
       "v1": "begin",
       "v2": "began",
       "v3": "begun",
-      "bn": "শুরু করা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "begin"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "began"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "begun"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "শুরু করা"
-        }
-      }
+      "bn": "শুরু করা"
     },
     {
       "sl": 4,
       "v1": "break",
       "v2": "broke",
       "v3": "broken",
-      "bn": "ভাঙা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "break"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "broke"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "broken"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "ভাঙা"
-        }
-      }
+      "bn": "ভাঙা"
     },
     {
       "sl": 5,
       "v1": "bring",
       "v2": "brought",
       "v3": "brought",
-      "bn": "আনা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "bring"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "brought"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "brought"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আনা"
-        }
-      }
+      "bn": "আনা"
     },
     {
       "sl": 6,
       "v1": "build",
       "v2": "built",
       "v3": "built",
-      "bn": "নির্মাণ করা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "build"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "built"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "built"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "নির্মাণ করা"
-        }
-      }
+      "bn": "নির্মাণ করা"
     },
     {
       "sl": 7,
       "v1": "buy",
       "v2": "bought",
       "v3": "bought",
-      "bn": "কেনা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "buy"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "bought"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "bought"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "কেনা"
-        }
-      }
+      "bn": "কেনা"
     },
     {
       "sl": 8,
       "v1": "catch",
       "v2": "caught",
       "v3": "caught",
-      "bn": "ধরা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "catch"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "caught"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "caught"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "ধরা"
-        }
-      }
+      "bn": "ধরা"
     },
     {
       "sl": 9,
       "v1": "choose",
       "v2": "chose",
       "v3": "chosen",
-      "bn": "নির্বাচন করা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "choose"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "chose"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "chosen"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "নির্বাচন করা"
-        }
-      }
+      "bn": "বেছে নেওয়া"
     },
     {
       "sl": 10,
       "v1": "come",
       "v2": "came",
       "v3": "come",
-      "bn": "আসা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "come"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "came"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "come"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আসা"
-        }
-      }
+      "bn": "আসা"
     },
     {
       "sl": 11,
       "v1": "cost",
       "v2": "cost",
       "v3": "cost",
-      "bn": "দাম হওয়া",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "cost"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "cost"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "cost"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "দাম হওয়া"
-        }
-      }
+      "bn": "দাম হওয়া"
     },
     {
       "sl": 12,
       "v1": "cut",
       "v2": "cut",
       "v3": "cut",
-      "bn": "কাটা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "cut"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "cut"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "cut"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "কাটা"
-        }
-      }
+      "bn": "কাটা"
     },
     {
       "sl": 13,
       "v1": "do",
       "v2": "did",
       "v3": "done",
-      "bn": "করা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "do"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "did"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "done"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "করা"
-        }
-      }
+      "bn": "করা"
     },
     {
       "sl": 14,
       "v1": "draw",
       "v2": "drew",
       "v3": "drawn",
-      "bn": "আঁকা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "draw"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "drew"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "drawn"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আঁকা"
-        }
-      }
+      "bn": "আঁকা"
     },
     {
       "sl": 15,
       "v1": "drink",
       "v2": "drank",
       "v3": "drunk",
-      "bn": "পান করা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "drink"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "drank"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "drunk"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "পান করা"
-        }
-      }
+      "bn": "পান করা"
     },
     {
       "sl": 16,
       "v1": "drive",
       "v2": "drove",
       "v3": "driven",
-      "bn": "গাড়ি চালানো",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "drive"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "drove"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "driven"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "গাড়ি চালানো"
-        }
-      }
+      "bn": "গাড়ি চালানো"
     },
     {
       "sl": 17,
       "v1": "eat",
       "v2": "ate",
       "v3": "eaten",
-      "bn": "খাওয়া",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "eat"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "ate"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "eaten"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "খাওয়া"
-        }
-      }
+      "bn": "খাওয়া"
     },
     {
       "sl": 18,
       "v1": "fall",
       "v2": "fell",
       "v3": "fallen",
-      "bn": "পড়ে যাওয়া",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "fall"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "fell"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "fallen"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "পড়ে যাওয়া"
-        }
-      }
+      "bn": "পড়ে যাওয়া"
     },
     {
       "sl": 19,
       "v1": "feel",
       "v2": "felt",
       "v3": "felt",
-      "bn": "অনুভব করা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "feel"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "felt"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "felt"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "অনুভব করা"
-        }
-      }
+      "bn": "অনুভব করা"
     },
     {
       "sl": 20,
       "v1": "find",
       "v2": "found",
       "v3": "found",
-      "bn": "খুঁজে পাওয়া",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "find"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "found"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "found"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "খুঁজে পাওয়া"
-        }
-      }
+      "bn": "খুঁজে পাওয়া"
     },
     {
       "sl": 21,
       "v1": "fly",
       "v2": "flew",
       "v3": "flown",
-      "bn": "উড়া",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "fly"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "flew"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "flown"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "উড়া"
-        }
-      }
+      "bn": "ওড়া"
     },
     {
       "sl": 22,
       "v1": "forget",
       "v2": "forgot",
       "v3": "forgotten",
-      "bn": "ভুলে যাওয়া",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "forget"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "forgot"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "forgotten"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "ভুলে যাওয়া"
-        }
-      }
+      "bn": "ভুলে যাওয়া"
     },
     {
       "sl": 23,
       "v1": "get",
       "v2": "got",
-      "v3": "got/gotten",
-      "bn": "পাওয়া",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "get"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "got"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "got/gotten"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "পাওয়া"
-        }
-      }
+      "v3": "got",
+      "bn": "পাওয়া"
     },
     {
       "sl": 24,
       "v1": "give",
       "v2": "gave",
       "v3": "given",
-      "bn": "দেওয়া",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "give"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "gave"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "given"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "দেওয়া"
-        }
-      }
+      "bn": "দেওয়া"
     },
     {
       "sl": 25,
       "v1": "go",
       "v2": "went",
       "v3": "gone",
-      "bn": "যাওয়া",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "go"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "went"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "gone"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "যাওয়া"
-        }
-      }
+      "bn": "যাওয়া"
     },
     {
       "sl": 26,
       "v1": "grow",
       "v2": "grew",
       "v3": "grown",
-      "bn": "বেড়ে ওঠা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "grow"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "grew"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "grown"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "বেড়ে ওঠা"
-        }
-      }
+      "bn": "বেড়ে ওঠা"
     },
     {
       "sl": 27,
       "v1": "have",
       "v2": "had",
       "v3": "had",
-      "bn": "থাকা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "have"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "had"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "had"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "থাকা"
-        }
-      }
+      "bn": "থাকা"
     },
     {
       "sl": 28,
       "v1": "hear",
       "v2": "heard",
       "v3": "heard",
-      "bn": "শোনা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "hear"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "heard"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "heard"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "শোনা"
-        }
-      }
+      "bn": "শোনা"
     },
     {
       "sl": 29,
-      "v1": "keep",
-      "v2": "kept",
-      "v3": "kept",
-      "bn": "রাখা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "keep"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "kept"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "kept"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "রাখা"
-        }
-      }
+      "v1": "hold",
+      "v2": "held",
+      "v3": "held",
+      "bn": "ধরে রাখা"
     },
     {
       "sl": 30,
-      "v1": "know",
-      "v2": "knew",
-      "v3": "known",
-      "bn": "জানা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "know"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "knew"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "known"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "জানা"
-        }
-      }
+      "v1": "keep",
+      "v2": "kept",
+      "v3": "kept",
+      "bn": "রাখা"
     },
     {
       "sl": 31,
-      "v1": "leave",
-      "v2": "left",
-      "v3": "left",
-      "bn": "ত্যাগ করা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "leave"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "left"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "left"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "ত্যাগ করা"
-        }
-      }
+      "v1": "know",
+      "v2": "knew",
+      "v3": "known",
+      "bn": "জানা"
     },
     {
       "sl": 32,
-      "v1": "lose",
-      "v2": "lost",
-      "v3": "lost",
-      "bn": "হারানো",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "lose"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "lost"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "lost"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "হারানো"
-        }
-      }
+      "v1": "leave",
+      "v2": "left",
+      "v3": "left",
+      "bn": "চলে যাওয়া"
     },
     {
       "sl": 33,
-      "v1": "make",
-      "v2": "made",
-      "v3": "made",
-      "bn": "তৈরি করা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "make"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "made"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "made"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "তৈরি করা"
-        }
-      }
+      "v1": "lose",
+      "v2": "lost",
+      "v3": "lost",
+      "bn": "হারানো"
     },
     {
       "sl": 34,
-      "v1": "meet",
-      "v2": "met",
-      "v3": "met",
-      "bn": "সাক্ষাৎ করা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "meet"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "met"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "met"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "সাক্ষাৎ করা"
-        }
-      }
+      "v1": "make",
+      "v2": "made",
+      "v3": "made",
+      "bn": "তৈরি করা"
     },
     {
       "sl": 35,
-      "v1": "pay",
-      "v2": "paid",
-      "v3": "paid",
-      "bn": "পরিশোধ করা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "pay"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "paid"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "paid"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "পরিশোধ করা"
-        }
-      }
+      "v1": "meet",
+      "v2": "met",
+      "v3": "met",
+      "bn": "দেখা করা"
     },
     {
       "sl": 36,
-      "v1": "put",
-      "v2": "put",
-      "v3": "put",
-      "bn": "রাখা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "put"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "put"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "put"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "রাখা"
-        }
-      }
+      "v1": "pay",
+      "v2": "paid",
+      "v3": "paid",
+      "bn": "পরিশোধ করা"
     },
     {
       "sl": 37,
-      "v1": "read",
-      "v2": "read",
-      "v3": "read",
-      "bn": "পড়া",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "read"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "read"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "read"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "পড়া"
-        }
-      }
+      "v1": "put",
+      "v2": "put",
+      "v3": "put",
+      "bn": "রাখা"
     },
     {
       "sl": 38,
-      "v1": "ride",
-      "v2": "rode",
-      "v3": "ridden",
-      "bn": "চড়া",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "ride"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "rode"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "ridden"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "চড়া"
-        }
-      }
+      "v1": "read",
+      "v2": "read",
+      "v3": "read",
+      "bn": "পড়া"
     },
     {
       "sl": 39,
-      "v1": "ring",
-      "v2": "rang",
-      "v3": "rung",
-      "bn": "ঘণ্টা বাজা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "ring"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "rang"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "rung"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "ঘণ্টা বাজা"
-        }
-      }
+      "v1": "ride",
+      "v2": "rode",
+      "v3": "ridden",
+      "bn": "চড়া"
     },
     {
       "sl": 40,
-      "v1": "run",
-      "v2": "ran",
-      "v3": "run",
-      "bn": "দৌড়ানো",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "run"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "ran"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "run"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "দৌড়ানো"
-        }
-      }
+      "v1": "ring",
+      "v2": "rang",
+      "v3": "rung",
+      "bn": "বাজা"
     },
     {
       "sl": 41,
-      "v1": "say",
-      "v2": "said",
-      "v3": "said",
-      "bn": "বলা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "say"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "said"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "said"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "বলা"
-        }
-      }
+      "v1": "run",
+      "v2": "ran",
+      "v3": "run",
+      "bn": "দৌড়ানো"
     },
     {
       "sl": 42,
-      "v1": "see",
-      "v2": "saw",
-      "v3": "seen",
-      "bn": "দেখা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "see"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "saw"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "seen"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "দেখা"
-        }
-      }
+      "v1": "say",
+      "v2": "said",
+      "v3": "said",
+      "bn": "বলা"
     },
     {
       "sl": 43,
-      "v1": "sell",
-      "v2": "sold",
-      "v3": "sold",
-      "bn": "বিক্রি করা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "sell"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "sold"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "sold"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "বিক্রি করা"
-        }
-      }
+      "v1": "see",
+      "v2": "saw",
+      "v3": "seen",
+      "bn": "দেখা"
     },
     {
       "sl": 44,
-      "v1": "send",
-      "v2": "sent",
-      "v3": "sent",
-      "bn": "পাঠানো",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "send"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "sent"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "sent"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "পাঠানো"
-        }
-      }
+      "v1": "sell",
+      "v2": "sold",
+      "v3": "sold",
+      "bn": "বিক্রি করা"
     },
     {
       "sl": 45,
-      "v1": "sing",
-      "v2": "sang",
-      "v3": "sung",
-      "bn": "গান গাওয়া",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "sing"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "sang"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "sung"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "গান গাওয়া"
-        }
-      }
+      "v1": "send",
+      "v2": "sent",
+      "v3": "sent",
+      "bn": "পাঠানো"
     },
     {
       "sl": 46,
-      "v1": "sit",
-      "v2": "sat",
-      "v3": "sat",
-      "bn": "বসা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "sit"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "sat"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "sat"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "বসা"
-        }
-      }
+      "v1": "sing",
+      "v2": "sang",
+      "v3": "sung",
+      "bn": "গান গাওয়া"
     },
     {
       "sl": 47,
-      "v1": "sleep",
-      "v2": "slept",
-      "v3": "slept",
-      "bn": "ঘুমানো",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "sleep"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "slept"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "slept"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "ঘুমানো"
-        }
-      }
+      "v1": "sit",
+      "v2": "sat",
+      "v3": "sat",
+      "bn": "বসা"
     },
     {
       "sl": 48,
       "v1": "speak",
       "v2": "spoke",
       "v3": "spoken",
-      "bn": "কথা বলা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "speak"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "spoke"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "spoken"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "কথা বলা"
-        }
-      }
+      "bn": "কথা বলা"
     },
     {
       "sl": 49,
       "v1": "take",
       "v2": "took",
       "v3": "taken",
-      "bn": "নেওয়া",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "take"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "took"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "taken"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "নেওয়া"
-        }
-      }
+      "bn": "নেওয়া"
     },
     {
       "sl": 50,
       "v1": "write",
       "v2": "wrote",
       "v3": "written",
-      "bn": "লেখা",
-      "tts": {
-        "v1": {
-          "lang": "en-US",
-          "text": "write"
-        },
-        "v2": {
-          "lang": "en-US",
-          "text": "wrote"
-        },
-        "v3": {
-          "lang": "en-US",
-          "text": "written"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "লেখা"
-        }
-      }
+      "bn": "লেখা"
     }
   ]
 }

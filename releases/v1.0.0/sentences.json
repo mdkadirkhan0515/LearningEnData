@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "dataVersion": "v1.0.0",
   "date": "2026-12-12",
-  "topic": "Sentences",
+  "topic": "LearningEn Foundation Release",
   "ttsPolicy": {
     "provider": "auto",
     "defaultEnglishLang": "en-US",
@@ -13,753 +13,253 @@
   "sentences": [
     {
       "sl": 1,
-      "en": "How are you today?",
-      "bn": "আজ আপনি কেমন আছেন?",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "How are you today?"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আজ আপনি কেমন আছেন?"
-        }
-      }
+      "en": "Good morning.",
+      "bn": "সুপ্রভাত।"
     },
     {
       "sl": 2,
-      "en": "I am doing well, thank you.",
-      "bn": "আমি ভালো আছি, ধন্যবাদ।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "I am doing well, thank you."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমি ভালো আছি, ধন্যবাদ।"
-        }
-      }
+      "en": "How are you today?",
+      "bn": "আজ আপনি কেমন আছেন?"
     },
     {
       "sl": 3,
-      "en": "What is your name?",
-      "bn": "আপনার নাম কী?",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "What is your name?"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আপনার নাম কী?"
-        }
-      }
+      "en": "I am doing well, thank you.",
+      "bn": "আমি ভালো আছি, ধন্যবাদ।"
     },
     {
       "sl": 4,
-      "en": "My name is Rahim.",
-      "bn": "আমার নাম রহিম।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "My name is Rahim."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমার নাম রহিম।"
-        }
-      }
+      "en": "What is your name?",
+      "bn": "আপনার নাম কী?"
     },
     {
       "sl": 5,
-      "en": "Where do you live?",
-      "bn": "আপনি কোথায় থাকেন?",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "Where do you live?"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আপনি কোথায় থাকেন?"
-        }
-      }
+      "en": "My name is Rahim.",
+      "bn": "আমার নাম রহিম।"
     },
     {
       "sl": 6,
-      "en": "I live in Bangladesh.",
-      "bn": "আমি বাংলাদেশে থাকি।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "I live in Bangladesh."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমি বাংলাদেশে থাকি।"
-        }
-      }
+      "en": "Where do you live?",
+      "bn": "আপনি কোথায় থাকেন?"
     },
     {
       "sl": 7,
-      "en": "What do you do?",
-      "bn": "আপনি কী করেন?",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "What do you do?"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আপনি কী করেন?"
-        }
-      }
+      "en": "I live in Bangladesh.",
+      "bn": "আমি বাংলাদেশে থাকি।"
     },
     {
       "sl": 8,
-      "en": "I am a student.",
-      "bn": "আমি একজন শিক্ষার্থী।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "I am a student."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমি একজন শিক্ষার্থী।"
-        }
-      }
+      "en": "Could you help me, please?",
+      "bn": "আপনি কি দয়া করে আমাকে সাহায্য করবেন?"
     },
     {
       "sl": 9,
-      "en": "Could you help me, please?",
-      "bn": "আপনি কি দয়া করে আমাকে সাহায্য করবেন?",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "Could you help me, please?"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আপনি কি দয়া করে আমাকে সাহায্য করবেন?"
-        }
-      }
+      "en": "Please speak a little slowly.",
+      "bn": "দয়া করে একটু ধীরে কথা বলুন।"
     },
     {
       "sl": 10,
-      "en": "Please speak a little more slowly.",
-      "bn": "দয়া করে একটু ধীরে কথা বলুন।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "Please speak a little more slowly."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "দয়া করে একটু ধীরে কথা বলুন।"
-        }
-      }
+      "en": "I understand what you mean.",
+      "bn": "আপনি কী বোঝাতে চাইছেন তা আমি বুঝতে পারছি।"
     },
     {
       "sl": 11,
-      "en": "I do not understand this word.",
-      "bn": "আমি এই শব্দটি বুঝতে পারছি না।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "I do not understand this word."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমি এই শব্দটি বুঝতে পারছি না।"
-        }
-      }
+      "en": "I do not know the answer.",
+      "bn": "আমি উত্তরটি জানি না।"
     },
     {
       "sl": 12,
-      "en": "Could you repeat that, please?",
-      "bn": "আপনি কি দয়া করে আবার বলবেন?",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "Could you repeat that, please?"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আপনি কি দয়া করে আবার বলবেন?"
-        }
-      }
+      "en": "Let me think for a moment.",
+      "bn": "আমাকে একটু ভাবতে দিন।"
     },
     {
       "sl": 13,
-      "en": "Where is the nearest bus stop?",
-      "bn": "নিকটতম বাসস্ট্যান্ড কোথায়?",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "Where is the nearest bus stop?"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "নিকটতম বাসস্ট্যান্ড কোথায়?"
-        }
-      }
+      "en": "What time is it now?",
+      "bn": "এখন কয়টা বাজে?"
     },
     {
       "sl": 14,
-      "en": "How much does this cost?",
-      "bn": "এটির দাম কত?",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "How much does this cost?"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "এটির দাম কত?"
-        }
-      }
+      "en": "I will call you later.",
+      "bn": "আমি আপনাকে পরে ফোন করব।"
     },
     {
       "sl": 15,
-      "en": "I would like a glass of water.",
-      "bn": "আমি এক গ্লাস পানি চাই।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "I would like a glass of water."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমি এক গ্লাস পানি চাই।"
-        }
-      }
+      "en": "Please wait here for a minute.",
+      "bn": "দয়া করে এখানে এক মিনিট অপেক্ষা করুন।"
     },
     {
       "sl": 16,
-      "en": "What time is it now?",
-      "bn": "এখন কয়টা বাজে?",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "What time is it now?"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "এখন কয়টা বাজে?"
-        }
-      }
+      "en": "Where is the nearest bus stop?",
+      "bn": "নিকটতম বাসস্টপ কোথায়?"
     },
     {
       "sl": 17,
-      "en": "I will call you later.",
-      "bn": "আমি আপনাকে পরে ফোন করব।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "I will call you later."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমি আপনাকে পরে ফোন করব।"
-        }
-      }
+      "en": "How much does this cost?",
+      "bn": "এটার দাম কত?"
     },
     {
       "sl": 18,
-      "en": "Please wait for a moment.",
-      "bn": "দয়া করে এক মুহূর্ত অপেক্ষা করুন।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "Please wait for a moment."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "দয়া করে এক মুহূর্ত অপেক্ষা করুন।"
-        }
-      }
+      "en": "That sounds like a good idea.",
+      "bn": "এটা ভালো ধারণা মনে হচ্ছে।"
     },
     {
       "sl": 19,
       "en": "I am learning English every day.",
-      "bn": "আমি প্রতিদিন ইংরেজি শিখছি।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "I am learning English every day."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমি প্রতিদিন ইংরেজি শিখছি।"
-        }
-      }
+      "bn": "আমি প্রতিদিন ইংরেজি শিখছি।"
     },
     {
       "sl": 20,
       "en": "Practice makes progress.",
-      "bn": "অনুশীলন করলে উন্নতি হয়।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "Practice makes progress."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "অনুশীলন করলে উন্নতি হয়।"
-        }
-      }
+      "bn": "অনুশীলন করলে উন্নতি হয়।"
     },
     {
       "sl": 21,
-      "en": "The weather is pleasant today.",
-      "bn": "আজ আবহাওয়া মনোরম।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "The weather is pleasant today."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আজ আবহাওয়া মনোরম।"
-        }
-      }
+      "en": "Could you repeat the question?",
+      "bn": "আপনি কি প্রশ্নটি আবার বলবেন?"
     },
     {
       "sl": 22,
-      "en": "I usually wake up early.",
-      "bn": "আমি সাধারণত ভোরে ঘুম থেকে উঠি।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "I usually wake up early."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমি সাধারণত ভোরে ঘুম থেকে উঠি।"
-        }
-      }
+      "en": "I agree with your opinion.",
+      "bn": "আমি আপনার মতের সঙ্গে একমত।"
     },
     {
       "sl": 23,
-      "en": "She is reading a book.",
-      "bn": "সে একটি বই পড়ছে।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "She is reading a book."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "সে একটি বই পড়ছে।"
-        }
-      }
+      "en": "I have finished my homework.",
+      "bn": "আমি আমার বাড়ির কাজ শেষ করেছি।"
     },
     {
       "sl": 24,
-      "en": "They are playing in the field.",
-      "bn": "তারা মাঠে খেলছে।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "They are playing in the field."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "তারা মাঠে খেলছে।"
-        }
-      }
+      "en": "The weather is pleasant today.",
+      "bn": "আজ আবহাওয়া মনোরম।"
     },
     {
       "sl": 25,
-      "en": "We should respect everyone.",
-      "bn": "আমাদের সবার প্রতি শ্রদ্ধাশীল হওয়া উচিত।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "We should respect everyone."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমাদের সবার প্রতি শ্রদ্ধাশীল হওয়া উচিত।"
-        }
-      }
+      "en": "Please turn off the light.",
+      "bn": "দয়া করে বাতিটি বন্ধ করুন।"
     },
     {
       "sl": 26,
-      "en": "Please keep the door open.",
-      "bn": "দয়া করে দরজাটি খোলা রাখুন।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "Please keep the door open."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "দয়া করে দরজাটি খোলা রাখুন।"
-        }
-      }
+      "en": "Keep your books on the table.",
+      "bn": "তোমার বইগুলো টেবিলের ওপর রাখো।"
     },
     {
       "sl": 27,
-      "en": "I have finished my homework.",
-      "bn": "আমি আমার বাড়ির কাজ শেষ করেছি।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "I have finished my homework."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমি আমার বাড়ির কাজ শেষ করেছি।"
-        }
-      }
+      "en": "We are going to the market.",
+      "bn": "আমরা বাজারে যাচ্ছি।"
     },
     {
       "sl": 28,
-      "en": "When does the train leave?",
-      "bn": "ট্রেন কখন ছাড়বে?",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "When does the train leave?"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "ট্রেন কখন ছাড়বে?"
-        }
-      }
+      "en": "She is reading a useful book.",
+      "bn": "সে একটি উপকারী বই পড়ছে।"
     },
     {
       "sl": 29,
-      "en": "I am looking for the railway station.",
-      "bn": "আমি রেলস্টেশন খুঁজছি।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "I am looking for the railway station."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমি রেলস্টেশন খুঁজছি।"
-        }
-      }
+      "en": "They arrived early this morning.",
+      "bn": "তারা আজ সকালে তাড়াতাড়ি পৌঁছেছে।"
     },
     {
       "sl": 30,
-      "en": "This is a useful lesson.",
-      "bn": "এটি একটি উপকারী পাঠ।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "This is a useful lesson."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "এটি একটি উপকারী পাঠ।"
-        }
-      }
+      "en": "I would like a glass of water.",
+      "bn": "আমি এক গ্লাস পানি চাই।"
     },
     {
       "sl": 31,
-      "en": "Can I ask you a question?",
-      "bn": "আমি কি আপনাকে একটি প্রশ্ন করতে পারি?",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "Can I ask you a question?"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমি কি আপনাকে একটি প্রশ্ন করতে পারি?"
-        }
-      }
+      "en": "Do you have any questions?",
+      "bn": "আপনার কি কোনো প্রশ্ন আছে?"
     },
     {
       "sl": 32,
-      "en": "Your idea sounds interesting.",
-      "bn": "আপনার ধারণাটি আকর্ষণীয় মনে হচ্ছে।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "Your idea sounds interesting."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আপনার ধারণাটি আকর্ষণীয় মনে হচ্ছে।"
-        }
-      }
+      "en": "The meeting starts at ten.",
+      "bn": "সভাটি দশটায় শুরু হবে।"
     },
     {
       "sl": 33,
-      "en": "I agree with your opinion.",
-      "bn": "আমি আপনার মতের সঙ্গে একমত।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "I agree with your opinion."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমি আপনার মতের সঙ্গে একমত।"
-        }
-      }
+      "en": "I need some time to prepare.",
+      "bn": "প্রস্তুতি নেওয়ার জন্য আমার কিছু সময় দরকার।"
     },
     {
       "sl": 34,
-      "en": "I am sorry for being late.",
-      "bn": "দেরি হওয়ার জন্য আমি দুঃখিত।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "I am sorry for being late."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "দেরি হওয়ার জন্য আমি দুঃখিত।"
-        }
-      }
+      "en": "Please write your answer clearly.",
+      "bn": "দয়া করে আপনার উত্তরটি পরিষ্কারভাবে লিখুন।"
     },
     {
       "sl": 35,
-      "en": "No problem at all.",
-      "bn": "একদম কোনো সমস্যা নেই।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "No problem at all."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "একদম কোনো সমস্যা নেই।"
-        }
-      }
+      "en": "This road leads to the station.",
+      "bn": "এই রাস্তা স্টেশনের দিকে গেছে।"
     },
     {
       "sl": 36,
-      "en": "Please write it in your notebook.",
-      "bn": "দয়া করে এটি আপনার খাতায় লিখুন।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "Please write it in your notebook."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "দয়া করে এটি আপনার খাতায় লিখুন।"
-        }
-      }
+      "en": "My family supports my studies.",
+      "bn": "আমার পরিবার আমার পড়াশোনায় সহায়তা করে।"
     },
     {
       "sl": 37,
-      "en": "The library is closed today.",
-      "bn": "আজ লাইব্রেরি বন্ধ।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "The library is closed today."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আজ লাইব্রেরি বন্ধ।"
-        }
-      }
+      "en": "We should respect other people.",
+      "bn": "আমাদের অন্য মানুষকে সম্মান করা উচিত।"
     },
     {
       "sl": 38,
-      "en": "I need some information.",
-      "bn": "আমার কিছু তথ্য দরকার।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "I need some information."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমার কিছু তথ্য দরকার।"
-        }
-      }
+      "en": "The train is running late.",
+      "bn": "ট্রেনটি দেরিতে চলছে।"
     },
     {
       "sl": 39,
-      "en": "Let us start the lesson.",
-      "bn": "চলুন পাঠটি শুরু করি।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "Let us start the lesson."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "চলুন পাঠটি শুরু করি।"
-        }
-      }
+      "en": "I forgot to bring my notebook.",
+      "bn": "আমি আমার খাতা আনতে ভুলে গেছি।"
     },
     {
       "sl": 40,
-      "en": "Do not forget your umbrella.",
-      "bn": "আপনার ছাতাটি নিতে ভুলবেন না।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "Do not forget your umbrella."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আপনার ছাতাটি নিতে ভুলবেন না।"
-        }
-      }
+      "en": "Can I borrow your pen?",
+      "bn": "আমি কি আপনার কলমটি ধার নিতে পারি?"
     },
     {
       "sl": 41,
-      "en": "My family lives in a small town.",
-      "bn": "আমার পরিবার একটি ছোট শহরে থাকে।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "My family lives in a small town."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমার পরিবার একটি ছোট শহরে থাকে।"
-        }
-      }
+      "en": "Please check the spelling again.",
+      "bn": "দয়া করে বানানটি আবার পরীক্ষা করুন।"
     },
     {
       "sl": 42,
-      "en": "The shop opens at nine o'clock.",
-      "bn": "দোকানটি নয়টায় খোলে।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "The shop opens at nine o'clock."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "দোকানটি নয়টায় খোলে।"
-        }
-      }
+      "en": "The children are playing outside.",
+      "bn": "শিশুরা বাইরে খেলছে।"
     },
     {
       "sl": 43,
-      "en": "I enjoy listening to music.",
-      "bn": "আমি গান শুনতে উপভোগ করি।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "I enjoy listening to music."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমি গান শুনতে উপভোগ করি।"
-        }
-      }
+      "en": "Honesty is an important quality.",
+      "bn": "সততা একটি গুরুত্বপূর্ণ গুণ।"
     },
     {
       "sl": 44,
-      "en": "Could you show me the way?",
-      "bn": "আপনি কি আমাকে পথটি দেখাতে পারবেন?",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "Could you show me the way?"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আপনি কি আমাকে পথটি দেখাতে পারবেন?"
-        }
-      }
+      "en": "I usually wake up early.",
+      "bn": "আমি সাধারণত ভোরে ঘুম থেকে উঠি।"
     },
     {
       "sl": 45,
-      "en": "I will be there on time.",
-      "bn": "আমি সময়মতো সেখানে থাকব।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "I will be there on time."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমি সময়মতো সেখানে থাকব।"
-        }
-      }
+      "en": "We have enough food for everyone.",
+      "bn": "সবার জন্য আমাদের যথেষ্ট খাবার আছে।"
     },
     {
       "sl": 46,
-      "en": "Honesty is the best policy.",
-      "bn": "সততাই সর্বোত্তম নীতি।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "Honesty is the best policy."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "সততাই সর্বোত্তম নীতি।"
-        }
-      }
+      "en": "The shop closes at night.",
+      "bn": "দোকানটি রাতে বন্ধ হয়।"
     },
     {
       "sl": 47,
-      "en": "Please turn off the light.",
-      "bn": "দয়া করে বাতিটি বন্ধ করুন।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "Please turn off the light."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "দয়া করে বাতিটি বন্ধ করুন।"
-        }
-      }
+      "en": "I am happy to meet you.",
+      "bn": "আপনার সঙ্গে দেখা হয়ে আমি আনন্দিত।"
     },
     {
       "sl": 48,
-      "en": "We are ready for the exam.",
-      "bn": "আমরা পরীক্ষার জন্য প্রস্তুত।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "We are ready for the exam."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আমরা পরীক্ষার জন্য প্রস্তুত।"
-        }
-      }
+      "en": "Please keep the room clean.",
+      "bn": "দয়া করে ঘরটি পরিষ্কার রাখুন।"
     },
     {
       "sl": 49,
-      "en": "I hope you have a good day.",
-      "bn": "আশা করি আপনার দিনটি ভালো কাটবে।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "I hope you have a good day."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আশা করি আপনার দিনটি ভালো কাটবে।"
-        }
-      }
+      "en": "Success comes through regular effort.",
+      "bn": "নিয়মিত প্রচেষ্টার মাধ্যমে সাফল্য আসে।"
     },
     {
       "sl": 50,
       "en": "See you again tomorrow.",
-      "bn": "আগামীকাল আবার দেখা হবে।",
-      "tts": {
-        "en": {
-          "lang": "en-US",
-          "text": "See you again tomorrow."
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আগামীকাল আবার দেখা হবে।"
-        }
-      }
+      "bn": "আগামীকাল আবার দেখা হবে।"
     }
   ]
 }

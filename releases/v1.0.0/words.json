@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "dataVersion": "v1.0.0",
   "date": "2026-12-12",
-  "topic": "Words",
+  "topic": "LearningEn Foundation Release",
   "ttsPolicy": {
     "provider": "auto",
     "defaultEnglishLang": "en-US",
@@ -13,1253 +13,353 @@
   "words": [
     {
       "sl": 1,
-      "word": "abundant",
-      "synonym": "plentiful",
-      "antonym": "scarce",
-      "bn": "প্রচুর",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "abundant"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "plentiful"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "scarce"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "প্রচুর"
-        }
-      }
+      "word": "ability",
+      "synonym": "skill",
+      "antonym": "inability",
+      "bn": "ক্ষমতা"
     },
     {
       "sl": 2,
-      "word": "accurate",
-      "synonym": "correct",
-      "antonym": "inaccurate",
-      "bn": "সঠিক",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "accurate"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "correct"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "inaccurate"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "সঠিক"
-        }
-      }
+      "word": "achievement",
+      "synonym": "success",
+      "antonym": "failure",
+      "bn": "অর্জন"
     },
     {
       "sl": 3,
-      "word": "ancient",
-      "synonym": "old",
-      "antonym": "modern",
-      "bn": "প্রাচীন",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "ancient"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "old"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "modern"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "প্রাচীন"
-        }
-      }
+      "word": "advice",
+      "synonym": "guidance",
+      "antonym": "misguidance",
+      "bn": "পরামর্শ"
     },
     {
       "sl": 4,
-      "word": "brave",
-      "synonym": "courageous",
-      "antonym": "cowardly",
-      "bn": "সাহসী",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "brave"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "courageous"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "cowardly"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "সাহসী"
-        }
-      }
+      "word": "agreement",
+      "synonym": "approval",
+      "antonym": "disagreement",
+      "bn": "সম্মতি"
     },
     {
       "sl": 5,
-      "word": "bright",
-      "synonym": "shining",
-      "antonym": "dull",
-      "bn": "উজ্জ্বল",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "bright"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "shining"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "dull"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "উজ্জ্বল"
-        }
-      }
+      "word": "attention",
+      "synonym": "focus",
+      "antonym": "distraction",
+      "bn": "মনোযোগ"
     },
     {
       "sl": 6,
-      "word": "calm",
-      "synonym": "peaceful",
-      "antonym": "agitated",
-      "bn": "শান্ত",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "calm"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "peaceful"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "agitated"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "শান্ত"
-        }
-      }
+      "word": "beauty",
+      "synonym": "loveliness",
+      "antonym": "ugliness",
+      "bn": "সৌন্দর্য"
     },
     {
       "sl": 7,
-      "word": "careful",
-      "synonym": "cautious",
-      "antonym": "careless",
-      "bn": "সতর্ক",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "careful"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "cautious"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "careless"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "সতর্ক"
-        }
-      }
+      "word": "bravery",
+      "synonym": "courage",
+      "antonym": "cowardice",
+      "bn": "সাহসিকতা"
     },
     {
       "sl": 8,
-      "word": "cheap",
-      "synonym": "inexpensive",
-      "antonym": "expensive",
-      "bn": "সস্তা",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "cheap"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "inexpensive"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "expensive"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "সস্তা"
-        }
-      }
+      "word": "careful",
+      "synonym": "cautious",
+      "antonym": "careless",
+      "bn": "সতর্ক"
     },
     {
       "sl": 9,
-      "word": "clean",
-      "synonym": "neat",
-      "antonym": "dirty",
-      "bn": "পরিষ্কার",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "clean"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "neat"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "dirty"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "পরিষ্কার"
-        }
-      }
+      "word": "change",
+      "synonym": "alteration",
+      "antonym": "stability",
+      "bn": "পরিবর্তন"
     },
     {
       "sl": 10,
-      "word": "clever",
-      "synonym": "intelligent",
-      "antonym": "foolish",
-      "bn": "বুদ্ধিমান",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "clever"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "intelligent"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "foolish"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "বুদ্ধিমান"
-        }
-      }
+      "word": "choice",
+      "synonym": "option",
+      "antonym": "rejection",
+      "bn": "পছন্দ"
     },
     {
       "sl": 11,
-      "word": "common",
-      "synonym": "usual",
-      "antonym": "rare",
-      "bn": "সাধারণ",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "common"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "usual"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "rare"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "সাধারণ"
-        }
-      }
+      "word": "comfort",
+      "synonym": "ease",
+      "antonym": "discomfort",
+      "bn": "আরাম"
     },
     {
       "sl": 12,
-      "word": "complex",
-      "synonym": "complicated",
-      "antonym": "simple",
-      "bn": "জটিল",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "complex"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "complicated"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "simple"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "জটিল"
-        }
-      }
+      "word": "courage",
+      "synonym": "bravery",
+      "antonym": "fear",
+      "bn": "সাহস"
     },
     {
       "sl": 13,
-      "word": "confident",
-      "synonym": "self-assured",
-      "antonym": "uncertain",
-      "bn": "আত্মবিশ্বাসী",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "confident"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "self-assured"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "uncertain"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আত্মবিশ্বাসী"
-        }
-      }
+      "word": "culture",
+      "synonym": "tradition",
+      "antonym": "—",
+      "bn": "সংস্কৃতি"
     },
     {
       "sl": 14,
-      "word": "create",
-      "synonym": "make",
-      "antonym": "destroy",
-      "bn": "তৈরি করা",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "create"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "make"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "destroy"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "তৈরি করা"
-        }
-      }
+      "word": "danger",
+      "synonym": "risk",
+      "antonym": "safety",
+      "bn": "বিপদ"
     },
     {
       "sl": 15,
-      "word": "cruel",
-      "synonym": "unkind",
-      "antonym": "kind",
-      "bn": "নিষ্ঠুর",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "cruel"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "unkind"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "kind"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "নিষ্ঠুর"
-        }
-      }
+      "word": "decision",
+      "synonym": "choice",
+      "antonym": "hesitation",
+      "bn": "সিদ্ধান্ত"
     },
     {
       "sl": 16,
-      "word": "dangerous",
-      "synonym": "risky",
-      "antonym": "safe",
-      "bn": "বিপজ্জনক",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "dangerous"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "risky"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "safe"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "বিপজ্জনক"
-        }
-      }
+      "word": "education",
+      "synonym": "learning",
+      "antonym": "ignorance",
+      "bn": "শিক্ষা"
     },
     {
       "sl": 17,
-      "word": "dark",
-      "synonym": "dim",
-      "antonym": "bright",
-      "bn": "অন্ধকার",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "dark"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "dim"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "bright"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "অন্ধকার"
-        }
-      }
+      "word": "effort",
+      "synonym": "attempt",
+      "antonym": "inaction",
+      "bn": "প্রচেষ্টা"
     },
     {
       "sl": 18,
-      "word": "deep",
-      "synonym": "profound",
-      "antonym": "shallow",
-      "bn": "গভীর",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "deep"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "profound"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "shallow"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "গভীর"
-        }
-      }
+      "word": "energy",
+      "synonym": "power",
+      "antonym": "weakness",
+      "bn": "শক্তি"
     },
     {
       "sl": 19,
-      "word": "difficult",
-      "synonym": "hard",
-      "antonym": "easy",
-      "bn": "কঠিন",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "difficult"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "hard"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "easy"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "কঠিন"
-        }
-      }
+      "word": "example",
+      "synonym": "instance",
+      "antonym": "—",
+      "bn": "উদাহরণ"
     },
     {
       "sl": 20,
-      "word": "early",
-      "synonym": "ahead of time",
-      "antonym": "late",
-      "bn": "আগে",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "early"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "ahead of time"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "late"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আগে"
-        }
-      }
+      "word": "experience",
+      "synonym": "practice",
+      "antonym": "inexperience",
+      "bn": "অভিজ্ঞতা"
     },
     {
       "sl": 21,
-      "word": "empty",
-      "synonym": "vacant",
-      "antonym": "full",
-      "bn": "খালি",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "empty"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "vacant"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "full"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "খালি"
-        }
-      }
+      "word": "freedom",
+      "synonym": "liberty",
+      "antonym": "captivity",
+      "bn": "স্বাধীনতা"
     },
     {
       "sl": 22,
-      "word": "enormous",
-      "synonym": "huge",
-      "antonym": "tiny",
-      "bn": "বিশাল",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "enormous"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "huge"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "tiny"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "বিশাল"
-        }
-      }
+      "word": "friendship",
+      "synonym": "companionship",
+      "antonym": "enmity",
+      "bn": "বন্ধুত্ব"
     },
     {
       "sl": 23,
-      "word": "famous",
-      "synonym": "well-known",
-      "antonym": "unknown",
-      "bn": "বিখ্যাত",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "famous"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "well-known"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "unknown"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "বিখ্যাত"
-        }
-      }
-    },
-    {
-      "sl": 24,
-      "word": "fast",
-      "synonym": "quick",
-      "antonym": "slow",
-      "bn": "দ্রুত",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "fast"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "quick"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "slow"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "দ্রুত"
-        }
-      }
-    },
-    {
-      "sl": 25,
-      "word": "fertile",
-      "synonym": "productive",
-      "antonym": "barren",
-      "bn": "উর্বর",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "fertile"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "productive"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "barren"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "উর্বর"
-        }
-      }
-    },
-    {
-      "sl": 26,
-      "word": "frequent",
-      "synonym": "common",
-      "antonym": "rare",
-      "bn": "ঘনঘন",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "frequent"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "common"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "rare"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "ঘনঘন"
-        }
-      }
-    },
-    {
-      "sl": 27,
-      "word": "friendly",
-      "synonym": "kind",
-      "antonym": "hostile",
-      "bn": "বন্ধুত্বপূর্ণ",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "friendly"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "kind"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "hostile"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "বন্ধুত্বপূর্ণ"
-        }
-      }
-    },
-    {
-      "sl": 28,
       "word": "generous",
       "synonym": "giving",
       "antonym": "selfish",
-      "bn": "উদার",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "generous"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "giving"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "selfish"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "উদার"
-        }
-      }
+      "bn": "উদার"
     },
     {
-      "sl": 29,
+      "sl": 24,
       "word": "gentle",
-      "synonym": "mild",
+      "synonym": "kind",
       "antonym": "rough",
-      "bn": "কোমল",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "gentle"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "mild"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "rough"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "কোমল"
-        }
-      }
+      "bn": "নম্র"
     },
     {
-      "sl": 30,
-      "word": "genuine",
-      "synonym": "authentic",
-      "antonym": "fake",
-      "bn": "আসল",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "genuine"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "authentic"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "fake"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আসল"
-        }
-      }
+      "sl": 25,
+      "word": "growth",
+      "synonym": "development",
+      "antonym": "decline",
+      "bn": "বৃদ্ধি"
     },
     {
-      "sl": 31,
-      "word": "glad",
-      "synonym": "happy",
-      "antonym": "sad",
-      "bn": "আনন্দিত",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "glad"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "happy"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "sad"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আনন্দিত"
-        }
-      }
+      "sl": 26,
+      "word": "health",
+      "synonym": "wellness",
+      "antonym": "illness",
+      "bn": "স্বাস্থ্য"
     },
     {
-      "sl": 32,
-      "word": "graceful",
-      "synonym": "elegant",
-      "antonym": "awkward",
-      "bn": "সুশ্রী",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "graceful"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "elegant"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "awkward"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "সুশ্রী"
-        }
-      }
-    },
-    {
-      "sl": 33,
+      "sl": 27,
       "word": "honest",
       "synonym": "truthful",
       "antonym": "dishonest",
-      "bn": "সৎ",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "honest"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "truthful"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "dishonest"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "সৎ"
-        }
-      }
+      "bn": "সৎ"
+    },
+    {
+      "sl": 28,
+      "word": "hope",
+      "synonym": "expectation",
+      "antonym": "despair",
+      "bn": "আশা"
+    },
+    {
+      "sl": 29,
+      "word": "idea",
+      "synonym": "thought",
+      "antonym": "—",
+      "bn": "ধারণা"
+    },
+    {
+      "sl": 30,
+      "word": "knowledge",
+      "synonym": "understanding",
+      "antonym": "ignorance",
+      "bn": "জ্ঞান"
+    },
+    {
+      "sl": 31,
+      "word": "language",
+      "synonym": "speech",
+      "antonym": "—",
+      "bn": "ভাষা"
+    },
+    {
+      "sl": 32,
+      "word": "memory",
+      "synonym": "recollection",
+      "antonym": "forgetfulness",
+      "bn": "স্মৃতি"
+    },
+    {
+      "sl": 33,
+      "word": "nature",
+      "synonym": "environment",
+      "antonym": "—",
+      "bn": "প্রকৃতি"
     },
     {
       "sl": 34,
-      "word": "humble",
-      "synonym": "modest",
-      "antonym": "proud",
-      "bn": "বিনয়ী",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "humble"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "modest"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "proud"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "বিনয়ী"
-        }
-      }
+      "word": "patience",
+      "synonym": "tolerance",
+      "antonym": "impatience",
+      "bn": "ধৈর্য"
     },
     {
       "sl": 35,
-      "word": "important",
-      "synonym": "significant",
-      "antonym": "trivial",
-      "bn": "গুরুত্বপূর্ণ",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "important"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "significant"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "trivial"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "গুরুত্বপূর্ণ"
-        }
-      }
+      "word": "peace",
+      "synonym": "calm",
+      "antonym": "conflict",
+      "bn": "শান্তি"
     },
     {
       "sl": 36,
-      "word": "include",
-      "synonym": "contain",
-      "antonym": "exclude",
-      "bn": "অন্তর্ভুক্ত করা",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "include"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "contain"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "exclude"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "অন্তর্ভুক্ত করা"
-        }
-      }
-    },
-    {
-      "sl": 37,
-      "word": "increase",
-      "synonym": "grow",
-      "antonym": "decrease",
-      "bn": "বৃদ্ধি করা",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "increase"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "grow"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "decrease"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "বৃদ্ধি করা"
-        }
-      }
-    },
-    {
-      "sl": 38,
-      "word": "lazy",
-      "synonym": "idle",
-      "antonym": "active",
-      "bn": "অলস",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "lazy"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "idle"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "active"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "অলস"
-        }
-      }
-    },
-    {
-      "sl": 39,
-      "word": "loyal",
-      "synonym": "faithful",
-      "antonym": "disloyal",
-      "bn": "বিশ্বস্ত",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "loyal"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "faithful"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "disloyal"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "বিশ্বস্ত"
-        }
-      }
-    },
-    {
-      "sl": 40,
-      "word": "major",
-      "synonym": "main",
-      "antonym": "minor",
-      "bn": "প্রধান",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "major"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "main"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "minor"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "প্রধান"
-        }
-      }
-    },
-    {
-      "sl": 41,
-      "word": "narrow",
-      "synonym": "slim",
-      "antonym": "wide",
-      "bn": "সরু",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "narrow"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "slim"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "wide"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "সরু"
-        }
-      }
-    },
-    {
-      "sl": 42,
-      "word": "optimistic",
-      "synonym": "hopeful",
-      "antonym": "pessimistic",
-      "bn": "আশাবাদী",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "optimistic"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "hopeful"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "pessimistic"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "আশাবাদী"
-        }
-      }
-    },
-    {
-      "sl": 43,
-      "word": "patient",
-      "synonym": "tolerant",
-      "antonym": "impatient",
-      "bn": "ধৈর্যশীল",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "patient"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "tolerant"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "impatient"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "ধৈর্যশীল"
-        }
-      }
-    },
-    {
-      "sl": 44,
       "word": "polite",
       "synonym": "courteous",
       "antonym": "rude",
-      "bn": "ভদ্র",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "polite"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "courteous"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "rude"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "ভদ্র"
-        }
-      }
+      "bn": "ভদ্র"
+    },
+    {
+      "sl": 37,
+      "word": "progress",
+      "synonym": "improvement",
+      "antonym": "decline",
+      "bn": "অগ্রগতি"
+    },
+    {
+      "sl": 38,
+      "word": "purpose",
+      "synonym": "aim",
+      "antonym": "aimlessness",
+      "bn": "উদ্দেশ্য"
+    },
+    {
+      "sl": 39,
+      "word": "quality",
+      "synonym": "standard",
+      "antonym": "inferiority",
+      "bn": "গুণমান"
+    },
+    {
+      "sl": 40,
+      "word": "reason",
+      "synonym": "cause",
+      "antonym": "result",
+      "bn": "কারণ"
+    },
+    {
+      "sl": 41,
+      "word": "respect",
+      "synonym": "regard",
+      "antonym": "disrespect",
+      "bn": "সম্মান"
+    },
+    {
+      "sl": 42,
+      "word": "responsible",
+      "synonym": "accountable",
+      "antonym": "irresponsible",
+      "bn": "দায়িত্বশীল"
+    },
+    {
+      "sl": 43,
+      "word": "safety",
+      "synonym": "protection",
+      "antonym": "danger",
+      "bn": "নিরাপত্তা"
+    },
+    {
+      "sl": 44,
+      "word": "science",
+      "synonym": "knowledge",
+      "antonym": "—",
+      "bn": "বিজ্ঞান"
     },
     {
       "sl": 45,
-      "word": "precious",
-      "synonym": "valuable",
-      "antonym": "worthless",
-      "bn": "মূল্যবান",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "precious"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "valuable"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "worthless"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "মূল্যবান"
-        }
-      }
+      "word": "strength",
+      "synonym": "power",
+      "antonym": "weakness",
+      "bn": "শক্তি"
     },
     {
       "sl": 46,
-      "word": "quiet",
-      "synonym": "silent",
-      "antonym": "noisy",
-      "bn": "নীরব",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "quiet"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "silent"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "noisy"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "নীরব"
-        }
-      }
+      "word": "success",
+      "synonym": "achievement",
+      "antonym": "failure",
+      "bn": "সাফল্য"
     },
     {
       "sl": 47,
-      "word": "rapid",
-      "synonym": "swift",
-      "antonym": "slow",
-      "bn": "দ্রুত",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "rapid"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "swift"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "slow"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "দ্রুত"
-        }
-      }
+      "word": "thought",
+      "synonym": "idea",
+      "antonym": "—",
+      "bn": "চিন্তা"
     },
     {
       "sl": 48,
-      "word": "simple",
-      "synonym": "easy",
-      "antonym": "complicated",
-      "bn": "সহজ",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "simple"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "easy"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "complicated"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "সহজ"
-        }
-      }
+      "word": "truth",
+      "synonym": "fact",
+      "antonym": "falsehood",
+      "bn": "সত্য"
     },
     {
       "sl": 49,
-      "word": "victory",
-      "synonym": "triumph",
-      "antonym": "defeat",
-      "bn": "বিজয়",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "victory"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "triumph"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "defeat"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "বিজয়"
-        }
-      }
+      "word": "useful",
+      "synonym": "helpful",
+      "antonym": "useless",
+      "bn": "উপকারী"
     },
     {
       "sl": 50,
-      "word": "wise",
-      "synonym": "sensible",
-      "antonym": "foolish",
-      "bn": "জ্ঞানী",
-      "tts": {
-        "word": {
-          "lang": "en-US",
-          "text": "wise"
-        },
-        "synonym": {
-          "lang": "en-US",
-          "text": "sensible"
-        },
-        "antonym": {
-          "lang": "en-US",
-          "text": "foolish"
-        },
-        "bn": {
-          "lang": "bn-BD",
-          "text": "জ্ঞানী"
-        }
-      }
+      "word": "wisdom",
+      "synonym": "good judgment",
+      "antonym": "foolishness",
+      "bn": "প্রজ্ঞা"
     }
   ]
 }
