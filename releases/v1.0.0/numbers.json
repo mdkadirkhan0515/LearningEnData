@@ -1,0 +1,1015 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataVersion": "v1.0.0",
+  "date": "2026-12-12",
+  "topic": "Numbers",
+  "ttsPolicy": {
+    "provider": "auto",
+    "defaultEnglishLang": "en-US",
+    "defaultBanglaLang": "bn-BD",
+    "fallbackToLocal": true,
+    "cacheAudio": true
+  },
+  "numbers": [
+    {
+      "sl": 1,
+      "singular": "book",
+      "plural": "books",
+      "bn": "বই",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "book"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "books"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বই"
+        }
+      }
+    },
+    {
+      "sl": 2,
+      "singular": "apple",
+      "plural": "apples",
+      "bn": "আপেল",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "apple"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "apples"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আপেল"
+        }
+      }
+    },
+    {
+      "sl": 3,
+      "singular": "child",
+      "plural": "children",
+      "bn": "শিশু",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "child"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "children"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "শিশু"
+        }
+      }
+    },
+    {
+      "sl": 4,
+      "singular": "man",
+      "plural": "men",
+      "bn": "পুরুষ",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "man"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "men"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পুরুষ"
+        }
+      }
+    },
+    {
+      "sl": 5,
+      "singular": "woman",
+      "plural": "women",
+      "bn": "নারী",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "woman"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "women"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "নারী"
+        }
+      }
+    },
+    {
+      "sl": 6,
+      "singular": "person",
+      "plural": "people",
+      "bn": "ব্যক্তি",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "person"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "people"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ব্যক্তি"
+        }
+      }
+    },
+    {
+      "sl": 7,
+      "singular": "foot",
+      "plural": "feet",
+      "bn": "পা",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "foot"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "feet"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পা"
+        }
+      }
+    },
+    {
+      "sl": 8,
+      "singular": "tooth",
+      "plural": "teeth",
+      "bn": "দাঁত",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "tooth"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "teeth"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দাঁত"
+        }
+      }
+    },
+    {
+      "sl": 9,
+      "singular": "mouse",
+      "plural": "mice",
+      "bn": "ইঁদুর",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "mouse"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "mice"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ইঁদুর"
+        }
+      }
+    },
+    {
+      "sl": 10,
+      "singular": "goose",
+      "plural": "geese",
+      "bn": "রাজহাঁস",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "goose"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "geese"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "রাজহাঁস"
+        }
+      }
+    },
+    {
+      "sl": 11,
+      "singular": "ox",
+      "plural": "oxen",
+      "bn": "বলদ",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "ox"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "oxen"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বলদ"
+        }
+      }
+    },
+    {
+      "sl": 12,
+      "singular": "sheep",
+      "plural": "sheep",
+      "bn": "ভেড়া",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "sheep"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "sheep"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ভেড়া"
+        }
+      }
+    },
+    {
+      "sl": 13,
+      "singular": "deer",
+      "plural": "deer",
+      "bn": "হরিণ",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "deer"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "deer"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "হরিণ"
+        }
+      }
+    },
+    {
+      "sl": 14,
+      "singular": "fish",
+      "plural": "fish",
+      "bn": "মাছ",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "fish"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "fish"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "মাছ"
+        }
+      }
+    },
+    {
+      "sl": 15,
+      "singular": "species",
+      "plural": "species",
+      "bn": "প্রজাতি",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "species"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "species"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "প্রজাতি"
+        }
+      }
+    },
+    {
+      "sl": 16,
+      "singular": "series",
+      "plural": "series",
+      "bn": "ধারাবাহিক",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "series"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "series"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ধারাবাহিক"
+        }
+      }
+    },
+    {
+      "sl": 17,
+      "singular": "city",
+      "plural": "cities",
+      "bn": "শহর",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "city"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "cities"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "শহর"
+        }
+      }
+    },
+    {
+      "sl": 18,
+      "singular": "baby",
+      "plural": "babies",
+      "bn": "শিশু",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "baby"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "babies"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "শিশু"
+        }
+      }
+    },
+    {
+      "sl": 19,
+      "singular": "lady",
+      "plural": "ladies",
+      "bn": "মহিলা",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "lady"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "ladies"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "মহিলা"
+        }
+      }
+    },
+    {
+      "sl": 20,
+      "singular": "story",
+      "plural": "stories",
+      "bn": "গল্প",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "story"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "stories"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "গল্প"
+        }
+      }
+    },
+    {
+      "sl": 21,
+      "singular": "box",
+      "plural": "boxes",
+      "bn": "বাক্স",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "box"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "boxes"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বাক্স"
+        }
+      }
+    },
+    {
+      "sl": 22,
+      "singular": "bus",
+      "plural": "buses",
+      "bn": "বাস",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "bus"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "buses"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বাস"
+        }
+      }
+    },
+    {
+      "sl": 23,
+      "singular": "watch",
+      "plural": "watches",
+      "bn": "ঘড়ি",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "watch"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "watches"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ঘড়ি"
+        }
+      }
+    },
+    {
+      "sl": 24,
+      "singular": "dish",
+      "plural": "dishes",
+      "bn": "থালা",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "dish"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "dishes"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "থালা"
+        }
+      }
+    },
+    {
+      "sl": 25,
+      "singular": "class",
+      "plural": "classes",
+      "bn": "শ্রেণি",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "class"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "classes"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "শ্রেণি"
+        }
+      }
+    },
+    {
+      "sl": 26,
+      "singular": "church",
+      "plural": "churches",
+      "bn": "গির্জা",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "church"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "churches"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "গির্জা"
+        }
+      }
+    },
+    {
+      "sl": 27,
+      "singular": "leaf",
+      "plural": "leaves",
+      "bn": "পাতা",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "leaf"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "leaves"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পাতা"
+        }
+      }
+    },
+    {
+      "sl": 28,
+      "singular": "wolf",
+      "plural": "wolves",
+      "bn": "নেকড়ে",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "wolf"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "wolves"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "নেকড়ে"
+        }
+      }
+    },
+    {
+      "sl": 29,
+      "singular": "knife",
+      "plural": "knives",
+      "bn": "ছুরি",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "knife"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "knives"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ছুরি"
+        }
+      }
+    },
+    {
+      "sl": 30,
+      "singular": "wife",
+      "plural": "wives",
+      "bn": "স্ত্রী",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "wife"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "wives"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "স্ত্রী"
+        }
+      }
+    },
+    {
+      "sl": 31,
+      "singular": "life",
+      "plural": "lives",
+      "bn": "জীবন",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "life"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "lives"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "জীবন"
+        }
+      }
+    },
+    {
+      "sl": 32,
+      "singular": "shelf",
+      "plural": "shelves",
+      "bn": "তাক",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "shelf"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "shelves"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "তাক"
+        }
+      }
+    },
+    {
+      "sl": 33,
+      "singular": "loaf",
+      "plural": "loaves",
+      "bn": "পাউরুটি",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "loaf"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "loaves"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পাউরুটি"
+        }
+      }
+    },
+    {
+      "sl": 34,
+      "singular": "potato",
+      "plural": "potatoes",
+      "bn": "আলু",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "potato"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "potatoes"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আলু"
+        }
+      }
+    },
+    {
+      "sl": 35,
+      "singular": "tomato",
+      "plural": "tomatoes",
+      "bn": "টমেটো",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "tomato"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "tomatoes"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "টমেটো"
+        }
+      }
+    },
+    {
+      "sl": 36,
+      "singular": "hero",
+      "plural": "heroes",
+      "bn": "বীর",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "hero"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "heroes"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বীর"
+        }
+      }
+    },
+    {
+      "sl": 37,
+      "singular": "photo",
+      "plural": "photos",
+      "bn": "ছবি",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "photo"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "photos"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ছবি"
+        }
+      }
+    },
+    {
+      "sl": 38,
+      "singular": "piano",
+      "plural": "pianos",
+      "bn": "পিয়ানো",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "piano"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "pianos"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পিয়ানো"
+        }
+      }
+    },
+    {
+      "sl": 39,
+      "singular": "roof",
+      "plural": "roofs",
+      "bn": "ছাদ",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "roof"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "roofs"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ছাদ"
+        }
+      }
+    },
+    {
+      "sl": 40,
+      "singular": "chief",
+      "plural": "chiefs",
+      "bn": "প্রধান",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "chief"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "chiefs"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "প্রধান"
+        }
+      }
+    },
+    {
+      "sl": 41,
+      "singular": "belief",
+      "plural": "beliefs",
+      "bn": "বিশ্বাস",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "belief"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "beliefs"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বিশ্বাস"
+        }
+      }
+    },
+    {
+      "sl": 42,
+      "singular": "day",
+      "plural": "days",
+      "bn": "দিন",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "day"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "days"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দিন"
+        }
+      }
+    },
+    {
+      "sl": 43,
+      "singular": "key",
+      "plural": "keys",
+      "bn": "চাবি",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "key"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "keys"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "চাবি"
+        }
+      }
+    },
+    {
+      "sl": 44,
+      "singular": "toy",
+      "plural": "toys",
+      "bn": "খেলনা",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "toy"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "toys"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "খেলনা"
+        }
+      }
+    },
+    {
+      "sl": 45,
+      "singular": "boy",
+      "plural": "boys",
+      "bn": "ছেলে",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "boy"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "boys"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ছেলে"
+        }
+      }
+    },
+    {
+      "sl": 46,
+      "singular": "country",
+      "plural": "countries",
+      "bn": "দেশ",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "country"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "countries"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দেশ"
+        }
+      }
+    },
+    {
+      "sl": 47,
+      "singular": "family",
+      "plural": "families",
+      "bn": "পরিবার",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "family"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "families"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পরিবার"
+        }
+      }
+    },
+    {
+      "sl": 48,
+      "singular": "half",
+      "plural": "halves",
+      "bn": "অর্ধেক",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "half"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "halves"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অর্ধেক"
+        }
+      }
+    },
+    {
+      "sl": 49,
+      "singular": "calf",
+      "plural": "calves",
+      "bn": "বাছুর",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "calf"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "calves"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বাছুর"
+        }
+      }
+    },
+    {
+      "sl": 50,
+      "singular": "analysis",
+      "plural": "analyses",
+      "bn": "বিশ্লেষণ",
+      "tts": {
+        "singular": {
+          "lang": "en-US",
+          "text": "analysis"
+        },
+        "plural": {
+          "lang": "en-US",
+          "text": "analyses"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বিশ্লেষণ"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1015 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataVersion": "v1.0.0",
+  "date": "2026-12-12",
+  "topic": "Prefixes",
+  "ttsPolicy": {
+    "provider": "auto",
+    "defaultEnglishLang": "en-US",
+    "defaultBanglaLang": "bn-BD",
+    "fallbackToLocal": true,
+    "cacheAudio": true
+  },
+  "prefixes": [
+    {
+      "sl": 1,
+      "baseWord": "happy",
+      "newWord": "unhappy",
+      "bn": "অসুখী",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "happy"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "unhappy"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অসুখী"
+        }
+      }
+    },
+    {
+      "sl": 2,
+      "baseWord": "kind",
+      "newWord": "unkind",
+      "bn": "নির্দয়",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "kind"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "unkind"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "নির্দয়"
+        }
+      }
+    },
+    {
+      "sl": 3,
+      "baseWord": "fair",
+      "newWord": "unfair",
+      "bn": "অন্যায়",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "fair"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "unfair"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অন্যায়"
+        }
+      }
+    },
+    {
+      "sl": 4,
+      "baseWord": "known",
+      "newWord": "unknown",
+      "bn": "অজানা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "known"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "unknown"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অজানা"
+        }
+      }
+    },
+    {
+      "sl": 5,
+      "baseWord": "clear",
+      "newWord": "unclear",
+      "bn": "অস্পষ্ট",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "clear"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "unclear"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অস্পষ্ট"
+        }
+      }
+    },
+    {
+      "sl": 6,
+      "baseWord": "able",
+      "newWord": "unable",
+      "bn": "অক্ষম",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "able"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "unable"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অক্ষম"
+        }
+      }
+    },
+    {
+      "sl": 7,
+      "baseWord": "usual",
+      "newWord": "unusual",
+      "bn": "অস্বাভাবিক",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "usual"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "unusual"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অস্বাভাবিক"
+        }
+      }
+    },
+    {
+      "sl": 8,
+      "baseWord": "safe",
+      "newWord": "unsafe",
+      "bn": "অনিরাপদ",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "safe"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "unsafe"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অনিরাপদ"
+        }
+      }
+    },
+    {
+      "sl": 9,
+      "baseWord": "true",
+      "newWord": "untrue",
+      "bn": "মিথ্যা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "true"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "untrue"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "মিথ্যা"
+        }
+      }
+    },
+    {
+      "sl": 10,
+      "baseWord": "do",
+      "newWord": "redo",
+      "bn": "আবার করা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "do"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "redo"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আবার করা"
+        }
+      }
+    },
+    {
+      "sl": 11,
+      "baseWord": "write",
+      "newWord": "rewrite",
+      "bn": "পুনরায় লেখা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "write"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "rewrite"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পুনরায় লেখা"
+        }
+      }
+    },
+    {
+      "sl": 12,
+      "baseWord": "build",
+      "newWord": "rebuild",
+      "bn": "পুনর্নির্মাণ",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "build"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "rebuild"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পুনর্নির্মাণ"
+        }
+      }
+    },
+    {
+      "sl": 13,
+      "baseWord": "use",
+      "newWord": "reuse",
+      "bn": "পুনর্ব্যবহার",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "use"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "reuse"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পুনর্ব্যবহার"
+        }
+      }
+    },
+    {
+      "sl": 14,
+      "baseWord": "pay",
+      "newWord": "repay",
+      "bn": "ফেরত দেওয়া",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "pay"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "repay"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ফেরত দেওয়া"
+        }
+      }
+    },
+    {
+      "sl": 15,
+      "baseWord": "play",
+      "newWord": "replay",
+      "bn": "আবার খেলা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "play"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "replay"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আবার খেলা"
+        }
+      }
+    },
+    {
+      "sl": 16,
+      "baseWord": "view",
+      "newWord": "review",
+      "bn": "পুনরালোচনা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "view"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "review"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পুনরালোচনা"
+        }
+      }
+    },
+    {
+      "sl": 17,
+      "baseWord": "act",
+      "newWord": "react",
+      "bn": "প্রতিক্রিয়া করা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "act"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "react"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "প্রতিক্রিয়া করা"
+        }
+      }
+    },
+    {
+      "sl": 18,
+      "baseWord": "connect",
+      "newWord": "reconnect",
+      "bn": "পুনরায় সংযোগ",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "connect"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "reconnect"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পুনরায় সংযোগ"
+        }
+      }
+    },
+    {
+      "sl": 19,
+      "baseWord": "appear",
+      "newWord": "disappear",
+      "bn": "অদৃশ্য হওয়া",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "appear"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "disappear"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অদৃশ্য হওয়া"
+        }
+      }
+    },
+    {
+      "sl": 20,
+      "baseWord": "agree",
+      "newWord": "disagree",
+      "bn": "অসম্মত হওয়া",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "agree"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "disagree"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অসম্মত হওয়া"
+        }
+      }
+    },
+    {
+      "sl": 21,
+      "baseWord": "like",
+      "newWord": "dislike",
+      "bn": "অপছন্দ করা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "like"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "dislike"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অপছন্দ করা"
+        }
+      }
+    },
+    {
+      "sl": 22,
+      "baseWord": "honest",
+      "newWord": "dishonest",
+      "bn": "অসৎ",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "honest"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "dishonest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অসৎ"
+        }
+      }
+    },
+    {
+      "sl": 23,
+      "baseWord": "obey",
+      "newWord": "disobey",
+      "bn": "অমান্য করা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "obey"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "disobey"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অমান্য করা"
+        }
+      }
+    },
+    {
+      "sl": 24,
+      "baseWord": "order",
+      "newWord": "disorder",
+      "bn": "বিশৃঙ্খলা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "order"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "disorder"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বিশৃঙ্খলা"
+        }
+      }
+    },
+    {
+      "sl": 25,
+      "baseWord": "approve",
+      "newWord": "disapprove",
+      "bn": "অননুমোদন করা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "approve"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "disapprove"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অননুমোদন করা"
+        }
+      }
+    },
+    {
+      "sl": 26,
+      "baseWord": "possible",
+      "newWord": "impossible",
+      "bn": "অসম্ভব",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "possible"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "impossible"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অসম্ভব"
+        }
+      }
+    },
+    {
+      "sl": 27,
+      "baseWord": "patient",
+      "newWord": "impatient",
+      "bn": "অধৈর্য",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "patient"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "impatient"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অধৈর্য"
+        }
+      }
+    },
+    {
+      "sl": 28,
+      "baseWord": "perfect",
+      "newWord": "imperfect",
+      "bn": "ত্রুটিপূর্ণ",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "perfect"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "imperfect"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ত্রুটিপূর্ণ"
+        }
+      }
+    },
+    {
+      "sl": 29,
+      "baseWord": "polite",
+      "newWord": "impolite",
+      "bn": "অভদ্র",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "polite"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "impolite"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অভদ্র"
+        }
+      }
+    },
+    {
+      "sl": 30,
+      "baseWord": "mature",
+      "newWord": "immature",
+      "bn": "অপরিণত",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "mature"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "immature"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অপরিণত"
+        }
+      }
+    },
+    {
+      "sl": 31,
+      "baseWord": "regular",
+      "newWord": "irregular",
+      "bn": "অনিয়মিত",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "regular"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "irregular"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অনিয়মিত"
+        }
+      }
+    },
+    {
+      "sl": 32,
+      "baseWord": "responsible",
+      "newWord": "irresponsible",
+      "bn": "দায়িত্বজ্ঞানহীন",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "responsible"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "irresponsible"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দায়িত্বজ্ঞানহীন"
+        }
+      }
+    },
+    {
+      "sl": 33,
+      "baseWord": "relevant",
+      "newWord": "irrelevant",
+      "bn": "অপ্রাসঙ্গিক",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "relevant"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "irrelevant"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অপ্রাসঙ্গিক"
+        }
+      }
+    },
+    {
+      "sl": 34,
+      "baseWord": "legal",
+      "newWord": "illegal",
+      "bn": "অবৈধ",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "legal"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "illegal"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অবৈধ"
+        }
+      }
+    },
+    {
+      "sl": 35,
+      "baseWord": "logical",
+      "newWord": "illogical",
+      "bn": "অযৌক্তিক",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "logical"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "illogical"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অযৌক্তিক"
+        }
+      }
+    },
+    {
+      "sl": 36,
+      "baseWord": "national",
+      "newWord": "international",
+      "bn": "আন্তর্জাতিক",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "national"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "international"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আন্তর্জাতিক"
+        }
+      }
+    },
+    {
+      "sl": 37,
+      "baseWord": "personal",
+      "newWord": "interpersonal",
+      "bn": "আন্তঃব্যক্তিক",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "personal"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "interpersonal"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আন্তঃব্যক্তিক"
+        }
+      }
+    },
+    {
+      "sl": 38,
+      "baseWord": "view",
+      "newWord": "preview",
+      "bn": "আগাম দেখা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "view"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "preview"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আগাম দেখা"
+        }
+      }
+    },
+    {
+      "sl": 39,
+      "baseWord": "historic",
+      "newWord": "prehistoric",
+      "bn": "প্রাগৈতিহাসিক",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "historic"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "prehistoric"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "প্রাগৈতিহাসিক"
+        }
+      }
+    },
+    {
+      "sl": 40,
+      "baseWord": "school",
+      "newWord": "preschool",
+      "bn": "প্রাক্‌-বিদ্যালয়",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "school"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "preschool"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "প্রাক্‌-বিদ্যালয়"
+        }
+      }
+    },
+    {
+      "sl": 41,
+      "baseWord": "war",
+      "newWord": "postwar",
+      "bn": "যুদ্ধ-পরবর্তী",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "war"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "postwar"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "যুদ্ধ-পরবর্তী"
+        }
+      }
+    },
+    {
+      "sl": 42,
+      "baseWord": "graduate",
+      "newWord": "postgraduate",
+      "bn": "স্নাতকোত্তর",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "graduate"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "postgraduate"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "স্নাতকোত্তর"
+        }
+      }
+    },
+    {
+      "sl": 43,
+      "baseWord": "cycle",
+      "newWord": "bicycle",
+      "bn": "দুই চাকার যান",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "cycle"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "bicycle"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দুই চাকার যান"
+        }
+      }
+    },
+    {
+      "sl": 44,
+      "baseWord": "phone",
+      "newWord": "telephone",
+      "bn": "দূরভাষ",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "phone"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "telephone"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দূরভাষ"
+        }
+      }
+    },
+    {
+      "sl": 45,
+      "baseWord": "marine",
+      "newWord": "submarine",
+      "bn": "ডুবোজাহাজ",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "marine"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "submarine"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ডুবোজাহাজ"
+        }
+      }
+    },
+    {
+      "sl": 46,
+      "baseWord": "way",
+      "newWord": "subway",
+      "bn": "পাতাল রেল",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "way"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "subway"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পাতাল রেল"
+        }
+      }
+    },
+    {
+      "sl": 47,
+      "baseWord": "continental",
+      "newWord": "transcontinental",
+      "bn": "মহাদেশজুড়ে",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "continental"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "transcontinental"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "মহাদেশজুড়ে"
+        }
+      }
+    },
+    {
+      "sl": 48,
+      "baseWord": "Atlantic",
+      "newWord": "transatlantic",
+      "bn": "আটলান্টিক পেরিয়ে",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "Atlantic"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "transatlantic"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আটলান্টিক পেরিয়ে"
+        }
+      }
+    },
+    {
+      "sl": 49,
+      "baseWord": "cook",
+      "newWord": "overcook",
+      "bn": "অতিরিক্ত রান্না",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "cook"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "overcook"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অতিরিক্ত রান্না"
+        }
+      }
+    },
+    {
+      "sl": 50,
+      "baseWord": "load",
+      "newWord": "upload",
+      "bn": "আপলোড করা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "load"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "upload"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আপলোড করা"
+        }
+      }
+    }
+  ]
+}

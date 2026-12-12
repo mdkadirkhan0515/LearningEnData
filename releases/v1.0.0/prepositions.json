@@ -1,0 +1,1015 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataVersion": "v1.0.0",
+  "date": "2026-12-12",
+  "topic": "Prepositions",
+  "ttsPolicy": {
+    "provider": "auto",
+    "defaultEnglishLang": "en-US",
+    "defaultBanglaLang": "bn-BD",
+    "fallbackToLocal": true,
+    "cacheAudio": true
+  },
+  "prepositions": [
+    {
+      "sl": 1,
+      "appropriatePreposition": "afraid of",
+      "prepositionSentence": "She is afraid of dogs.",
+      "bn": "সে কুকুরকে ভয় পায়।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "afraid of"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "She is afraid of dogs."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সে কুকুরকে ভয় পায়।"
+        }
+      }
+    },
+    {
+      "sl": 2,
+      "appropriatePreposition": "agree with",
+      "prepositionSentence": "I agree with your decision.",
+      "bn": "আমি আপনার সিদ্ধান্তের সঙ্গে একমত।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "agree with"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "I agree with your decision."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আমি আপনার সিদ্ধান্তের সঙ্গে একমত।"
+        }
+      }
+    },
+    {
+      "sl": 3,
+      "appropriatePreposition": "angry with",
+      "prepositionSentence": "He is angry with his friend.",
+      "bn": "সে তার বন্ধুর ওপর রাগ করেছে।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "angry with"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "He is angry with his friend."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সে তার বন্ধুর ওপর রাগ করেছে।"
+        }
+      }
+    },
+    {
+      "sl": 4,
+      "appropriatePreposition": "apologize for",
+      "prepositionSentence": "You should apologize for the mistake.",
+      "bn": "ভুলটির জন্য তোমার ক্ষমা চাওয়া উচিত।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "apologize for"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "You should apologize for the mistake."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ভুলটির জন্য তোমার ক্ষমা চাওয়া উচিত।"
+        }
+      }
+    },
+    {
+      "sl": 5,
+      "appropriatePreposition": "apply for",
+      "prepositionSentence": "She will apply for the job.",
+      "bn": "সে চাকরিটির জন্য আবেদন করবে।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "apply for"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "She will apply for the job."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সে চাকরিটির জন্য আবেদন করবে।"
+        }
+      }
+    },
+    {
+      "sl": 6,
+      "appropriatePreposition": "believe in",
+      "prepositionSentence": "We believe in hard work.",
+      "bn": "আমরা কঠোর পরিশ্রমে বিশ্বাস করি।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "believe in"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "We believe in hard work."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আমরা কঠোর পরিশ্রমে বিশ্বাস করি।"
+        }
+      }
+    },
+    {
+      "sl": 7,
+      "appropriatePreposition": "belong to",
+      "prepositionSentence": "This book belongs to me.",
+      "bn": "এই বইটি আমার।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "belong to"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "This book belongs to me."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "এই বইটি আমার।"
+        }
+      }
+    },
+    {
+      "sl": 8,
+      "appropriatePreposition": "care about",
+      "prepositionSentence": "I care about my family.",
+      "bn": "আমি আমার পরিবারের কথা ভাবি।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "care about"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "I care about my family."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আমি আমার পরিবারের কথা ভাবি।"
+        }
+      }
+    },
+    {
+      "sl": 9,
+      "appropriatePreposition": "consist of",
+      "prepositionSentence": "The team consists of ten players.",
+      "bn": "দলটি দশজন খেলোয়াড় নিয়ে গঠিত।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "consist of"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "The team consists of ten players."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দলটি দশজন খেলোয়াড় নিয়ে গঠিত।"
+        }
+      }
+    },
+    {
+      "sl": 10,
+      "appropriatePreposition": "depend on",
+      "prepositionSentence": "Success depends on effort.",
+      "bn": "সাফল্য প্রচেষ্টার ওপর নির্ভর করে।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "depend on"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "Success depends on effort."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সাফল্য প্রচেষ্টার ওপর নির্ভর করে।"
+        }
+      }
+    },
+    {
+      "sl": 11,
+      "appropriatePreposition": "different from",
+      "prepositionSentence": "Your answer is different from mine.",
+      "bn": "তোমার উত্তরটি আমার উত্তর থেকে আলাদা।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "different from"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "Your answer is different from mine."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "তোমার উত্তরটি আমার উত্তর থেকে আলাদা।"
+        }
+      }
+    },
+    {
+      "sl": 12,
+      "appropriatePreposition": "dream of",
+      "prepositionSentence": "She dreams of becoming a doctor.",
+      "bn": "সে ডাক্তার হওয়ার স্বপ্ন দেখে।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "dream of"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "She dreams of becoming a doctor."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সে ডাক্তার হওয়ার স্বপ্ন দেখে।"
+        }
+      }
+    },
+    {
+      "sl": 13,
+      "appropriatePreposition": "famous for",
+      "prepositionSentence": "The town is famous for its sweets.",
+      "bn": "শহরটি মিষ্টির জন্য বিখ্যাত।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "famous for"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "The town is famous for its sweets."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "শহরটি মিষ্টির জন্য বিখ্যাত।"
+        }
+      }
+    },
+    {
+      "sl": 14,
+      "appropriatePreposition": "fond of",
+      "prepositionSentence": "My sister is fond of music.",
+      "bn": "আমার বোন গান পছন্দ করে।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "fond of"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "My sister is fond of music."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আমার বোন গান পছন্দ করে।"
+        }
+      }
+    },
+    {
+      "sl": 15,
+      "appropriatePreposition": "good at",
+      "prepositionSentence": "He is good at mathematics.",
+      "bn": "সে গণিতে ভালো।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "good at"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "He is good at mathematics."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সে গণিতে ভালো।"
+        }
+      }
+    },
+    {
+      "sl": 16,
+      "appropriatePreposition": "interested in",
+      "prepositionSentence": "I am interested in science.",
+      "bn": "আমি বিজ্ঞানে আগ্রহী।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "interested in"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "I am interested in science."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আমি বিজ্ঞানে আগ্রহী।"
+        }
+      }
+    },
+    {
+      "sl": 17,
+      "appropriatePreposition": "listen to",
+      "prepositionSentence": "Please listen to the teacher.",
+      "bn": "দয়া করে শিক্ষকের কথা শোনো।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "listen to"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "Please listen to the teacher."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দয়া করে শিক্ষকের কথা শোনো।"
+        }
+      }
+    },
+    {
+      "sl": 18,
+      "appropriatePreposition": "look after",
+      "prepositionSentence": "She looks after her younger brother.",
+      "bn": "সে তার ছোট ভাইয়ের যত্ন নেয়।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "look after"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "She looks after her younger brother."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সে তার ছোট ভাইয়ের যত্ন নেয়।"
+        }
+      }
+    },
+    {
+      "sl": 19,
+      "appropriatePreposition": "look at",
+      "prepositionSentence": "Look at the picture.",
+      "bn": "ছবিটির দিকে তাকাও।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "look at"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "Look at the picture."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ছবিটির দিকে তাকাও।"
+        }
+      }
+    },
+    {
+      "sl": 20,
+      "appropriatePreposition": "married to",
+      "prepositionSentence": "She is married to a teacher.",
+      "bn": "তিনি একজন শিক্ষকের সঙ্গে বিবাহিত।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "married to"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "She is married to a teacher."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "তিনি একজন শিক্ষকের সঙ্গে বিবাহিত।"
+        }
+      }
+    },
+    {
+      "sl": 21,
+      "appropriatePreposition": "proud of",
+      "prepositionSentence": "We are proud of our country.",
+      "bn": "আমরা আমাদের দেশ নিয়ে গর্বিত।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "proud of"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "We are proud of our country."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আমরা আমাদের দেশ নিয়ে গর্বিত।"
+        }
+      }
+    },
+    {
+      "sl": 22,
+      "appropriatePreposition": "ready for",
+      "prepositionSentence": "The students are ready for the test.",
+      "bn": "শিক্ষার্থীরা পরীক্ষার জন্য প্রস্তুত।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "ready for"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "The students are ready for the test."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "শিক্ষার্থীরা পরীক্ষার জন্য প্রস্তুত।"
+        }
+      }
+    },
+    {
+      "sl": 23,
+      "appropriatePreposition": "rely on",
+      "prepositionSentence": "You can rely on me.",
+      "bn": "তুমি আমার ওপর নির্ভর করতে পারো।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "rely on"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "You can rely on me."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "তুমি আমার ওপর নির্ভর করতে পারো।"
+        }
+      }
+    },
+    {
+      "sl": 24,
+      "appropriatePreposition": "responsible for",
+      "prepositionSentence": "He is responsible for the project.",
+      "bn": "সে প্রকল্পটির জন্য দায়ী।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "responsible for"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "He is responsible for the project."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সে প্রকল্পটির জন্য দায়ী।"
+        }
+      }
+    },
+    {
+      "sl": 25,
+      "appropriatePreposition": "similar to",
+      "prepositionSentence": "This design is similar to that one.",
+      "bn": "এই নকশাটি ওটির মতো।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "similar to"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "This design is similar to that one."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "এই নকশাটি ওটির মতো।"
+        }
+      }
+    },
+    {
+      "sl": 26,
+      "appropriatePreposition": "suffer from",
+      "prepositionSentence": "He suffers from a cold.",
+      "bn": "সে সর্দিতে ভুগছে।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "suffer from"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "He suffers from a cold."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সে সর্দিতে ভুগছে।"
+        }
+      }
+    },
+    {
+      "sl": 27,
+      "appropriatePreposition": "wait for",
+      "prepositionSentence": "I am waiting for the bus.",
+      "bn": "আমি বাসের জন্য অপেক্ষা করছি।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "wait for"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "I am waiting for the bus."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আমি বাসের জন্য অপেক্ষা করছি।"
+        }
+      }
+    },
+    {
+      "sl": 28,
+      "appropriatePreposition": "worry about",
+      "prepositionSentence": "Do not worry about the result.",
+      "bn": "ফলাফল নিয়ে চিন্তা করো না।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "worry about"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "Do not worry about the result."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ফলাফল নিয়ে চিন্তা করো না।"
+        }
+      }
+    },
+    {
+      "sl": 29,
+      "appropriatePreposition": "arrive at",
+      "prepositionSentence": "We arrived at the station early.",
+      "bn": "আমরা স্টেশনে তাড়াতাড়ি পৌঁছেছিলাম।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "arrive at"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "We arrived at the station early."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আমরা স্টেশনে তাড়াতাড়ি পৌঁছেছিলাম।"
+        }
+      }
+    },
+    {
+      "sl": 30,
+      "appropriatePreposition": "arrive in",
+      "prepositionSentence": "They arrived in Dhaka yesterday.",
+      "bn": "তারা গতকাল ঢাকায় পৌঁছেছে।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "arrive in"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "They arrived in Dhaka yesterday."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "তারা গতকাল ঢাকায় পৌঁছেছে।"
+        }
+      }
+    },
+    {
+      "sl": 31,
+      "appropriatePreposition": "ask for",
+      "prepositionSentence": "He asked for a glass of water.",
+      "bn": "সে এক গ্লাস পানি চেয়েছিল।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "ask for"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "He asked for a glass of water."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সে এক গ্লাস পানি চেয়েছিল।"
+        }
+      }
+    },
+    {
+      "sl": 32,
+      "appropriatePreposition": "borrow from",
+      "prepositionSentence": "I borrowed a pen from Rina.",
+      "bn": "আমি রিনার কাছ থেকে একটি কলম ধার নিয়েছি।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "borrow from"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "I borrowed a pen from Rina."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আমি রিনার কাছ থেকে একটি কলম ধার নিয়েছি।"
+        }
+      }
+    },
+    {
+      "sl": 33,
+      "appropriatePreposition": "congratulate on",
+      "prepositionSentence": "I congratulated her on her success.",
+      "bn": "আমি তার সাফল্যের জন্য তাকে অভিনন্দন জানিয়েছি।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "congratulate on"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "I congratulated her on her success."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আমি তার সাফল্যের জন্য তাকে অভিনন্দন জানিয়েছি।"
+        }
+      }
+    },
+    {
+      "sl": 34,
+      "appropriatePreposition": "deal with",
+      "prepositionSentence": "We must deal with this problem.",
+      "bn": "আমাদের এই সমস্যাটি মোকাবিলা করতে হবে।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "deal with"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "We must deal with this problem."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আমাদের এই সমস্যাটি মোকাবিলা করতে হবে।"
+        }
+      }
+    },
+    {
+      "sl": 35,
+      "appropriatePreposition": "fill with",
+      "prepositionSentence": "Please fill the bottle with water.",
+      "bn": "দয়া করে বোতলটি পানি দিয়ে ভরো।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "fill with"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "Please fill the bottle with water."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দয়া করে বোতলটি পানি দিয়ে ভরো।"
+        }
+      }
+    },
+    {
+      "sl": 36,
+      "appropriatePreposition": "laugh at",
+      "prepositionSentence": "Do not laugh at others.",
+      "bn": "অন্যদের নিয়ে হাসাহাসি করো না।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "laugh at"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "Do not laugh at others."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অন্যদের নিয়ে হাসাহাসি করো না।"
+        }
+      }
+    },
+    {
+      "sl": 37,
+      "appropriatePreposition": "pay for",
+      "prepositionSentence": "I will pay for the meal.",
+      "bn": "আমি খাবারের দাম দেব।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "pay for"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "I will pay for the meal."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আমি খাবারের দাম দেব।"
+        }
+      }
+    },
+    {
+      "sl": 38,
+      "appropriatePreposition": "prepare for",
+      "prepositionSentence": "They are preparing for the exam.",
+      "bn": "তারা পরীক্ষার প্রস্তুতি নিচ্ছে।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "prepare for"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "They are preparing for the exam."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "তারা পরীক্ষার প্রস্তুতি নিচ্ছে।"
+        }
+      }
+    },
+    {
+      "sl": 39,
+      "appropriatePreposition": "protect from",
+      "prepositionSentence": "Sunscreen protects skin from sunlight.",
+      "bn": "সানস্ক্রিন ত্বককে সূর্যের আলো থেকে রক্ষা করে।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "protect from"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "Sunscreen protects skin from sunlight."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সানস্ক্রিন ত্বককে সূর্যের আলো থেকে রক্ষা করে।"
+        }
+      }
+    },
+    {
+      "sl": 40,
+      "appropriatePreposition": "search for",
+      "prepositionSentence": "We are searching for the address.",
+      "bn": "আমরা ঠিকানাটি খুঁজছি।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "search for"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "We are searching for the address."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আমরা ঠিকানাটি খুঁজছি।"
+        }
+      }
+    },
+    {
+      "sl": 41,
+      "appropriatePreposition": "smile at",
+      "prepositionSentence": "The child smiled at me.",
+      "bn": "শিশুটি আমার দিকে তাকিয়ে হাসল।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "smile at"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "The child smiled at me."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "শিশুটি আমার দিকে তাকিয়ে হাসল।"
+        }
+      }
+    },
+    {
+      "sl": 42,
+      "appropriatePreposition": "talk about",
+      "prepositionSentence": "They talked about their plans.",
+      "bn": "তারা তাদের পরিকল্পনা নিয়ে কথা বলেছে।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "talk about"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "They talked about their plans."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "তারা তাদের পরিকল্পনা নিয়ে কথা বলেছে।"
+        }
+      }
+    },
+    {
+      "sl": 43,
+      "appropriatePreposition": "think about",
+      "prepositionSentence": "Think about the question carefully.",
+      "bn": "প্রশ্নটি নিয়ে ভালোভাবে ভাবো।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "think about"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "Think about the question carefully."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "প্রশ্নটি নিয়ে ভালোভাবে ভাবো।"
+        }
+      }
+    },
+    {
+      "sl": 44,
+      "appropriatePreposition": "translate into",
+      "prepositionSentence": "Translate this sentence into Bangla.",
+      "bn": "এই বাক্যটি বাংলায় অনুবাদ করো।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "translate into"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "Translate this sentence into Bangla."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "এই বাক্যটি বাংলায় অনুবাদ করো।"
+        }
+      }
+    },
+    {
+      "sl": 45,
+      "appropriatePreposition": "write to",
+      "prepositionSentence": "I write to my friend every week.",
+      "bn": "আমি প্রতি সপ্তাহে আমার বন্ধুকে চিঠি লিখি।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "write to"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "I write to my friend every week."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আমি প্রতি সপ্তাহে আমার বন্ধুকে চিঠি লিখি।"
+        }
+      }
+    },
+    {
+      "sl": 46,
+      "appropriatePreposition": "agree on",
+      "prepositionSentence": "They agreed on a date.",
+      "bn": "তারা একটি তারিখে একমত হয়েছে।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "agree on"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "They agreed on a date."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "তারা একটি তারিখে একমত হয়েছে।"
+        }
+      }
+    },
+    {
+      "sl": 47,
+      "appropriatePreposition": "apologize to",
+      "prepositionSentence": "He apologized to his teacher.",
+      "bn": "সে তার শিক্ষকের কাছে ক্ষমা চেয়েছে।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "apologize to"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "He apologized to his teacher."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সে তার শিক্ষকের কাছে ক্ষমা চেয়েছে।"
+        }
+      }
+    },
+    {
+      "sl": 48,
+      "appropriatePreposition": "compare with",
+      "prepositionSentence": "Compare this answer with yours.",
+      "bn": "এই উত্তরটি তোমারটির সঙ্গে তুলনা করো।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "compare with"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "Compare this answer with yours."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "এই উত্তরটি তোমারটির সঙ্গে তুলনা করো।"
+        }
+      }
+    },
+    {
+      "sl": 49,
+      "appropriatePreposition": "succeed in",
+      "prepositionSentence": "She succeeded in solving the problem.",
+      "bn": "সে সমস্যাটি সমাধান করতে সফল হয়েছে।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "succeed in"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "She succeeded in solving the problem."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সে সমস্যাটি সমাধান করতে সফল হয়েছে।"
+        }
+      }
+    },
+    {
+      "sl": 50,
+      "appropriatePreposition": "vote for",
+      "prepositionSentence": "Many people voted for the candidate.",
+      "bn": "অনেক মানুষ প্রার্থীর পক্ষে ভোট দিয়েছে।",
+      "tts": {
+        "appropriatePreposition": {
+          "lang": "en-US",
+          "text": "vote for"
+        },
+        "prepositionSentence": {
+          "lang": "en-US",
+          "text": "Many people voted for the candidate."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অনেক মানুষ প্রার্থীর পক্ষে ভোট দিয়েছে।"
+        }
+      }
+    }
+  ]
+}

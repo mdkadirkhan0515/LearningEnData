@@ -1,0 +1,1015 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataVersion": "v1.0.0",
+  "date": "2026-12-12",
+  "topic": "Genders",
+  "ttsPolicy": {
+    "provider": "auto",
+    "defaultEnglishLang": "en-US",
+    "defaultBanglaLang": "bn-BD",
+    "fallbackToLocal": true,
+    "cacheAudio": true
+  },
+  "genders": [
+    {
+      "sl": 1,
+      "masculine": "man",
+      "feminine": "woman",
+      "bn": "পুরুষ / নারী",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "man"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "woman"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পুরুষ / নারী"
+        }
+      }
+    },
+    {
+      "sl": 2,
+      "masculine": "boy",
+      "feminine": "girl",
+      "bn": "ছেলে / মেয়ে",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "boy"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "girl"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ছেলে / মেয়ে"
+        }
+      }
+    },
+    {
+      "sl": 3,
+      "masculine": "father",
+      "feminine": "mother",
+      "bn": "বাবা / মা",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "father"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "mother"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বাবা / মা"
+        }
+      }
+    },
+    {
+      "sl": 4,
+      "masculine": "son",
+      "feminine": "daughter",
+      "bn": "ছেলে / মেয়ে",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "son"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "daughter"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ছেলে / মেয়ে"
+        }
+      }
+    },
+    {
+      "sl": 5,
+      "masculine": "brother",
+      "feminine": "sister",
+      "bn": "ভাই / বোন",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "brother"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "sister"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ভাই / বোন"
+        }
+      }
+    },
+    {
+      "sl": 6,
+      "masculine": "husband",
+      "feminine": "wife",
+      "bn": "স্বামী / স্ত্রী",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "husband"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "wife"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "স্বামী / স্ত্রী"
+        }
+      }
+    },
+    {
+      "sl": 7,
+      "masculine": "uncle",
+      "feminine": "aunt",
+      "bn": "চাচা / খালা",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "uncle"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "aunt"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "চাচা / খালা"
+        }
+      }
+    },
+    {
+      "sl": 8,
+      "masculine": "nephew",
+      "feminine": "niece",
+      "bn": "ভাতিজা / ভাগনি",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "nephew"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "niece"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ভাতিজা / ভাগনি"
+        }
+      }
+    },
+    {
+      "sl": 9,
+      "masculine": "king",
+      "feminine": "queen",
+      "bn": "রাজা / রানি",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "king"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "queen"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "রাজা / রানি"
+        }
+      }
+    },
+    {
+      "sl": 10,
+      "masculine": "prince",
+      "feminine": "princess",
+      "bn": "রাজপুত্র / রাজকন্যা",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "prince"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "princess"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "রাজপুত্র / রাজকন্যা"
+        }
+      }
+    },
+    {
+      "sl": 11,
+      "masculine": "emperor",
+      "feminine": "empress",
+      "bn": "সম্রাট / সম্রাজ্ঞী",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "emperor"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "empress"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সম্রাট / সম্রাজ্ঞী"
+        }
+      }
+    },
+    {
+      "sl": 12,
+      "masculine": "duke",
+      "feminine": "duchess",
+      "bn": "ডিউক / ডাচেস",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "duke"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "duchess"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ডিউক / ডাচেস"
+        }
+      }
+    },
+    {
+      "sl": 13,
+      "masculine": "actor",
+      "feminine": "actress",
+      "bn": "অভিনেতা / অভিনেত্রী",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "actor"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "actress"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অভিনেতা / অভিনেত্রী"
+        }
+      }
+    },
+    {
+      "sl": 14,
+      "masculine": "waiter",
+      "feminine": "waitress",
+      "bn": "পরিবেশক / পরিবেশিকা",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "waiter"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "waitress"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পরিবেশক / পরিবেশিকা"
+        }
+      }
+    },
+    {
+      "sl": 15,
+      "masculine": "host",
+      "feminine": "hostess",
+      "bn": "আয়োজক / আয়োজিকা",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "host"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "hostess"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আয়োজক / আয়োজিকা"
+        }
+      }
+    },
+    {
+      "sl": 16,
+      "masculine": "hero",
+      "feminine": "heroine",
+      "bn": "নায়ক / নায়িকা",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "hero"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "heroine"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "নায়ক / নায়িকা"
+        }
+      }
+    },
+    {
+      "sl": 17,
+      "masculine": "poet",
+      "feminine": "poetess",
+      "bn": "কবি",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "poet"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "poetess"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "কবি"
+        }
+      }
+    },
+    {
+      "sl": 18,
+      "masculine": "god",
+      "feminine": "goddess",
+      "bn": "দেবতা / দেবী",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "god"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "goddess"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দেবতা / দেবী"
+        }
+      }
+    },
+    {
+      "sl": 19,
+      "masculine": "master",
+      "feminine": "mistress",
+      "bn": "প্রভু / গৃহকর্ত্রী",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "master"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "mistress"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "প্রভু / গৃহকর্ত্রী"
+        }
+      }
+    },
+    {
+      "sl": 20,
+      "masculine": "sir",
+      "feminine": "madam",
+      "bn": "জনাব / মহোদয়া",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "sir"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "madam"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "জনাব / মহোদয়া"
+        }
+      }
+    },
+    {
+      "sl": 21,
+      "masculine": "gentleman",
+      "feminine": "lady",
+      "bn": "ভদ্রলোক / ভদ্রমহিলা",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "gentleman"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "lady"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ভদ্রলোক / ভদ্রমহিলা"
+        }
+      }
+    },
+    {
+      "sl": 22,
+      "masculine": "bridegroom",
+      "feminine": "bride",
+      "bn": "বর / কনে",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "bridegroom"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "bride"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বর / কনে"
+        }
+      }
+    },
+    {
+      "sl": 23,
+      "masculine": "widower",
+      "feminine": "widow",
+      "bn": "বিপত্নীক / বিধবা",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "widower"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "widow"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বিপত্নীক / বিধবা"
+        }
+      }
+    },
+    {
+      "sl": 24,
+      "masculine": "monk",
+      "feminine": "nun",
+      "bn": "সন্ন্যাসী / সন্ন্যাসিনী",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "monk"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "nun"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সন্ন্যাসী / সন্ন্যাসিনী"
+        }
+      }
+    },
+    {
+      "sl": 25,
+      "masculine": "wizard",
+      "feminine": "witch",
+      "bn": "জাদুকর / জাদুকরী",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "wizard"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "witch"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "জাদুকর / জাদুকরী"
+        }
+      }
+    },
+    {
+      "sl": 26,
+      "masculine": "lion",
+      "feminine": "lioness",
+      "bn": "সিংহ / সিংহী",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "lion"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "lioness"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সিংহ / সিংহী"
+        }
+      }
+    },
+    {
+      "sl": 27,
+      "masculine": "tiger",
+      "feminine": "tigress",
+      "bn": "বাঘ / বাঘিনী",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "tiger"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "tigress"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বাঘ / বাঘিনী"
+        }
+      }
+    },
+    {
+      "sl": 28,
+      "masculine": "fox",
+      "feminine": "vixen",
+      "bn": "শিয়াল / শিয়ালী",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "fox"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "vixen"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "শিয়াল / শিয়ালী"
+        }
+      }
+    },
+    {
+      "sl": 29,
+      "masculine": "bull",
+      "feminine": "cow",
+      "bn": "ষাঁড় / গাভি",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "bull"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "cow"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ষাঁড় / গাভি"
+        }
+      }
+    },
+    {
+      "sl": 30,
+      "masculine": "stallion",
+      "feminine": "mare",
+      "bn": "ঘোড়া / ঘোড়ী",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "stallion"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "mare"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ঘোড়া / ঘোড়ী"
+        }
+      }
+    },
+    {
+      "sl": 31,
+      "masculine": "ram",
+      "feminine": "ewe",
+      "bn": "পুরুষ ভেড়া / স্ত্রী ভেড়া",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "ram"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "ewe"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পুরুষ ভেড়া / স্ত্রী ভেড়া"
+        }
+      }
+    },
+    {
+      "sl": 32,
+      "masculine": "drake",
+      "feminine": "duck",
+      "bn": "পুরুষ হাঁস / স্ত্রী হাঁস",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "drake"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "duck"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পুরুষ হাঁস / স্ত্রী হাঁস"
+        }
+      }
+    },
+    {
+      "sl": 33,
+      "masculine": "peacock",
+      "feminine": "peahen",
+      "bn": "ময়ূর / ময়ূরী",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "peacock"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "peahen"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ময়ূর / ময়ূরী"
+        }
+      }
+    },
+    {
+      "sl": 34,
+      "masculine": "cock",
+      "feminine": "hen",
+      "bn": "মোরগ / মুরগি",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "cock"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "hen"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "মোরগ / মুরগি"
+        }
+      }
+    },
+    {
+      "sl": 35,
+      "masculine": "gander",
+      "feminine": "goose",
+      "bn": "পুরুষ রাজহাঁস / স্ত্রী রাজহাঁস",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "gander"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "goose"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পুরুষ রাজহাঁস / স্ত্রী রাজহাঁস"
+        }
+      }
+    },
+    {
+      "sl": 36,
+      "masculine": "dog",
+      "feminine": "bitch",
+      "bn": "পুরুষ কুকুর / স্ত্রী কুকুর",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "dog"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "bitch"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পুরুষ কুকুর / স্ত্রী কুকুর"
+        }
+      }
+    },
+    {
+      "sl": 37,
+      "masculine": "tomcat",
+      "feminine": "queen cat",
+      "bn": "পুরুষ বিড়াল / স্ত্রী বিড়াল",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "tomcat"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "queen cat"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পুরুষ বিড়াল / স্ত্রী বিড়াল"
+        }
+      }
+    },
+    {
+      "sl": 38,
+      "masculine": "boar",
+      "feminine": "sow",
+      "bn": "শূকর / শূকরী",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "boar"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "sow"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "শূকর / শূকরী"
+        }
+      }
+    },
+    {
+      "sl": 39,
+      "masculine": "stag",
+      "feminine": "hind",
+      "bn": "পুরুষ হরিণ / স্ত্রী হরিণ",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "stag"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "hind"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পুরুষ হরিণ / স্ত্রী হরিণ"
+        }
+      }
+    },
+    {
+      "sl": 40,
+      "masculine": "colt",
+      "feminine": "filly",
+      "bn": "অল্পবয়সী ঘোড়া / ঘোড়ী",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "colt"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "filly"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অল্পবয়সী ঘোড়া / ঘোড়ী"
+        }
+      }
+    },
+    {
+      "sl": 41,
+      "masculine": "grandfather",
+      "feminine": "grandmother",
+      "bn": "দাদা / দাদি",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "grandfather"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "grandmother"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দাদা / দাদি"
+        }
+      }
+    },
+    {
+      "sl": 42,
+      "masculine": "grandson",
+      "feminine": "granddaughter",
+      "bn": "নাতি / নাতনি",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "grandson"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "granddaughter"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "নাতি / নাতনি"
+        }
+      }
+    },
+    {
+      "sl": 43,
+      "masculine": "stepfather",
+      "feminine": "stepmother",
+      "bn": "সৎ বাবা / সৎ মা",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "stepfather"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "stepmother"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সৎ বাবা / সৎ মা"
+        }
+      }
+    },
+    {
+      "sl": 44,
+      "masculine": "stepson",
+      "feminine": "stepdaughter",
+      "bn": "সৎ ছেলে / সৎ মেয়ে",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "stepson"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "stepdaughter"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সৎ ছেলে / সৎ মেয়ে"
+        }
+      }
+    },
+    {
+      "sl": 45,
+      "masculine": "businessman",
+      "feminine": "businesswoman",
+      "bn": "ব্যবসায়ী পুরুষ / নারী",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "businessman"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "businesswoman"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ব্যবসায়ী পুরুষ / নারী"
+        }
+      }
+    },
+    {
+      "sl": 46,
+      "masculine": "salesman",
+      "feminine": "saleswoman",
+      "bn": "বিক্রেতা পুরুষ / নারী",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "salesman"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "saleswoman"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বিক্রেতা পুরুষ / নারী"
+        }
+      }
+    },
+    {
+      "sl": 47,
+      "masculine": "policeman",
+      "feminine": "policewoman",
+      "bn": "পুলিশকর্মী পুরুষ / নারী",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "policeman"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "policewoman"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পুলিশকর্মী পুরুষ / নারী"
+        }
+      }
+    },
+    {
+      "sl": 48,
+      "masculine": "postman",
+      "feminine": "postwoman",
+      "bn": "ডাকবাহক পুরুষ / নারী",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "postman"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "postwoman"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ডাকবাহক পুরুষ / নারী"
+        }
+      }
+    },
+    {
+      "sl": 49,
+      "masculine": "chairman",
+      "feminine": "chairwoman",
+      "bn": "সভাপতি পুরুষ / নারী",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "chairman"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "chairwoman"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সভাপতি পুরুষ / নারী"
+        }
+      }
+    },
+    {
+      "sl": 50,
+      "masculine": "grandpa",
+      "feminine": "grandma",
+      "bn": "দাদু / দিদা",
+      "tts": {
+        "masculine": {
+          "lang": "en-US",
+          "text": "grandpa"
+        },
+        "feminine": {
+          "lang": "en-US",
+          "text": "grandma"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দাদু / দিদা"
+        }
+      }
+    }
+  ]
+}

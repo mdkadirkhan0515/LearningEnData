@@ -1,0 +1,1265 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataVersion": "v1.0.0",
+  "date": "2026-12-12",
+  "topic": "Degrees",
+  "ttsPolicy": {
+    "provider": "auto",
+    "defaultEnglishLang": "en-US",
+    "defaultBanglaLang": "bn-BD",
+    "fallbackToLocal": true,
+    "cacheAudio": true
+  },
+  "degrees": [
+    {
+      "sl": 1,
+      "positive": "good",
+      "comparative": "better",
+      "superlative": "best",
+      "bn": "ভালো",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "good"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "better"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "best"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ভালো"
+        }
+      }
+    },
+    {
+      "sl": 2,
+      "positive": "bad",
+      "comparative": "worse",
+      "superlative": "worst",
+      "bn": "খারাপ",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "bad"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "worse"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "worst"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "খারাপ"
+        }
+      }
+    },
+    {
+      "sl": 3,
+      "positive": "far",
+      "comparative": "farther",
+      "superlative": "farthest",
+      "bn": "দূর",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "far"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "farther"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "farthest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দূর"
+        }
+      }
+    },
+    {
+      "sl": 4,
+      "positive": "little",
+      "comparative": "less",
+      "superlative": "least",
+      "bn": "অল্প",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "little"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "less"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "least"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অল্প"
+        }
+      }
+    },
+    {
+      "sl": 5,
+      "positive": "many",
+      "comparative": "more",
+      "superlative": "most",
+      "bn": "অনেক",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "many"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "more"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "most"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অনেক"
+        }
+      }
+    },
+    {
+      "sl": 6,
+      "positive": "much",
+      "comparative": "more",
+      "superlative": "most",
+      "bn": "বেশি",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "much"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "more"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "most"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বেশি"
+        }
+      }
+    },
+    {
+      "sl": 7,
+      "positive": "beautiful",
+      "comparative": "more beautiful",
+      "superlative": "most beautiful",
+      "bn": "সুন্দর",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "beautiful"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "more beautiful"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "most beautiful"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সুন্দর"
+        }
+      }
+    },
+    {
+      "sl": 8,
+      "positive": "important",
+      "comparative": "more important",
+      "superlative": "most important",
+      "bn": "গুরুত্বপূর্ণ",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "important"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "more important"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "most important"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "গুরুত্বপূর্ণ"
+        }
+      }
+    },
+    {
+      "sl": 9,
+      "positive": "interesting",
+      "comparative": "more interesting",
+      "superlative": "most interesting",
+      "bn": "আকর্ষণীয়",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "interesting"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "more interesting"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "most interesting"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আকর্ষণীয়"
+        }
+      }
+    },
+    {
+      "sl": 10,
+      "positive": "useful",
+      "comparative": "more useful",
+      "superlative": "most useful",
+      "bn": "উপকারী",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "useful"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "more useful"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "most useful"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "উপকারী"
+        }
+      }
+    },
+    {
+      "sl": 11,
+      "positive": "careful",
+      "comparative": "more careful",
+      "superlative": "most careful",
+      "bn": "সতর্ক",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "careful"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "more careful"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "most careful"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সতর্ক"
+        }
+      }
+    },
+    {
+      "sl": 12,
+      "positive": "comfortable",
+      "comparative": "more comfortable",
+      "superlative": "most comfortable",
+      "bn": "আরামদায়ক",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "comfortable"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "more comfortable"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "most comfortable"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আরামদায়ক"
+        }
+      }
+    },
+    {
+      "sl": 13,
+      "positive": "expensive",
+      "comparative": "more expensive",
+      "superlative": "most expensive",
+      "bn": "দামি",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "expensive"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "more expensive"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "most expensive"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দামি"
+        }
+      }
+    },
+    {
+      "sl": 14,
+      "positive": "difficult",
+      "comparative": "more difficult",
+      "superlative": "most difficult",
+      "bn": "কঠিন",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "difficult"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "more difficult"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "most difficult"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "কঠিন"
+        }
+      }
+    },
+    {
+      "sl": 15,
+      "positive": "intelligent",
+      "comparative": "more intelligent",
+      "superlative": "most intelligent",
+      "bn": "বুদ্ধিমান",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "intelligent"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "more intelligent"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "most intelligent"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বুদ্ধিমান"
+        }
+      }
+    },
+    {
+      "sl": 16,
+      "positive": "popular",
+      "comparative": "more popular",
+      "superlative": "most popular",
+      "bn": "জনপ্রিয়",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "popular"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "more popular"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "most popular"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "জনপ্রিয়"
+        }
+      }
+    },
+    {
+      "sl": 17,
+      "positive": "powerful",
+      "comparative": "more powerful",
+      "superlative": "most powerful",
+      "bn": "শক্তিশালী",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "powerful"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "more powerful"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "most powerful"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "শক্তিশালী"
+        }
+      }
+    },
+    {
+      "sl": 18,
+      "positive": "peaceful",
+      "comparative": "more peaceful",
+      "superlative": "most peaceful",
+      "bn": "শান্তিপূর্ণ",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "peaceful"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "more peaceful"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "most peaceful"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "শান্তিপূর্ণ"
+        }
+      }
+    },
+    {
+      "sl": 19,
+      "positive": "delicious",
+      "comparative": "more delicious",
+      "superlative": "most delicious",
+      "bn": "সুস্বাদু",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "delicious"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "more delicious"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "most delicious"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সুস্বাদু"
+        }
+      }
+    },
+    {
+      "sl": 20,
+      "positive": "dangerous",
+      "comparative": "more dangerous",
+      "superlative": "most dangerous",
+      "bn": "বিপজ্জনক",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "dangerous"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "more dangerous"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "most dangerous"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বিপজ্জনক"
+        }
+      }
+    },
+    {
+      "sl": 21,
+      "positive": "tall",
+      "comparative": "taller",
+      "superlative": "tallest",
+      "bn": "লম্বা",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "tall"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "taller"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "tallest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "লম্বা"
+        }
+      }
+    },
+    {
+      "sl": 22,
+      "positive": "small",
+      "comparative": "smaller",
+      "superlative": "smallest",
+      "bn": "ছোট",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "small"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "smaller"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "smallest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ছোট"
+        }
+      }
+    },
+    {
+      "sl": 23,
+      "positive": "short",
+      "comparative": "shorter",
+      "superlative": "shortest",
+      "bn": "খাটো",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "short"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "shorter"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "shortest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "খাটো"
+        }
+      }
+    },
+    {
+      "sl": 24,
+      "positive": "long",
+      "comparative": "longer",
+      "superlative": "longest",
+      "bn": "দীর্ঘ",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "long"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "longer"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "longest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দীর্ঘ"
+        }
+      }
+    },
+    {
+      "sl": 25,
+      "positive": "fast",
+      "comparative": "faster",
+      "superlative": "fastest",
+      "bn": "দ্রুত",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "fast"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "faster"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "fastest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দ্রুত"
+        }
+      }
+    },
+    {
+      "sl": 26,
+      "positive": "slow",
+      "comparative": "slower",
+      "superlative": "slowest",
+      "bn": "ধীর",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "slow"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "slower"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "slowest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ধীর"
+        }
+      }
+    },
+    {
+      "sl": 27,
+      "positive": "young",
+      "comparative": "younger",
+      "superlative": "youngest",
+      "bn": "তরুণ",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "young"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "younger"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "youngest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "তরুণ"
+        }
+      }
+    },
+    {
+      "sl": 28,
+      "positive": "old",
+      "comparative": "older",
+      "superlative": "oldest",
+      "bn": "বয়স্ক",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "old"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "older"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "oldest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বয়স্ক"
+        }
+      }
+    },
+    {
+      "sl": 29,
+      "positive": "strong",
+      "comparative": "stronger",
+      "superlative": "strongest",
+      "bn": "শক্তিশালী",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "strong"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "stronger"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "strongest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "শক্তিশালী"
+        }
+      }
+    },
+    {
+      "sl": 30,
+      "positive": "weak",
+      "comparative": "weaker",
+      "superlative": "weakest",
+      "bn": "দুর্বল",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "weak"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "weaker"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "weakest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দুর্বল"
+        }
+      }
+    },
+    {
+      "sl": 31,
+      "positive": "bright",
+      "comparative": "brighter",
+      "superlative": "brightest",
+      "bn": "উজ্জ্বল",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "bright"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "brighter"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "brightest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "উজ্জ্বল"
+        }
+      }
+    },
+    {
+      "sl": 32,
+      "positive": "dark",
+      "comparative": "darker",
+      "superlative": "darkest",
+      "bn": "অন্ধকার",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "dark"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "darker"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "darkest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অন্ধকার"
+        }
+      }
+    },
+    {
+      "sl": 33,
+      "positive": "cold",
+      "comparative": "colder",
+      "superlative": "coldest",
+      "bn": "ঠান্ডা",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "cold"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "colder"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "coldest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ঠান্ডা"
+        }
+      }
+    },
+    {
+      "sl": 34,
+      "positive": "warm",
+      "comparative": "warmer",
+      "superlative": "warmest",
+      "bn": "উষ্ণ",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "warm"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "warmer"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "warmest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "উষ্ণ"
+        }
+      }
+    },
+    {
+      "sl": 35,
+      "positive": "rich",
+      "comparative": "richer",
+      "superlative": "richest",
+      "bn": "ধনী",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "rich"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "richer"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "richest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ধনী"
+        }
+      }
+    },
+    {
+      "sl": 36,
+      "positive": "poor",
+      "comparative": "poorer",
+      "superlative": "poorest",
+      "bn": "দরিদ্র",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "poor"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "poorer"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "poorest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দরিদ্র"
+        }
+      }
+    },
+    {
+      "sl": 37,
+      "positive": "kind",
+      "comparative": "kinder",
+      "superlative": "kindest",
+      "bn": "দয়ালু",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "kind"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "kinder"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "kindest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দয়ালু"
+        }
+      }
+    },
+    {
+      "sl": 38,
+      "positive": "wise",
+      "comparative": "wiser",
+      "superlative": "wisest",
+      "bn": "জ্ঞানী",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "wise"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "wiser"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "wisest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "জ্ঞানী"
+        }
+      }
+    },
+    {
+      "sl": 39,
+      "positive": "happy",
+      "comparative": "happier",
+      "superlative": "happiest",
+      "bn": "সুখী",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "happy"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "happier"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "happiest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সুখী"
+        }
+      }
+    },
+    {
+      "sl": 40,
+      "positive": "easy",
+      "comparative": "easier",
+      "superlative": "easiest",
+      "bn": "সহজ",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "easy"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "easier"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "easiest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সহজ"
+        }
+      }
+    },
+    {
+      "sl": 41,
+      "positive": "busy",
+      "comparative": "busier",
+      "superlative": "busiest",
+      "bn": "ব্যস্ত",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "busy"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "busier"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "busiest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ব্যস্ত"
+        }
+      }
+    },
+    {
+      "sl": 42,
+      "positive": "heavy",
+      "comparative": "heavier",
+      "superlative": "heaviest",
+      "bn": "ভারী",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "heavy"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "heavier"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "heaviest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ভারী"
+        }
+      }
+    },
+    {
+      "sl": 43,
+      "positive": "pretty",
+      "comparative": "prettier",
+      "superlative": "prettiest",
+      "bn": "সুন্দর",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "pretty"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "prettier"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "prettiest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সুন্দর"
+        }
+      }
+    },
+    {
+      "sl": 44,
+      "positive": "early",
+      "comparative": "earlier",
+      "superlative": "earliest",
+      "bn": "আগের",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "early"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "earlier"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "earliest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আগের"
+        }
+      }
+    },
+    {
+      "sl": 45,
+      "positive": "large",
+      "comparative": "larger",
+      "superlative": "largest",
+      "bn": "বড়",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "large"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "larger"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "largest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বড়"
+        }
+      }
+    },
+    {
+      "sl": 46,
+      "positive": "nice",
+      "comparative": "nicer",
+      "superlative": "nicest",
+      "bn": "চমৎকার",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "nice"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "nicer"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "nicest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "চমৎকার"
+        }
+      }
+    },
+    {
+      "sl": 47,
+      "positive": "near",
+      "comparative": "nearer",
+      "superlative": "nearest",
+      "bn": "কাছের",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "near"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "nearer"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "nearest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "কাছের"
+        }
+      }
+    },
+    {
+      "sl": 48,
+      "positive": "clever",
+      "comparative": "cleverer",
+      "superlative": "cleverest",
+      "bn": "চতুর",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "clever"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "cleverer"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "cleverest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "চতুর"
+        }
+      }
+    },
+    {
+      "sl": 49,
+      "positive": "simple",
+      "comparative": "simpler",
+      "superlative": "simplest",
+      "bn": "সরল",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "simple"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "simpler"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "simplest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সরল"
+        }
+      }
+    },
+    {
+      "sl": 50,
+      "positive": "sweet",
+      "comparative": "sweeter",
+      "superlative": "sweetest",
+      "bn": "মিষ্টি",
+      "tts": {
+        "positive": {
+          "lang": "en-US",
+          "text": "sweet"
+        },
+        "comparative": {
+          "lang": "en-US",
+          "text": "sweeter"
+        },
+        "superlative": {
+          "lang": "en-US",
+          "text": "sweetest"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "মিষ্টি"
+        }
+      }
+    }
+  ]
+}

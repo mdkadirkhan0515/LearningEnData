@@ -1,0 +1,1015 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataVersion": "v1.0.0",
+  "date": "2026-12-12",
+  "topic": "Suffixes",
+  "ttsPolicy": {
+    "provider": "auto",
+    "defaultEnglishLang": "en-US",
+    "defaultBanglaLang": "bn-BD",
+    "fallbackToLocal": true,
+    "cacheAudio": true
+  },
+  "suffixes": [
+    {
+      "sl": 1,
+      "baseWord": "care",
+      "newWord": "careful",
+      "bn": "যত্ন",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "care"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "careful"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "যত্ন"
+        }
+      }
+    },
+    {
+      "sl": 2,
+      "baseWord": "hope",
+      "newWord": "hopeful",
+      "bn": "আশা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "hope"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "hopeful"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আশা"
+        }
+      }
+    },
+    {
+      "sl": 3,
+      "baseWord": "help",
+      "newWord": "helpful",
+      "bn": "সাহায্য",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "help"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "helpful"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সাহায্য"
+        }
+      }
+    },
+    {
+      "sl": 4,
+      "baseWord": "use",
+      "newWord": "useful",
+      "bn": "ব্যবহার",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "use"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "useful"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ব্যবহার"
+        }
+      }
+    },
+    {
+      "sl": 5,
+      "baseWord": "beauty",
+      "newWord": "beautiful",
+      "bn": "সৌন্দর্য",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "beauty"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "beautiful"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সৌন্দর্য"
+        }
+      }
+    },
+    {
+      "sl": 6,
+      "baseWord": "wonder",
+      "newWord": "wonderful",
+      "bn": "বিস্ময়",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "wonder"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "wonderful"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বিস্ময়"
+        }
+      }
+    },
+    {
+      "sl": 7,
+      "baseWord": "thank",
+      "newWord": "thankful",
+      "bn": "কৃতজ্ঞতা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "thank"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "thankful"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "কৃতজ্ঞতা"
+        }
+      }
+    },
+    {
+      "sl": 8,
+      "baseWord": "power",
+      "newWord": "powerful",
+      "bn": "শক্তি",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "power"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "powerful"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "শক্তি"
+        }
+      }
+    },
+    {
+      "sl": 9,
+      "baseWord": "peace",
+      "newWord": "peaceful",
+      "bn": "শান্তি",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "peace"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "peaceful"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "শান্তি"
+        }
+      }
+    },
+    {
+      "sl": 10,
+      "baseWord": "success",
+      "newWord": "successful",
+      "bn": "সাফল্য",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "success"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "successful"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সাফল্য"
+        }
+      }
+    },
+    {
+      "sl": 11,
+      "baseWord": "home",
+      "newWord": "homeless",
+      "bn": "গৃহ",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "home"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "homeless"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "গৃহ"
+        }
+      }
+    },
+    {
+      "sl": 12,
+      "baseWord": "hope",
+      "newWord": "hopeless",
+      "bn": "আশা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "hope"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "hopeless"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আশা"
+        }
+      }
+    },
+    {
+      "sl": 13,
+      "baseWord": "fear",
+      "newWord": "fearless",
+      "bn": "ভয়",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "fear"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "fearless"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ভয়"
+        }
+      }
+    },
+    {
+      "sl": 14,
+      "baseWord": "end",
+      "newWord": "endless",
+      "bn": "শেষ",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "end"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "endless"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "শেষ"
+        }
+      }
+    },
+    {
+      "sl": 15,
+      "baseWord": "use",
+      "newWord": "useless",
+      "bn": "ব্যবহার",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "use"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "useless"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ব্যবহার"
+        }
+      }
+    },
+    {
+      "sl": 16,
+      "baseWord": "kind",
+      "newWord": "kindness",
+      "bn": "দয়া",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "kind"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "kindness"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দয়া"
+        }
+      }
+    },
+    {
+      "sl": 17,
+      "baseWord": "happy",
+      "newWord": "happiness",
+      "bn": "সুখ",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "happy"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "happiness"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সুখ"
+        }
+      }
+    },
+    {
+      "sl": 18,
+      "baseWord": "dark",
+      "newWord": "darkness",
+      "bn": "অন্ধকার",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "dark"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "darkness"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অন্ধকার"
+        }
+      }
+    },
+    {
+      "sl": 19,
+      "baseWord": "weak",
+      "newWord": "weakness",
+      "bn": "দুর্বলতা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "weak"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "weakness"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দুর্বলতা"
+        }
+      }
+    },
+    {
+      "sl": 20,
+      "baseWord": "ill",
+      "newWord": "illness",
+      "bn": "অসুস্থতা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "ill"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "illness"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "অসুস্থতা"
+        }
+      }
+    },
+    {
+      "sl": 21,
+      "baseWord": "teach",
+      "newWord": "teacher",
+      "bn": "শিক্ষক",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "teach"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "teacher"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "শিক্ষক"
+        }
+      }
+    },
+    {
+      "sl": 22,
+      "baseWord": "work",
+      "newWord": "worker",
+      "bn": "কর্মী",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "work"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "worker"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "কর্মী"
+        }
+      }
+    },
+    {
+      "sl": 23,
+      "baseWord": "drive",
+      "newWord": "driver",
+      "bn": "চালক",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "drive"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "driver"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "চালক"
+        }
+      }
+    },
+    {
+      "sl": 24,
+      "baseWord": "paint",
+      "newWord": "painter",
+      "bn": "চিত্রকর",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "paint"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "painter"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "চিত্রকর"
+        }
+      }
+    },
+    {
+      "sl": 25,
+      "baseWord": "farm",
+      "newWord": "farmer",
+      "bn": "কৃষক",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "farm"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "farmer"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "কৃষক"
+        }
+      }
+    },
+    {
+      "sl": 26,
+      "baseWord": "develop",
+      "newWord": "development",
+      "bn": "উন্নয়ন",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "develop"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "development"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "উন্নয়ন"
+        }
+      }
+    },
+    {
+      "sl": 27,
+      "baseWord": "move",
+      "newWord": "movement",
+      "bn": "আন্দোলন",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "move"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "movement"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আন্দোলন"
+        }
+      }
+    },
+    {
+      "sl": 28,
+      "baseWord": "govern",
+      "newWord": "government",
+      "bn": "সরকার",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "govern"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "government"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সরকার"
+        }
+      }
+    },
+    {
+      "sl": 29,
+      "baseWord": "agree",
+      "newWord": "agreement",
+      "bn": "সম্মতি",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "agree"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "agreement"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সম্মতি"
+        }
+      }
+    },
+    {
+      "sl": 30,
+      "baseWord": "arrange",
+      "newWord": "arrangement",
+      "bn": "ব্যবস্থা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "arrange"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "arrangement"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "ব্যবস্থা"
+        }
+      }
+    },
+    {
+      "sl": 31,
+      "baseWord": "educate",
+      "newWord": "education",
+      "bn": "শিক্ষা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "educate"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "education"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "শিক্ষা"
+        }
+      }
+    },
+    {
+      "sl": 32,
+      "baseWord": "inform",
+      "newWord": "information",
+      "bn": "তথ্য",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "inform"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "information"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "তথ্য"
+        }
+      }
+    },
+    {
+      "sl": 33,
+      "baseWord": "celebrate",
+      "newWord": "celebration",
+      "bn": "উদ্‌যাপন",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "celebrate"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "celebration"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "উদ্‌যাপন"
+        }
+      }
+    },
+    {
+      "sl": 34,
+      "baseWord": "create",
+      "newWord": "creation",
+      "bn": "সৃষ্টি",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "create"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "creation"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সৃষ্টি"
+        }
+      }
+    },
+    {
+      "sl": 35,
+      "baseWord": "decide",
+      "newWord": "decision",
+      "bn": "সিদ্ধান্ত",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "decide"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "decision"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সিদ্ধান্ত"
+        }
+      }
+    },
+    {
+      "sl": 36,
+      "baseWord": "act",
+      "newWord": "action",
+      "bn": "কর্ম",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "act"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "action"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "কর্ম"
+        }
+      }
+    },
+    {
+      "sl": 37,
+      "baseWord": "active",
+      "newWord": "activity",
+      "bn": "কার্যকলাপ",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "active"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "activity"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "কার্যকলাপ"
+        }
+      }
+    },
+    {
+      "sl": 38,
+      "baseWord": "possible",
+      "newWord": "possibility",
+      "bn": "সম্ভাবনা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "possible"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "possibility"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সম্ভাবনা"
+        }
+      }
+    },
+    {
+      "sl": 39,
+      "baseWord": "responsible",
+      "newWord": "responsibility",
+      "bn": "দায়িত্ব",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "responsible"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "responsibility"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "দায়িত্ব"
+        }
+      }
+    },
+    {
+      "sl": 40,
+      "baseWord": "friend",
+      "newWord": "friendship",
+      "bn": "বন্ধুত্ব",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "friend"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "friendship"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "বন্ধুত্ব"
+        }
+      }
+    },
+    {
+      "sl": 41,
+      "baseWord": "leader",
+      "newWord": "leadership",
+      "bn": "নেতৃত্ব",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "leader"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "leadership"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "নেতৃত্ব"
+        }
+      }
+    },
+    {
+      "sl": 42,
+      "baseWord": "member",
+      "newWord": "membership",
+      "bn": "সদস্যপদ",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "member"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "membership"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সদস্যপদ"
+        }
+      }
+    },
+    {
+      "sl": 43,
+      "baseWord": "child",
+      "newWord": "childhood",
+      "bn": "শৈশব",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "child"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "childhood"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "শৈশব"
+        }
+      }
+    },
+    {
+      "sl": 44,
+      "baseWord": "neighbor",
+      "newWord": "neighborhood",
+      "bn": "প্রতিবেশ",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "neighbor"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "neighborhood"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "প্রতিবেশ"
+        }
+      }
+    },
+    {
+      "sl": 45,
+      "baseWord": "read",
+      "newWord": "readable",
+      "bn": "পাঠযোগ্য",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "read"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "readable"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পাঠযোগ্য"
+        }
+      }
+    },
+    {
+      "sl": 46,
+      "baseWord": "comfort",
+      "newWord": "comfortable",
+      "bn": "আরাম",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "comfort"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "comfortable"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আরাম"
+        }
+      }
+    },
+    {
+      "sl": 47,
+      "baseWord": "accept",
+      "newWord": "acceptable",
+      "bn": "গ্রহণযোগ্য",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "accept"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "acceptable"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "গ্রহণযোগ্য"
+        }
+      }
+    },
+    {
+      "sl": 48,
+      "baseWord": "predict",
+      "newWord": "predictable",
+      "bn": "পূর্বানুমেয়",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "predict"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "predictable"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পূর্বানুমেয়"
+        }
+      }
+    },
+    {
+      "sl": 49,
+      "baseWord": "depend",
+      "newWord": "dependence",
+      "bn": "নির্ভরতা",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "depend"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "dependence"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "নির্ভরতা"
+        }
+      }
+    },
+    {
+      "sl": 50,
+      "baseWord": "differ",
+      "newWord": "difference",
+      "bn": "পার্থক্য",
+      "tts": {
+        "baseWord": {
+          "lang": "en-US",
+          "text": "differ"
+        },
+        "newWord": {
+          "lang": "en-US",
+          "text": "difference"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "পার্থক্য"
+        }
+      }
+    }
+  ]
+}
