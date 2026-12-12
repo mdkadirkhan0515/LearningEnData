@@ -1,16 +1,24 @@
 {
   "schemaVersion": "1.0.0",
-  "dataVersion": "v1.0.0",
-  "category": "sentences",
-  "items": [
+  "dataVersion": "v1.0.1",
+  "date": "2026-12-12",
+  "topic": "Daily Conversation",
+  "ttsPolicy": {
+    "provider": "auto",
+    "defaultEnglishLang": "en-US",
+    "defaultBanglaLang": "bn-BD",
+    "fallbackToLocal": true,
+    "cacheAudio": true
+  },
+  "sentences": [
     {
       "sl": 1,
-      "en": "Consistency builds lasting skill.",
-      "bn": "নিয়মিত চর্চা স্থায়ী দক্ষতা গড়ে তোলে।",
-      "ipa": "/kənˈsɪs.tən.si bɪldz ˈlɑː.stɪŋ skɪl/",
+      "en": "Could you please repeat that a little more slowly?",
+      "bn": "আপনি কি দয়া করে এটি একটু ধীরে আবার বলবেন?",
+      "ipa": "/kʊd juː pliːz rɪˈpiːt ðæt/",
       "tts": {
-        "en": { "lang": "en-US", "text": "Consistency builds lasting skill." },
-        "bn": { "lang": "bn-BD", "text": "নিয়মিত চর্চা স্থায়ী দক্ষতা গড়ে তোলে।" }
+        "en": { "lang": "en-US", "text": "Could you please repeat that a little more slowly?" },
+        "bn": { "lang": "bn-BD", "text": "আপনি কি দয়া করে এটি একটু ধীরে আবার বলবেন?" }
       }
     }
   ]
