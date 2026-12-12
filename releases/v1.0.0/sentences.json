@@ -1,1 +1,170 @@
 
+{
+  "schemaVersion": "1.0.0",
+  "dataVersion": "1.0.0",
+  "date": "2026-12-12",
+  "category": "sentences",
+  "totalItems": 10,
+  "items": [
+    {
+      "sl": 1,
+      "en": "Could you please help me with this?",
+      "bn": "আপনি কি দয়া করে আমাকে এটি দিয়ে সাহায্য করতে পারেন?",
+      "ipa": "/kʊd juː pliːz help miː wɪð ðɪs/",
+      "tts": {
+        "en": {
+          "lang": "en-US",
+          "text": "Could you please help me with this?"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আপনি কি দয়া করে আমাকে এটি দিয়ে সাহায্য করতে পারেন?"
+        }
+      }
+    },
+    {
+      "sl": 2,
+      "en": "I will call you when I arrive.",
+      "bn": "আমি পৌঁছালে তোমাকে ফোন করব।",
+      "ipa": "/aɪ wɪl kɔːl juː wen aɪ əˈraɪv/",
+      "tts": {
+        "en": {
+          "lang": "en-US",
+          "text": "I will call you when I arrive."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আমি পৌঁছালে তোমাকে ফোন করব।"
+        }
+      }
+    },
+    {
+      "sl": 3,
+      "en": "How long does it take to get there?",
+      "bn": "সেখানে পৌঁছাতে কতক্ষণ সময় লাগে?",
+      "ipa": "/haʊ lɔːŋ dʌz ɪt teɪk tə ɡet ðer/",
+      "tts": {
+        "en": {
+          "lang": "en-US",
+          "text": "How long does it take to get there?"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "সেখানে পৌঁছাতে কতক্ষণ সময় লাগে?"
+        }
+      }
+    },
+    {
+      "sl": 4,
+      "en": "I am looking for a place to eat.",
+      "bn": "আমি খাওয়ার জন্য একটি জায়গা খুঁজছি।",
+      "ipa": "/aɪ æm ˈlʊkɪŋ fər ə pleɪs tə iːt/",
+      "tts": {
+        "en": {
+          "lang": "en-US",
+          "text": "I am looking for a place to eat."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আমি খাওয়ার জন্য একটি জায়গা খুঁজছি।"
+        }
+      }
+    },
+    {
+      "sl": 5,
+      "en": "Please let me know if you need anything.",
+      "bn": "আপনার কোনো কিছুর প্রয়োজন হলে দয়া করে আমাকে জানাবেন।",
+      "ipa": "/pliːz let miː noʊ ɪf juː niːd ˈeniθɪŋ/",
+      "tts": {
+        "en": {
+          "lang": "en-US",
+          "text": "Please let me know if you need anything."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আপনার কোনো কিছুর প্রয়োজন হলে দয়া করে আমাকে জানাবেন।"
+        }
+      }
+    },
+    {
+      "sl": 6,
+      "en": "Could you say that a little more slowly?",
+      "bn": "আপনি কি কথাটি একটু ধীরে বলতে পারেন?",
+      "ipa": "/kʊd juː seɪ ðæt ə ˈlɪtəl mɔːr ˈsloʊli/",
+      "tts": {
+        "en": {
+          "lang": "en-US",
+          "text": "Could you say that a little more slowly?"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আপনি কি কথাটি একটু ধীরে বলতে পারেন?"
+        }
+      }
+    },
+    {
+      "sl": 7,
+      "en": "I have already finished my homework.",
+      "bn": "আমি ইতিমধ্যে আমার বাড়ির কাজ শেষ করেছি।",
+      "ipa": "/aɪ hæv ɔːlˈredi ˈfɪnɪʃt maɪ ˈhoʊmwɝːk/",
+      "tts": {
+        "en": {
+          "lang": "en-US",
+          "text": "I have already finished my homework."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আমি ইতিমধ্যে আমার বাড়ির কাজ শেষ করেছি।"
+        }
+      }
+    },
+    {
+      "sl": 8,
+      "en": "What would you like to drink?",
+      "bn": "আপনি কী পান করতে চান?",
+      "ipa": "/wʌt wʊd juː laɪk tə drɪŋk/",
+      "tts": {
+        "en": {
+          "lang": "en-US",
+          "text": "What would you like to drink?"
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আপনি কী পান করতে চান?"
+        }
+      }
+    },
+    {
+      "sl": 9,
+      "en": "I do not understand this instruction.",
+      "bn": "আমি এই নির্দেশনাটি বুঝতে পারছি না।",
+      "ipa": "/aɪ duː nɑːt ˌʌndərˈstænd ðɪs ɪnˈstrʌkʃən/",
+      "tts": {
+        "en": {
+          "lang": "en-US",
+          "text": "I do not understand this instruction."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "আমি এই নির্দেশনাটি বুঝতে পারছি না।"
+        }
+      }
+    },
+    {
+      "sl": 10,
+      "en": "Let's meet again tomorrow morning.",
+      "bn": "চলুন আগামীকাল সকালে আবার দেখা করি।",
+      "ipa": "/lets miːt əˈɡen təˈmɑːroʊ ˈmɔːrnɪŋ/",
+      "tts": {
+        "en": {
+          "lang": "en-US",
+          "text": "Let's meet again tomorrow morning."
+        },
+        "bn": {
+          "lang": "bn-BD",
+          "text": "চলুন আগামীকাল সকালে আবার দেখা করি।"
+        }
+      }
+    }
+  ]
+}
