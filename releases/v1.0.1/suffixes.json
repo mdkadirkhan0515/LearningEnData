@@ -1,0 +1,265 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataVersion": "v1.0.1",
+  "date": "2026-12-12",
+  "topic": "English suffix formation - set 2",
+  "ttsPolicy": {
+    "mode": "auto",
+    "sourceLanguage": "en-US",
+    "targetLanguage": "bn-BD",
+    "fallback": true,
+    "cache": true
+  },
+  "suffixes": [
+    {
+      "sl": 1,
+      "baseWord": "teach",
+      "newWord": "teacher"
+    },
+    {
+      "sl": 2,
+      "baseWord": "drive",
+      "newWord": "driver"
+    },
+    {
+      "sl": 3,
+      "baseWord": "paint",
+      "newWord": "painter"
+    },
+    {
+      "sl": 4,
+      "baseWord": "farm",
+      "newWord": "farmer"
+    },
+    {
+      "sl": 5,
+      "baseWord": "work",
+      "newWord": "worker"
+    },
+    {
+      "sl": 6,
+      "baseWord": "build",
+      "newWord": "builder"
+    },
+    {
+      "sl": 7,
+      "baseWord": "lead",
+      "newWord": "leader"
+    },
+    {
+      "sl": 8,
+      "baseWord": "sing",
+      "newWord": "singer"
+    },
+    {
+      "sl": 9,
+      "baseWord": "dance",
+      "newWord": "dancer"
+    },
+    {
+      "sl": 10,
+      "baseWord": "write",
+      "newWord": "writer"
+    },
+    {
+      "sl": 11,
+      "baseWord": "kind",
+      "newWord": "kindness"
+    },
+    {
+      "sl": 12,
+      "baseWord": "dark",
+      "newWord": "darkness"
+    },
+    {
+      "sl": 13,
+      "baseWord": "weak",
+      "newWord": "weakness"
+    },
+    {
+      "sl": 14,
+      "baseWord": "happy",
+      "newWord": "happiness"
+    },
+    {
+      "sl": 15,
+      "baseWord": "ill",
+      "newWord": "illness"
+    },
+    {
+      "sl": 16,
+      "baseWord": "sad",
+      "newWord": "sadness"
+    },
+    {
+      "sl": 17,
+      "baseWord": "polite",
+      "newWord": "politeness"
+    },
+    {
+      "sl": 18,
+      "baseWord": "aware",
+      "newWord": "awareness"
+    },
+    {
+      "sl": 19,
+      "baseWord": "great",
+      "newWord": "greatness"
+    },
+    {
+      "sl": 20,
+      "baseWord": "careful",
+      "newWord": "carefulness"
+    },
+    {
+      "sl": 21,
+      "baseWord": "move",
+      "newWord": "movement"
+    },
+    {
+      "sl": 22,
+      "baseWord": "develop",
+      "newWord": "development"
+    },
+    {
+      "sl": 23,
+      "baseWord": "agree",
+      "newWord": "agreement"
+    },
+    {
+      "sl": 24,
+      "baseWord": "improve",
+      "newWord": "improvement"
+    },
+    {
+      "sl": 25,
+      "baseWord": "pay",
+      "newWord": "payment"
+    },
+    {
+      "sl": 26,
+      "baseWord": "govern",
+      "newWord": "government"
+    },
+    {
+      "sl": 27,
+      "baseWord": "arrange",
+      "newWord": "arrangement"
+    },
+    {
+      "sl": 28,
+      "baseWord": "achieve",
+      "newWord": "achievement"
+    },
+    {
+      "sl": 29,
+      "baseWord": "amuse",
+      "newWord": "amusement"
+    },
+    {
+      "sl": 30,
+      "baseWord": "announce",
+      "newWord": "announcement"
+    },
+    {
+      "sl": 31,
+      "baseWord": "use",
+      "newWord": "useful"
+    },
+    {
+      "sl": 32,
+      "baseWord": "help",
+      "newWord": "helpful"
+    },
+    {
+      "sl": 33,
+      "baseWord": "hope",
+      "newWord": "hopeful"
+    },
+    {
+      "sl": 34,
+      "baseWord": "care",
+      "newWord": "careful"
+    },
+    {
+      "sl": 35,
+      "baseWord": "beauty",
+      "newWord": "beautiful"
+    },
+    {
+      "sl": 36,
+      "baseWord": "wonder",
+      "newWord": "wonderful"
+    },
+    {
+      "sl": 37,
+      "baseWord": "thank",
+      "newWord": "thankful"
+    },
+    {
+      "sl": 38,
+      "baseWord": "power",
+      "newWord": "powerful"
+    },
+    {
+      "sl": 39,
+      "baseWord": "colour",
+      "newWord": "colourful"
+    },
+    {
+      "sl": 40,
+      "baseWord": "peace",
+      "newWord": "peaceful"
+    },
+    {
+      "sl": 41,
+      "baseWord": "child",
+      "newWord": "childhood"
+    },
+    {
+      "sl": 42,
+      "baseWord": "adult",
+      "newWord": "adulthood"
+    },
+    {
+      "sl": 43,
+      "baseWord": "brother",
+      "newWord": "brotherhood"
+    },
+    {
+      "sl": 44,
+      "baseWord": "neighbor",
+      "newWord": "neighborhood"
+    },
+    {
+      "sl": 45,
+      "baseWord": "mother",
+      "newWord": "motherhood"
+    },
+    {
+      "sl": 46,
+      "baseWord": "friend",
+      "newWord": "friendship"
+    },
+    {
+      "sl": 47,
+      "baseWord": "leader",
+      "newWord": "leadership"
+    },
+    {
+      "sl": 48,
+      "baseWord": "member",
+      "newWord": "membership"
+    },
+    {
+      "sl": 49,
+      "baseWord": "scholar",
+      "newWord": "scholarship"
+    },
+    {
+      "sl": 50,
+      "baseWord": "owner",
+      "newWord": "ownership"
+    }
+  ]
+}

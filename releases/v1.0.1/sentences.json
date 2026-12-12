@@ -1,0 +1,315 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataVersion": "v1.0.1",
+  "date": "2026-12-12",
+  "topic": "Everyday English sentences - set 2",
+  "ttsPolicy": {
+    "mode": "auto",
+    "sourceLanguage": "en-US",
+    "targetLanguage": "bn-BD",
+    "fallback": true,
+    "cache": true
+  },
+  "sentences": [
+    {
+      "sl": 1,
+      "en": "Please open the window.",
+      "bn": "দয়া করে জানালাটি খোলো।",
+      "ipa": "/pliːz ˈoʊpən ðə ˈwɪndoʊ/"
+    },
+    {
+      "sl": 2,
+      "en": "The bus is coming.",
+      "bn": "বাসটি আসছে।",
+      "ipa": "/ðə bʌs ɪz ˈkʌmɪŋ/"
+    },
+    {
+      "sl": 3,
+      "en": "I forgot my umbrella.",
+      "bn": "আমি আমার ছাতাটি ভুলে গেছি।",
+      "ipa": "/aɪ fərˈɡɑːt maɪ ʌmˈbrelə/"
+    },
+    {
+      "sl": 4,
+      "en": "She speaks very clearly.",
+      "bn": "সে খুব স্পষ্টভাবে কথা বলে।",
+      "ipa": "/ʃiː spiːks ˈveri ˈklɪrli/"
+    },
+    {
+      "sl": 5,
+      "en": "We have enough time.",
+      "bn": "আমাদের যথেষ্ট সময় আছে।",
+      "ipa": "/wi hæv ɪˈnʌf taɪm/"
+    },
+    {
+      "sl": 6,
+      "en": "The children are playing outside.",
+      "bn": "শিশুরা বাইরে খেলছে।",
+      "ipa": "/ðə ˈtʃɪldrən ɑːr ˈpleɪɪŋ ˌaʊtˈsaɪd/"
+    },
+    {
+      "sl": 7,
+      "en": "Please keep your room clean.",
+      "bn": "দয়া করে তোমার ঘর পরিষ্কার রাখো।",
+      "ipa": "/pliːz kiːp jʊr ruːm kliːn/"
+    },
+    {
+      "sl": 8,
+      "en": "My father reads the newspaper every morning.",
+      "bn": "আমার বাবা প্রতিদিন সকালে খবরের কাগজ পড়েন।",
+      "ipa": "/maɪ ˈfɑːðər riːdz ðə ˈnuːzˌpeɪpər ˈevri ˈmɔːrnɪŋ/"
+    },
+    {
+      "sl": 9,
+      "en": "The train arrived late.",
+      "bn": "ট্রেনটি দেরিতে পৌঁছেছে।",
+      "ipa": "/ðə treɪn əˈraɪvd leɪt/"
+    },
+    {
+      "sl": 10,
+      "en": "I will call you tonight.",
+      "bn": "আমি আজ রাতে তোমাকে ফোন করব।",
+      "ipa": "/aɪ wɪl kɔːl juː təˈnaɪt/"
+    },
+    {
+      "sl": 11,
+      "en": "This road leads to the market.",
+      "bn": "এই রাস্তা বাজারে গেছে।",
+      "ipa": "/ðɪs roʊd liːdz tə ðə ˈmɑːrkɪt/"
+    },
+    {
+      "sl": 12,
+      "en": "He is learning to swim.",
+      "bn": "সে সাঁতার শেখা শিখছে।",
+      "ipa": "/hiː ɪz ˈlɜːrnɪŋ tə swɪm/"
+    },
+    {
+      "sl": 13,
+      "en": "The soup smells delicious.",
+      "bn": "স্যুপটির গন্ধ দারুণ।",
+      "ipa": "/ðə suːp smelz dɪˈlɪʃəs/"
+    },
+    {
+      "sl": 14,
+      "en": "Please write your name here.",
+      "bn": "দয়া করে এখানে তোমার নাম লেখো।",
+      "ipa": "/pliːz raɪt jʊr neɪm hɪr/"
+    },
+    {
+      "sl": 15,
+      "en": "I need a glass of water.",
+      "bn": "আমার এক গ্লাস পানি দরকার।",
+      "ipa": "/aɪ niːd ə ɡlæs əv ˈwɔːtər/"
+    },
+    {
+      "sl": 16,
+      "en": "The shop closes at nine.",
+      "bn": "দোকানটি নয়টায় বন্ধ হয়।",
+      "ipa": "/ðə ʃɑːp ˈkloʊzɪz æt naɪn/"
+    },
+    {
+      "sl": 17,
+      "en": "They live near the river.",
+      "bn": "তারা নদীর কাছে থাকে।",
+      "ipa": "/ðeɪ lɪv nɪr ðə ˈrɪvər/"
+    },
+    {
+      "sl": 18,
+      "en": "I found your notebook.",
+      "bn": "আমি তোমার খাতাটি পেয়েছি।",
+      "ipa": "/aɪ faʊnd jʊr ˈnoʊtˌbʊk/"
+    },
+    {
+      "sl": 19,
+      "en": "The weather is getting colder.",
+      "bn": "আবহাওয়া আরও ঠান্ডা হচ্ছে।",
+      "ipa": "/ðə ˈweðər ɪz ˈɡetɪŋ ˈkoʊldər/"
+    },
+    {
+      "sl": 20,
+      "en": "Can you help me with this task?",
+      "bn": "তুমি কি এই কাজে আমাকে সাহায্য করতে পারবে?",
+      "ipa": "/kæn ju help mi wɪð ðɪs tæsk/"
+    },
+    {
+      "sl": 21,
+      "en": "Our teacher explained the lesson.",
+      "bn": "আমাদের শিক্ষক পাঠটি বুঝিয়ে দিয়েছেন।",
+      "ipa": "/aʊər ˈtiːtʃər ɪkˈspleɪnd ðə ˈlesən/"
+    },
+    {
+      "sl": 22,
+      "en": "The baby is sleeping peacefully.",
+      "bn": "শিশুটি শান্তিতে ঘুমাচ্ছে।",
+      "ipa": "/ðə ˈbeɪbi ɪz ˈsliːpɪŋ ˈpiːsfəli/"
+    },
+    {
+      "sl": 23,
+      "en": "I usually walk to school.",
+      "bn": "আমি সাধারণত হেঁটে স্কুলে যাই।",
+      "ipa": "/aɪ ˈjuːʒuəli wɔːk tə skuːl/"
+    },
+    {
+      "sl": 24,
+      "en": "Please turn off the fan.",
+      "bn": "দয়া করে পাখাটি বন্ধ করো।",
+      "ipa": "/pliːz tɜːrn ɔːf ðə fæn/"
+    },
+    {
+      "sl": 25,
+      "en": "The garden looks beautiful.",
+      "bn": "বাগানটি সুন্দর দেখাচ্ছে।",
+      "ipa": "/ðə ˈɡɑːrdən lʊks ˈbjuːtɪfəl/"
+    },
+    {
+      "sl": 26,
+      "en": "He bought a new bicycle.",
+      "bn": "সে একটি নতুন সাইকেল কিনেছে।",
+      "ipa": "/hiː bɔːt ə nuː ˈbaɪsɪkəl/"
+    },
+    {
+      "sl": 27,
+      "en": "We are waiting for the doctor.",
+      "bn": "আমরা ডাক্তারের জন্য অপেক্ষা করছি।",
+      "ipa": "/wi ɑːr ˈweɪtɪŋ fər ðə ˈdɑːktər/"
+    },
+    {
+      "sl": 28,
+      "en": "The sky became dark suddenly.",
+      "bn": "আকাশ হঠাৎ অন্ধকার হয়ে গেল।",
+      "ipa": "/ðə skaɪ bɪˈkeɪm dɑːrk ˈsʌdənli/"
+    },
+    {
+      "sl": 29,
+      "en": "My sister enjoys drawing pictures.",
+      "bn": "আমার বোন ছবি আঁকতে পছন্দ করে।",
+      "ipa": "/maɪ ˈsɪstər ɪnˈdʒɔɪz ˈdrɔːɪŋ ˈpɪktʃərz/"
+    },
+    {
+      "sl": 30,
+      "en": "Do not waste your energy.",
+      "bn": "তোমার শক্তি নষ্ট কোরো না।",
+      "ipa": "/duː nɑːt weɪst jʊr ˈenərdʒi/"
+    },
+    {
+      "sl": 31,
+      "en": "The meeting starts after lunch.",
+      "bn": "দুপুরের খাবারের পরে সভা শুরু হয়।",
+      "ipa": "/ðə ˈmiːtɪŋ stɑːrts ˈæftər lʌntʃ/"
+    },
+    {
+      "sl": 32,
+      "en": "I left my keys on the table.",
+      "bn": "আমি চাবিগুলো টেবিলের ওপর রেখে এসেছি।",
+      "ipa": "/aɪ left maɪ kiːz ɑːn ðə ˈteɪbəl/"
+    },
+    {
+      "sl": 33,
+      "en": "This exercise is good for beginners.",
+      "bn": "এই অনুশীলনটি নতুনদের জন্য ভালো।",
+      "ipa": "/ðɪs ˈeksərsaɪz ɪz ɡʊd fər bɪˈɡɪnərz/"
+    },
+    {
+      "sl": 34,
+      "en": "The farmer works in the field.",
+      "bn": "কৃষক মাঠে কাজ করেন।",
+      "ipa": "/ðə ˈfɑːrmər wɜːrks ɪn ðə fiːld/"
+    },
+    {
+      "sl": 35,
+      "en": "Please wait until I return.",
+      "bn": "আমি ফিরে না আসা পর্যন্ত দয়া করে অপেক্ষা করো।",
+      "ipa": "/pliːz weɪt ənˈtɪl aɪ rɪˈtɜːrn/"
+    },
+    {
+      "sl": 36,
+      "en": "Her handwriting is easy to read.",
+      "bn": "তার হাতের লেখা পড়তে সহজ।",
+      "ipa": "/hɜːr ˈhændˌraɪtɪŋ ɪz ˈiːzi tə riːd/"
+    },
+    {
+      "sl": 37,
+      "en": "The cup fell from the shelf.",
+      "bn": "কাপটি তাক থেকে পড়ে গেল।",
+      "ipa": "/ðə kʌp fel frəm ðə ʃelf/"
+    },
+    {
+      "sl": 38,
+      "en": "We should respect other people.",
+      "bn": "আমাদের অন্য মানুষকে সম্মান করা উচিত।",
+      "ipa": "/wi ʃʊd rɪˈspekt ˈʌðər ˈpiːpəl/"
+    },
+    {
+      "sl": 39,
+      "en": "He forgot to lock the door.",
+      "bn": "সে দরজায় তালা দিতে ভুলে গেছে।",
+      "ipa": "/hiː fərˈɡɑːt tə lɑːk ðə dɔːr/"
+    },
+    {
+      "sl": 40,
+      "en": "The library is quiet in the afternoon.",
+      "bn": "বিকেলে গ্রন্থাগারটি শান্ত থাকে।",
+      "ipa": "/ðə ˈlaɪˌbreri ɪz ˈkwaɪət ɪn ði ˌæftərˈnuːn/"
+    },
+    {
+      "sl": 41,
+      "en": "I prefer tea without sugar.",
+      "bn": "আমি চিনি ছাড়া চা পছন্দ করি।",
+      "ipa": "/aɪ prɪˈfɜːr tiː wɪˈðaʊt ˈʃʊɡər/"
+    },
+    {
+      "sl": 42,
+      "en": "A little practice makes a big difference.",
+      "bn": "একটু অনুশীলন বড় পরিবর্তন আনে।",
+      "ipa": "/ə ˈlɪtəl ˈpræktɪs meɪks ə bɪɡ ˈdɪfərəns/"
+    },
+    {
+      "sl": 43,
+      "en": "The moon shines at night.",
+      "bn": "রাতে চাঁদ আলো দেয়।",
+      "ipa": "/ðə muːn ʃaɪnz æt naɪt/"
+    },
+    {
+      "sl": 44,
+      "en": "Please bring your dictionary tomorrow.",
+      "bn": "দয়া করে আগামীকাল তোমার অভিধান নিয়ে এসো।",
+      "ipa": "/pliːz brɪŋ jʊr ˈdɪkʃəˌneri təˈmɑːroʊ/"
+    },
+    {
+      "sl": 45,
+      "en": "Our team won the match.",
+      "bn": "আমাদের দল খেলায় জিতেছে।",
+      "ipa": "/aʊər tiːm wʌn ðə mætʃ/"
+    },
+    {
+      "sl": 46,
+      "en": "The farmer planted rice seeds.",
+      "bn": "কৃষক ধানের বীজ রোপণ করেছেন।",
+      "ipa": "/ðə ˈfɑːrmər ˈplæntɪd raɪs siːdz/"
+    },
+    {
+      "sl": 47,
+      "en": "I am proud of your progress.",
+      "bn": "তোমার অগ্রগতিতে আমি গর্বিত।",
+      "ipa": "/aɪ æm praʊd əv jʊr ˈprɑːɡres/"
+    },
+    {
+      "sl": 48,
+      "en": "The phone battery is low.",
+      "bn": "ফোনের ব্যাটারির চার্জ কম।",
+      "ipa": "/ðə foʊn ˈbætəri ɪz loʊ/"
+    },
+    {
+      "sl": 49,
+      "en": "She carefully crossed the street.",
+      "bn": "সে সাবধানে রাস্তাটি পার হয়েছে।",
+      "ipa": "/ʃiː ˈkerfəli krɔːst ðə striːt/"
+    },
+    {
+      "sl": 50,
+      "en": "Fresh air is important for health.",
+      "bn": "স্বাস্থ্যের জন্য বিশুদ্ধ বাতাস গুরুত্বপূর্ণ।",
+      "ipa": "/freʃ er ɪz ɪmˈpɔːrtənt fər helθ/"
+    }
+  ]
+}

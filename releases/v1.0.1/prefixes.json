@@ -1,0 +1,265 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataVersion": "v1.0.1",
+  "date": "2026-12-12",
+  "topic": "English prefix formation - set 2",
+  "ttsPolicy": {
+    "mode": "auto",
+    "sourceLanguage": "en-US",
+    "targetLanguage": "bn-BD",
+    "fallback": true,
+    "cache": true
+  },
+  "prefixes": [
+    {
+      "sl": 1,
+      "baseWord": "un",
+      "newWord": "happy"
+    },
+    {
+      "sl": 2,
+      "baseWord": "un",
+      "newWord": "kind"
+    },
+    {
+      "sl": 3,
+      "baseWord": "un",
+      "newWord": "fair"
+    },
+    {
+      "sl": 4,
+      "baseWord": "un",
+      "newWord": "safe"
+    },
+    {
+      "sl": 5,
+      "baseWord": "un",
+      "newWord": "clear"
+    },
+    {
+      "sl": 6,
+      "baseWord": "un",
+      "newWord": "usual"
+    },
+    {
+      "sl": 7,
+      "baseWord": "un",
+      "newWord": "able"
+    },
+    {
+      "sl": 8,
+      "baseWord": "un",
+      "newWord": "certain"
+    },
+    {
+      "sl": 9,
+      "baseWord": "un",
+      "newWord": "friendly"
+    },
+    {
+      "sl": 10,
+      "baseWord": "un",
+      "newWord": "comfortable"
+    },
+    {
+      "sl": 11,
+      "baseWord": "dis",
+      "newWord": "agree"
+    },
+    {
+      "sl": 12,
+      "baseWord": "dis",
+      "newWord": "like"
+    },
+    {
+      "sl": 13,
+      "baseWord": "dis",
+      "newWord": "honest"
+    },
+    {
+      "sl": 14,
+      "baseWord": "dis",
+      "newWord": "connect"
+    },
+    {
+      "sl": 15,
+      "baseWord": "dis",
+      "newWord": "appear"
+    },
+    {
+      "sl": 16,
+      "baseWord": "dis",
+      "newWord": "obey"
+    },
+    {
+      "sl": 17,
+      "baseWord": "dis",
+      "newWord": "appoint"
+    },
+    {
+      "sl": 18,
+      "baseWord": "dis",
+      "newWord": "approve"
+    },
+    {
+      "sl": 19,
+      "baseWord": "dis",
+      "newWord": "continue"
+    },
+    {
+      "sl": 20,
+      "baseWord": "dis",
+      "newWord": "respect"
+    },
+    {
+      "sl": 21,
+      "baseWord": "re",
+      "newWord": "write"
+    },
+    {
+      "sl": 22,
+      "baseWord": "re",
+      "newWord": "read"
+    },
+    {
+      "sl": 23,
+      "baseWord": "re",
+      "newWord": "build"
+    },
+    {
+      "sl": 24,
+      "baseWord": "re",
+      "newWord": "use"
+    },
+    {
+      "sl": 25,
+      "baseWord": "re",
+      "newWord": "open"
+    },
+    {
+      "sl": 26,
+      "baseWord": "re",
+      "newWord": "start"
+    },
+    {
+      "sl": 27,
+      "baseWord": "re",
+      "newWord": "play"
+    },
+    {
+      "sl": 28,
+      "baseWord": "re",
+      "newWord": "paint"
+    },
+    {
+      "sl": 29,
+      "baseWord": "re",
+      "newWord": "check"
+    },
+    {
+      "sl": 30,
+      "baseWord": "re",
+      "newWord": "arrange"
+    },
+    {
+      "sl": 31,
+      "baseWord": "pre",
+      "newWord": "view"
+    },
+    {
+      "sl": 32,
+      "baseWord": "pre",
+      "newWord": "heat"
+    },
+    {
+      "sl": 33,
+      "baseWord": "pre",
+      "newWord": "school"
+    },
+    {
+      "sl": 34,
+      "baseWord": "pre",
+      "newWord": "paid"
+    },
+    {
+      "sl": 35,
+      "baseWord": "pre",
+      "newWord": "historic"
+    },
+    {
+      "sl": 36,
+      "baseWord": "mis",
+      "newWord": "understand"
+    },
+    {
+      "sl": 37,
+      "baseWord": "mis",
+      "newWord": "behave"
+    },
+    {
+      "sl": 38,
+      "baseWord": "mis",
+      "newWord": "spell"
+    },
+    {
+      "sl": 39,
+      "baseWord": "mis",
+      "newWord": "place"
+    },
+    {
+      "sl": 40,
+      "baseWord": "mis",
+      "newWord": "lead"
+    },
+    {
+      "sl": 41,
+      "baseWord": "over",
+      "newWord": "cook"
+    },
+    {
+      "sl": 42,
+      "baseWord": "over",
+      "newWord": "load"
+    },
+    {
+      "sl": 43,
+      "baseWord": "over",
+      "newWord": "sleep"
+    },
+    {
+      "sl": 44,
+      "baseWord": "over",
+      "newWord": "work"
+    },
+    {
+      "sl": 45,
+      "baseWord": "over",
+      "newWord": "take"
+    },
+    {
+      "sl": 46,
+      "baseWord": "im",
+      "newWord": "possible"
+    },
+    {
+      "sl": 47,
+      "baseWord": "im",
+      "newWord": "patient"
+    },
+    {
+      "sl": 48,
+      "baseWord": "in",
+      "newWord": "active"
+    },
+    {
+      "sl": 49,
+      "baseWord": "ir",
+      "newWord": "regular"
+    },
+    {
+      "sl": 50,
+      "baseWord": "non",
+      "newWord": "stop"
+    }
+  ]
+}

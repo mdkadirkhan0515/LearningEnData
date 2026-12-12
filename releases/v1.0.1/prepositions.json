@@ -1,0 +1,265 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataVersion": "v1.0.1",
+  "date": "2026-12-12",
+  "topic": "Common adjective and verb preposition patterns - set 2",
+  "ttsPolicy": {
+    "mode": "auto",
+    "sourceLanguage": "en-US",
+    "targetLanguage": "bn-BD",
+    "fallback": true,
+    "cache": true
+  },
+  "prepositions": [
+    {
+      "sl": 1,
+      "appropriatePreposition": "afraid of",
+      "prepositionSentence": "She is afraid of dogs."
+    },
+    {
+      "sl": 2,
+      "appropriatePreposition": "agree with",
+      "prepositionSentence": "I agree with your idea."
+    },
+    {
+      "sl": 3,
+      "appropriatePreposition": "apologize for",
+      "prepositionSentence": "He apologized for the mistake."
+    },
+    {
+      "sl": 4,
+      "appropriatePreposition": "apply for",
+      "prepositionSentence": "She applied for the job."
+    },
+    {
+      "sl": 5,
+      "appropriatePreposition": "believe in",
+      "prepositionSentence": "I believe in hard work."
+    },
+    {
+      "sl": 6,
+      "appropriatePreposition": "belong to",
+      "prepositionSentence": "This book belongs to me."
+    },
+    {
+      "sl": 7,
+      "appropriatePreposition": "care about",
+      "prepositionSentence": "We care about our environment."
+    },
+    {
+      "sl": 8,
+      "appropriatePreposition": "complain about",
+      "prepositionSentence": "They complained about the noise."
+    },
+    {
+      "sl": 9,
+      "appropriatePreposition": "concentrate on",
+      "prepositionSentence": "Please concentrate on your work."
+    },
+    {
+      "sl": 10,
+      "appropriatePreposition": "consist of",
+      "prepositionSentence": "The team consists of five players."
+    },
+    {
+      "sl": 11,
+      "appropriatePreposition": "depend on",
+      "prepositionSentence": "Children depend on their parents."
+    },
+    {
+      "sl": 12,
+      "appropriatePreposition": "different from",
+      "prepositionSentence": "My answer is different from yours."
+    },
+    {
+      "sl": 13,
+      "appropriatePreposition": "dream of",
+      "prepositionSentence": "She dreams of becoming a doctor."
+    },
+    {
+      "sl": 14,
+      "appropriatePreposition": "good at",
+      "prepositionSentence": "He is good at mathematics."
+    },
+    {
+      "sl": 15,
+      "appropriatePreposition": "interested in",
+      "prepositionSentence": "I am interested in science."
+    },
+    {
+      "sl": 16,
+      "appropriatePreposition": "listen to",
+      "prepositionSentence": "Listen to the teacher carefully."
+    },
+    {
+      "sl": 17,
+      "appropriatePreposition": "look after",
+      "prepositionSentence": "She looks after her younger brother."
+    },
+    {
+      "sl": 18,
+      "appropriatePreposition": "look for",
+      "prepositionSentence": "I am looking for my keys."
+    },
+    {
+      "sl": 19,
+      "appropriatePreposition": "look at",
+      "prepositionSentence": "Look at the board."
+    },
+    {
+      "sl": 20,
+      "appropriatePreposition": "married to",
+      "prepositionSentence": "She is married to a doctor."
+    },
+    {
+      "sl": 21,
+      "appropriatePreposition": "pay for",
+      "prepositionSentence": "I paid for the ticket."
+    },
+    {
+      "sl": 22,
+      "appropriatePreposition": "proud of",
+      "prepositionSentence": "We are proud of our school."
+    },
+    {
+      "sl": 23,
+      "appropriatePreposition": "ready for",
+      "prepositionSentence": "The students are ready for the test."
+    },
+    {
+      "sl": 24,
+      "appropriatePreposition": "rely on",
+      "prepositionSentence": "You can rely on your friends."
+    },
+    {
+      "sl": 25,
+      "appropriatePreposition": "responsible for",
+      "prepositionSentence": "He is responsible for the project."
+    },
+    {
+      "sl": 26,
+      "appropriatePreposition": "similar to",
+      "prepositionSentence": "This design is similar to that one."
+    },
+    {
+      "sl": 27,
+      "appropriatePreposition": "suffer from",
+      "prepositionSentence": "He suffers from a cold."
+    },
+    {
+      "sl": 28,
+      "appropriatePreposition": "talk about",
+      "prepositionSentence": "We talked about the journey."
+    },
+    {
+      "sl": 29,
+      "appropriatePreposition": "wait for",
+      "prepositionSentence": "Please wait for the bus."
+    },
+    {
+      "sl": 30,
+      "appropriatePreposition": "worry about",
+      "prepositionSentence": "Do not worry about the result."
+    },
+    {
+      "sl": 31,
+      "appropriatePreposition": "arrive at",
+      "prepositionSentence": "We arrived at the station."
+    },
+    {
+      "sl": 32,
+      "appropriatePreposition": "arrive in",
+      "prepositionSentence": "They arrived in Dhaka."
+    },
+    {
+      "sl": 33,
+      "appropriatePreposition": "ask for",
+      "prepositionSentence": "She asked for help."
+    },
+    {
+      "sl": 34,
+      "appropriatePreposition": "laugh at",
+      "prepositionSentence": "Do not laugh at others."
+    },
+    {
+      "sl": 35,
+      "appropriatePreposition": "search for",
+      "prepositionSentence": "The police searched for the missing bag."
+    },
+    {
+      "sl": 36,
+      "appropriatePreposition": "succeed in",
+      "prepositionSentence": "She succeeded in her exam."
+    },
+    {
+      "sl": 37,
+      "appropriatePreposition": "think about",
+      "prepositionSentence": "Think about your future."
+    },
+    {
+      "sl": 38,
+      "appropriatePreposition": "thank for",
+      "prepositionSentence": "I thanked him for his help."
+    },
+    {
+      "sl": 39,
+      "appropriatePreposition": "translate into",
+      "prepositionSentence": "Translate this sentence into Bangla."
+    },
+    {
+      "sl": 40,
+      "appropriatePreposition": "write to",
+      "prepositionSentence": "Please write to your cousin."
+    },
+    {
+      "sl": 41,
+      "appropriatePreposition": "protect from",
+      "prepositionSentence": "A helmet protects you from injury."
+    },
+    {
+      "sl": 42,
+      "appropriatePreposition": "fill with",
+      "prepositionSentence": "Fill the bottle with water."
+    },
+    {
+      "sl": 43,
+      "appropriatePreposition": "divide into",
+      "prepositionSentence": "Divide the class into groups."
+    },
+    {
+      "sl": 44,
+      "appropriatePreposition": "prefer to",
+      "prepositionSentence": "I prefer tea to coffee."
+    },
+    {
+      "sl": 45,
+      "appropriatePreposition": "prevent from",
+      "prepositionSentence": "The rain prevented us from going out."
+    },
+    {
+      "sl": 46,
+      "appropriatePreposition": "believe about",
+      "prepositionSentence": "Tell me what you believe about it."
+    },
+    {
+      "sl": 47,
+      "appropriatePreposition": "smile at",
+      "prepositionSentence": "The child smiled at her mother."
+    },
+    {
+      "sl": 48,
+      "appropriatePreposition": "shout at",
+      "prepositionSentence": "Do not shout at your classmates."
+    },
+    {
+      "sl": 49,
+      "appropriatePreposition": "provide with",
+      "prepositionSentence": "The school provides students with books."
+    },
+    {
+      "sl": 50,
+      "appropriatePreposition": "compare with",
+      "prepositionSentence": "Compare this picture with that one."
+    }
+  ]
+}

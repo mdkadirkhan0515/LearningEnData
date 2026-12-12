@@ -1,0 +1,365 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataVersion": "v1.0.1",
+  "date": "2026-12-12",
+  "topic": "Vocabulary, synonyms and antonyms - set 2",
+  "ttsPolicy": {
+    "mode": "auto",
+    "sourceLanguage": "en-US",
+    "targetLanguage": "bn-BD",
+    "fallback": true,
+    "cache": true
+  },
+  "words": [
+    {
+      "sl": 1,
+      "word": "ancient",
+      "synonym": "old",
+      "antonym": "modern",
+      "bn": "প্রাচীন"
+    },
+    {
+      "sl": 2,
+      "word": "arrive",
+      "synonym": "reach",
+      "antonym": "depart",
+      "bn": "পৌঁছানো"
+    },
+    {
+      "sl": 3,
+      "word": "brave",
+      "synonym": "courageous",
+      "antonym": "cowardly",
+      "bn": "সাহসী"
+    },
+    {
+      "sl": 4,
+      "word": "calm",
+      "synonym": "peaceful",
+      "antonym": "agitated",
+      "bn": "শান্ত"
+    },
+    {
+      "sl": 5,
+      "word": "careful",
+      "synonym": "cautious",
+      "antonym": "careless",
+      "bn": "সতর্ক"
+    },
+    {
+      "sl": 6,
+      "word": "clever",
+      "synonym": "smart",
+      "antonym": "foolish",
+      "bn": "চতুর"
+    },
+    {
+      "sl": 7,
+      "word": "common",
+      "synonym": "usual",
+      "antonym": "rare",
+      "bn": "সাধারণ"
+    },
+    {
+      "sl": 8,
+      "word": "correct",
+      "synonym": "right",
+      "antonym": "wrong",
+      "bn": "সঠিক"
+    },
+    {
+      "sl": 9,
+      "word": "create",
+      "synonym": "make",
+      "antonym": "destroy",
+      "bn": "তৈরি করা"
+    },
+    {
+      "sl": 10,
+      "word": "danger",
+      "synonym": "risk",
+      "antonym": "safety",
+      "bn": "বিপদ"
+    },
+    {
+      "sl": 11,
+      "word": "deep",
+      "synonym": "profound",
+      "antonym": "shallow",
+      "bn": "গভীর"
+    },
+    {
+      "sl": 12,
+      "word": "delight",
+      "synonym": "joy",
+      "antonym": "sorrow",
+      "bn": "আনন্দ"
+    },
+    {
+      "sl": 13,
+      "word": "empty",
+      "synonym": "vacant",
+      "antonym": "full",
+      "bn": "খালি"
+    },
+    {
+      "sl": 14,
+      "word": "famous",
+      "synonym": "well-known",
+      "antonym": "unknown",
+      "bn": "বিখ্যাত"
+    },
+    {
+      "sl": 15,
+      "word": "fragile",
+      "synonym": "delicate",
+      "antonym": "strong",
+      "bn": "ভঙ্গুর"
+    },
+    {
+      "sl": 16,
+      "word": "frequent",
+      "synonym": "common",
+      "antonym": "rare",
+      "bn": "ঘন ঘন"
+    },
+    {
+      "sl": 17,
+      "word": "generous",
+      "synonym": "giving",
+      "antonym": "selfish",
+      "bn": "উদার"
+    },
+    {
+      "sl": 18,
+      "word": "gentle",
+      "synonym": "mild",
+      "antonym": "harsh",
+      "bn": "নম্র"
+    },
+    {
+      "sl": 19,
+      "word": "honest",
+      "synonym": "truthful",
+      "antonym": "dishonest",
+      "bn": "সৎ"
+    },
+    {
+      "sl": 20,
+      "word": "huge",
+      "synonym": "enormous",
+      "antonym": "tiny",
+      "bn": "বিশাল"
+    },
+    {
+      "sl": 21,
+      "word": "include",
+      "synonym": "contain",
+      "antonym": "exclude",
+      "bn": "অন্তর্ভুক্ত করা"
+    },
+    {
+      "sl": 22,
+      "word": "increase",
+      "synonym": "rise",
+      "antonym": "decrease",
+      "bn": "বৃদ্ধি করা"
+    },
+    {
+      "sl": 23,
+      "word": "journey",
+      "synonym": "trip",
+      "antonym": "stay",
+      "bn": "ভ্রমণ"
+    },
+    {
+      "sl": 24,
+      "word": "knowledge",
+      "synonym": "learning",
+      "antonym": "ignorance",
+      "bn": "জ্ঞান"
+    },
+    {
+      "sl": 25,
+      "word": "lazy",
+      "synonym": "idle",
+      "antonym": "active",
+      "bn": "অলস"
+    },
+    {
+      "sl": 26,
+      "word": "loyal",
+      "synonym": "faithful",
+      "antonym": "disloyal",
+      "bn": "বিশ্বস্ত"
+    },
+    {
+      "sl": 27,
+      "word": "narrow",
+      "synonym": "slim",
+      "antonym": "wide",
+      "bn": "সরু"
+    },
+    {
+      "sl": 28,
+      "word": "neat",
+      "synonym": "tidy",
+      "antonym": "messy",
+      "bn": "পরিপাটি"
+    },
+    {
+      "sl": 29,
+      "word": "ordinary",
+      "synonym": "usual",
+      "antonym": "special",
+      "bn": "সাধারণ"
+    },
+    {
+      "sl": 30,
+      "word": "patient",
+      "synonym": "tolerant",
+      "antonym": "impatient",
+      "bn": "ধৈর্যশীল"
+    },
+    {
+      "sl": 31,
+      "word": "polite",
+      "synonym": "courteous",
+      "antonym": "rude",
+      "bn": "ভদ্র"
+    },
+    {
+      "sl": 32,
+      "word": "precious",
+      "synonym": "valuable",
+      "antonym": "worthless",
+      "bn": "মূল্যবান"
+    },
+    {
+      "sl": 33,
+      "word": "protect",
+      "synonym": "guard",
+      "antonym": "harm",
+      "bn": "রক্ষা করা"
+    },
+    {
+      "sl": 34,
+      "word": "quick",
+      "synonym": "fast",
+      "antonym": "slow",
+      "bn": "দ্রুত"
+    },
+    {
+      "sl": 35,
+      "word": "quiet",
+      "synonym": "silent",
+      "antonym": "noisy",
+      "bn": "নীরব"
+    },
+    {
+      "sl": 36,
+      "word": "repair",
+      "synonym": "fix",
+      "antonym": "damage",
+      "bn": "মেরামত করা"
+    },
+    {
+      "sl": 37,
+      "word": "safe",
+      "synonym": "secure",
+      "antonym": "dangerous",
+      "bn": "নিরাপদ"
+    },
+    {
+      "sl": 38,
+      "word": "simple",
+      "synonym": "easy",
+      "antonym": "complicated",
+      "bn": "সহজ"
+    },
+    {
+      "sl": 39,
+      "word": "smooth",
+      "synonym": "even",
+      "antonym": "rough",
+      "bn": "মসৃণ"
+    },
+    {
+      "sl": 40,
+      "word": "soft",
+      "synonym": "tender",
+      "antonym": "hard",
+      "bn": "নরম"
+    },
+    {
+      "sl": 41,
+      "word": "strong",
+      "synonym": "powerful",
+      "antonym": "weak",
+      "bn": "শক্তিশালী"
+    },
+    {
+      "sl": 42,
+      "word": "success",
+      "synonym": "achievement",
+      "antonym": "failure",
+      "bn": "সাফল্য"
+    },
+    {
+      "sl": 43,
+      "word": "tiny",
+      "synonym": "small",
+      "antonym": "huge",
+      "bn": "ক্ষুদ্র"
+    },
+    {
+      "sl": 44,
+      "word": "useful",
+      "synonym": "helpful",
+      "antonym": "useless",
+      "bn": "উপকারী"
+    },
+    {
+      "sl": 45,
+      "word": "victory",
+      "synonym": "win",
+      "antonym": "defeat",
+      "bn": "বিজয়"
+    },
+    {
+      "sl": 46,
+      "word": "visible",
+      "synonym": "seen",
+      "antonym": "invisible",
+      "bn": "দৃশ্যমান"
+    },
+    {
+      "sl": 47,
+      "word": "wealthy",
+      "synonym": "rich",
+      "antonym": "poor",
+      "bn": "ধনী"
+    },
+    {
+      "sl": 48,
+      "word": "wise",
+      "synonym": "sensible",
+      "antonym": "foolish",
+      "bn": "জ্ঞানী"
+    },
+    {
+      "sl": 49,
+      "word": "wonder",
+      "synonym": "amazement",
+      "antonym": "boredom",
+      "bn": "বিস্ময়"
+    },
+    {
+      "sl": 50,
+      "word": "youth",
+      "synonym": "young age",
+      "antonym": "old age",
+      "bn": "যৌবন"
+    }
+  ]
+}

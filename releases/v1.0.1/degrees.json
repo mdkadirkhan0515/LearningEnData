@@ -1,0 +1,315 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataVersion": "v1.0.1",
+  "date": "2026-12-12",
+  "topic": "Degrees of comparison - set 2",
+  "ttsPolicy": {
+    "mode": "auto",
+    "sourceLanguage": "en-US",
+    "targetLanguage": "bn-BD",
+    "fallback": true,
+    "cache": true
+  },
+  "degrees": [
+    {
+      "sl": 1,
+      "positive": "bright",
+      "comparative": "brighter",
+      "superlative": "brightest"
+    },
+    {
+      "sl": 2,
+      "positive": "clever",
+      "comparative": "cleverer",
+      "superlative": "cleverest"
+    },
+    {
+      "sl": 3,
+      "positive": "cloudy",
+      "comparative": "cloudier",
+      "superlative": "cloudiest"
+    },
+    {
+      "sl": 4,
+      "positive": "comfortable",
+      "comparative": "more comfortable",
+      "superlative": "most comfortable"
+    },
+    {
+      "sl": 5,
+      "positive": "dangerous",
+      "comparative": "more dangerous",
+      "superlative": "most dangerous"
+    },
+    {
+      "sl": 6,
+      "positive": "delicious",
+      "comparative": "more delicious",
+      "superlative": "most delicious"
+    },
+    {
+      "sl": 7,
+      "positive": "difficult",
+      "comparative": "more difficult",
+      "superlative": "most difficult"
+    },
+    {
+      "sl": 8,
+      "positive": "dirty",
+      "comparative": "dirtier",
+      "superlative": "dirtiest"
+    },
+    {
+      "sl": 9,
+      "positive": "dry",
+      "comparative": "drier",
+      "superlative": "driest"
+    },
+    {
+      "sl": 10,
+      "positive": "early",
+      "comparative": "earlier",
+      "superlative": "earliest"
+    },
+    {
+      "sl": 11,
+      "positive": "exciting",
+      "comparative": "more exciting",
+      "superlative": "most exciting"
+    },
+    {
+      "sl": 12,
+      "positive": "expensive",
+      "comparative": "more expensive",
+      "superlative": "most expensive"
+    },
+    {
+      "sl": 13,
+      "positive": "fair",
+      "comparative": "fairer",
+      "superlative": "fairest"
+    },
+    {
+      "sl": 14,
+      "positive": "familiar",
+      "comparative": "more familiar",
+      "superlative": "most familiar"
+    },
+    {
+      "sl": 15,
+      "positive": "foolish",
+      "comparative": "more foolish",
+      "superlative": "most foolish"
+    },
+    {
+      "sl": 16,
+      "positive": "friendly",
+      "comparative": "friendlier",
+      "superlative": "friendliest"
+    },
+    {
+      "sl": 17,
+      "positive": "funny",
+      "comparative": "funnier",
+      "superlative": "funniest"
+    },
+    {
+      "sl": 18,
+      "positive": "gentle",
+      "comparative": "gentler",
+      "superlative": "gentlest"
+    },
+    {
+      "sl": 19,
+      "positive": "graceful",
+      "comparative": "more graceful",
+      "superlative": "most graceful"
+    },
+    {
+      "sl": 20,
+      "positive": "handsome",
+      "comparative": "more handsome",
+      "superlative": "most handsome"
+    },
+    {
+      "sl": 21,
+      "positive": "healthy",
+      "comparative": "healthier",
+      "superlative": "healthiest"
+    },
+    {
+      "sl": 22,
+      "positive": "heavy",
+      "comparative": "heavier",
+      "superlative": "heaviest"
+    },
+    {
+      "sl": 23,
+      "positive": "helpful",
+      "comparative": "more helpful",
+      "superlative": "most helpful"
+    },
+    {
+      "sl": 24,
+      "positive": "honest",
+      "comparative": "more honest",
+      "superlative": "most honest"
+    },
+    {
+      "sl": 25,
+      "positive": "hungry",
+      "comparative": "hungrier",
+      "superlative": "hungriest"
+    },
+    {
+      "sl": 26,
+      "positive": "important",
+      "comparative": "more important",
+      "superlative": "most important"
+    },
+    {
+      "sl": 27,
+      "positive": "interesting",
+      "comparative": "more interesting",
+      "superlative": "most interesting"
+    },
+    {
+      "sl": 28,
+      "positive": "kind",
+      "comparative": "kinder",
+      "superlative": "kindest"
+    },
+    {
+      "sl": 29,
+      "positive": "large",
+      "comparative": "larger",
+      "superlative": "largest"
+    },
+    {
+      "sl": 30,
+      "positive": "little",
+      "comparative": "less",
+      "superlative": "least"
+    },
+    {
+      "sl": 31,
+      "positive": "lively",
+      "comparative": "livelier",
+      "superlative": "liveliest"
+    },
+    {
+      "sl": 32,
+      "positive": "lonely",
+      "comparative": "lonelier",
+      "superlative": "loneliest"
+    },
+    {
+      "sl": 33,
+      "positive": "lucky",
+      "comparative": "luckier",
+      "superlative": "luckiest"
+    },
+    {
+      "sl": 34,
+      "positive": "narrow",
+      "comparative": "narrower",
+      "superlative": "narrowest"
+    },
+    {
+      "sl": 35,
+      "positive": "noisy",
+      "comparative": "noisier",
+      "superlative": "noisiest"
+    },
+    {
+      "sl": 36,
+      "positive": "pleasant",
+      "comparative": "more pleasant",
+      "superlative": "most pleasant"
+    },
+    {
+      "sl": 37,
+      "positive": "popular",
+      "comparative": "more popular",
+      "superlative": "most popular"
+    },
+    {
+      "sl": 38,
+      "positive": "powerful",
+      "comparative": "more powerful",
+      "superlative": "most powerful"
+    },
+    {
+      "sl": 39,
+      "positive": "pretty",
+      "comparative": "prettier",
+      "superlative": "prettiest"
+    },
+    {
+      "sl": 40,
+      "positive": "proud",
+      "comparative": "prouder",
+      "superlative": "proudest"
+    },
+    {
+      "sl": 41,
+      "positive": "rich",
+      "comparative": "richer",
+      "superlative": "richest"
+    },
+    {
+      "sl": 42,
+      "positive": "serious",
+      "comparative": "more serious",
+      "superlative": "most serious"
+    },
+    {
+      "sl": 43,
+      "positive": "sharp",
+      "comparative": "sharper",
+      "superlative": "sharpest"
+    },
+    {
+      "sl": 44,
+      "positive": "shy",
+      "comparative": "shyer",
+      "superlative": "shyest"
+    },
+    {
+      "sl": 45,
+      "positive": "silly",
+      "comparative": "sillier",
+      "superlative": "silliest"
+    },
+    {
+      "sl": 46,
+      "positive": "sleepy",
+      "comparative": "sleepier",
+      "superlative": "sleepiest"
+    },
+    {
+      "sl": 47,
+      "positive": "strange",
+      "comparative": "stranger",
+      "superlative": "strangest"
+    },
+    {
+      "sl": 48,
+      "positive": "thirsty",
+      "comparative": "thirstier",
+      "superlative": "thirstiest"
+    },
+    {
+      "sl": 49,
+      "positive": "useful",
+      "comparative": "more useful",
+      "superlative": "most useful"
+    },
+    {
+      "sl": 50,
+      "positive": "young",
+      "comparative": "younger",
+      "superlative": "youngest"
+    }
+  ]
+}

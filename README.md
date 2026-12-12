@@ -1,9 +1,14 @@
-# LearningEn Data Repository
+# LearningEn Data Package — v1.0.1
 
-Initial release: `v1.0.0`
+Second sequential release for LearningEn.
+- Schema: 1.0.0
+- Data version: v1.0.1
+- Categories: 10
+- Items: 50 per category (500 total)
 
-Schema: `1.0.0` | Update interval: 24 hours | Categories: 10 | Items: 50 per category (500 total).
+## GitHub publishing
+Upload `manifest.json` to the repository root and upload the `releases/v1.0.1/` folder.
+Keep the existing `releases/v1.0.0/` folder unchanged. This manifest retains both release entries and points `files` to v1.0.1.
 
-Manifest: https://raw.githubusercontent.com/mdkadirkhan0515/LearningEnData/main/manifest.json
-
-Future releases: create immutable `releases/v1.0.1/` folders, upload all ten category files, then append the new release entry to the ordered `releases` array. Never modify published release folders.
+Raw manifest:
+https://raw.githubusercontent.com/mdkadirkhan0515/LearningEnData/main/manifest.json

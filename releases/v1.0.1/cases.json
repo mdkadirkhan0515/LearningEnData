@@ -1,0 +1,315 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataVersion": "v1.0.1",
+  "date": "2026-12-12",
+  "topic": "Nominative, objective and possessive cases - set 2",
+  "ttsPolicy": {
+    "mode": "auto",
+    "sourceLanguage": "en-US",
+    "targetLanguage": "bn-BD",
+    "fallback": true,
+    "cache": true
+  },
+  "cases": [
+    {
+      "sl": 1,
+      "nominative": "I",
+      "objective": "me",
+      "possessive": "my"
+    },
+    {
+      "sl": 2,
+      "nominative": "we",
+      "objective": "us",
+      "possessive": "our"
+    },
+    {
+      "sl": 3,
+      "nominative": "you",
+      "objective": "you",
+      "possessive": "your"
+    },
+    {
+      "sl": 4,
+      "nominative": "he",
+      "objective": "him",
+      "possessive": "his"
+    },
+    {
+      "sl": 5,
+      "nominative": "she",
+      "objective": "her",
+      "possessive": "her"
+    },
+    {
+      "sl": 6,
+      "nominative": "it",
+      "objective": "it",
+      "possessive": "its"
+    },
+    {
+      "sl": 7,
+      "nominative": "they",
+      "objective": "them",
+      "possessive": "their"
+    },
+    {
+      "sl": 8,
+      "nominative": "who",
+      "objective": "whom",
+      "possessive": "whose"
+    },
+    {
+      "sl": 9,
+      "nominative": "this",
+      "objective": "this",
+      "possessive": "this"
+    },
+    {
+      "sl": 10,
+      "nominative": "that",
+      "objective": "that",
+      "possessive": "that"
+    },
+    {
+      "sl": 11,
+      "nominative": "these",
+      "objective": "these",
+      "possessive": "these"
+    },
+    {
+      "sl": 12,
+      "nominative": "those",
+      "objective": "those",
+      "possessive": "those"
+    },
+    {
+      "sl": 13,
+      "nominative": "the student",
+      "objective": "the student",
+      "possessive": "the student's"
+    },
+    {
+      "sl": 14,
+      "nominative": "the teacher",
+      "objective": "the teacher",
+      "possessive": "the teacher's"
+    },
+    {
+      "sl": 15,
+      "nominative": "the boy",
+      "objective": "the boy",
+      "possessive": "the boy's"
+    },
+    {
+      "sl": 16,
+      "nominative": "the girl",
+      "objective": "the girl",
+      "possessive": "the girl's"
+    },
+    {
+      "sl": 17,
+      "nominative": "the mother",
+      "objective": "the mother",
+      "possessive": "the mother's"
+    },
+    {
+      "sl": 18,
+      "nominative": "the father",
+      "objective": "the father",
+      "possessive": "the father's"
+    },
+    {
+      "sl": 19,
+      "nominative": "the child",
+      "objective": "the child",
+      "possessive": "the child's"
+    },
+    {
+      "sl": 20,
+      "nominative": "the man",
+      "objective": "the man",
+      "possessive": "the man's"
+    },
+    {
+      "sl": 21,
+      "nominative": "the woman",
+      "objective": "the woman",
+      "possessive": "the woman's"
+    },
+    {
+      "sl": 22,
+      "nominative": "the dog",
+      "objective": "the dog",
+      "possessive": "the dog's"
+    },
+    {
+      "sl": 23,
+      "nominative": "the cat",
+      "objective": "the cat",
+      "possessive": "the cat's"
+    },
+    {
+      "sl": 24,
+      "nominative": "the bird",
+      "objective": "the bird",
+      "possessive": "the bird's"
+    },
+    {
+      "sl": 25,
+      "nominative": "the king",
+      "objective": "the king",
+      "possessive": "the king's"
+    },
+    {
+      "sl": 26,
+      "nominative": "the queen",
+      "objective": "the queen",
+      "possessive": "the queen's"
+    },
+    {
+      "sl": 27,
+      "nominative": "the doctor",
+      "objective": "the doctor",
+      "possessive": "the doctor's"
+    },
+    {
+      "sl": 28,
+      "nominative": "the farmer",
+      "objective": "the farmer",
+      "possessive": "the farmer's"
+    },
+    {
+      "sl": 29,
+      "nominative": "the driver",
+      "objective": "the driver",
+      "possessive": "the driver's"
+    },
+    {
+      "sl": 30,
+      "nominative": "the singer",
+      "objective": "the singer",
+      "possessive": "the singer's"
+    },
+    {
+      "sl": 31,
+      "nominative": "the writer",
+      "objective": "the writer",
+      "possessive": "the writer's"
+    },
+    {
+      "sl": 32,
+      "nominative": "the player",
+      "objective": "the player",
+      "possessive": "the player's"
+    },
+    {
+      "sl": 33,
+      "nominative": "the friend",
+      "objective": "the friend",
+      "possessive": "the friend's"
+    },
+    {
+      "sl": 34,
+      "nominative": "the neighbor",
+      "objective": "the neighbor",
+      "possessive": "the neighbor's"
+    },
+    {
+      "sl": 35,
+      "nominative": "the family",
+      "objective": "the family",
+      "possessive": "the family's"
+    },
+    {
+      "sl": 36,
+      "nominative": "the team",
+      "objective": "the team",
+      "possessive": "the team's"
+    },
+    {
+      "sl": 37,
+      "nominative": "the country",
+      "objective": "the country",
+      "possessive": "the country's"
+    },
+    {
+      "sl": 38,
+      "nominative": "the city",
+      "objective": "the city",
+      "possessive": "the city's"
+    },
+    {
+      "sl": 39,
+      "nominative": "the school",
+      "objective": "the school",
+      "possessive": "the school's"
+    },
+    {
+      "sl": 40,
+      "nominative": "the company",
+      "objective": "the company",
+      "possessive": "the company's"
+    },
+    {
+      "sl": 41,
+      "nominative": "the bird",
+      "objective": "the bird",
+      "possessive": "the bird's"
+    },
+    {
+      "sl": 42,
+      "nominative": "the horse",
+      "objective": "the horse",
+      "possessive": "the horse's"
+    },
+    {
+      "sl": 43,
+      "nominative": "the rabbit",
+      "objective": "the rabbit",
+      "possessive": "the rabbit's"
+    },
+    {
+      "sl": 44,
+      "nominative": "the child",
+      "objective": "the child",
+      "possessive": "the child's"
+    },
+    {
+      "sl": 45,
+      "nominative": "the people",
+      "objective": "the people",
+      "possessive": "the people's"
+    },
+    {
+      "sl": 46,
+      "nominative": "the workers",
+      "objective": "the workers",
+      "possessive": "the workers'"
+    },
+    {
+      "sl": 47,
+      "nominative": "the students",
+      "objective": "the students",
+      "possessive": "the students'"
+    },
+    {
+      "sl": 48,
+      "nominative": "the teachers",
+      "objective": "the teachers",
+      "possessive": "the teachers'"
+    },
+    {
+      "sl": 49,
+      "nominative": "the parents",
+      "objective": "the parents",
+      "possessive": "the parents'"
+    },
+    {
+      "sl": 50,
+      "nominative": "the players",
+      "objective": "the players",
+      "possessive": "the players'"
+    }
+  ]
+}
