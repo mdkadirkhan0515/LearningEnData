@@ -1,19 +1,36 @@
-
 {
   "schemaVersion": "1.0.0",
-  "currentDataVersion": "1.0.0",
+  "currentDataVersion": "v1.0.1",
   "publishedAt": "2026-12-12T00:00:00Z",
   "updateIntervalHours": 24,
   "files": {
-    "sentences": "https://raw.githubusercontent.com/mdkadirkhan0515/LearningEnData/main/releases/v1.0.0/sentences.json",
-    "words": "https://raw.githubusercontent.com/mdkadirkhan0515/LearningEnData/main/releases/v1.0.0/words.json",
-    "verbs": "https://raw.githubusercontent.com/mdkadirkhan0515/LearningEnData/main/releases/v1.0.0/verbs.json",
-    "degrees": "https://raw.githubusercontent.com/mdkadirkhan0515/LearningEnData/main/releases/v1.0.0/degrees.json",
-    "suffixes": "https://raw.githubusercontent.com/mdkadirkhan0515/LearningEnData/main/releases/v1.0.0/suffixes.json",
-    "prefixes": "https://raw.githubusercontent.com/mdkadirkhan0515/LearningEnData/main/releases/v1.0.0/prefixes.json",
-    "numbers": "https://raw.githubusercontent.com/mdkadirkhan0515/LearningEnData/main/releases/v1.0.0/numbers.json",
-    "genders": "https://raw.githubusercontent.com/mdkadirkhan0515/LearningEnData/main/releases/v1.0.0/genders.json",
-    "prepositions": "https://raw.githubusercontent.com/mdkadirkhan0515/LearningEnData/main/releases/v1.0.0/prepositions.json",
-    "cases": "https://raw.githubusercontent.com/mdkadirkhan0515/LearningEnData/main/releases/v1.0.0/cases.json"
-  }
+    "sentences": "releases/v1.0.1/sentences.json",
+    "words": "releases/v1.0.1/words.json",
+    "verbs": "releases/v1.0.1/verbs.json",
+    "degrees": "releases/v1.0.1/degrees.json",
+    "suffixes": "releases/v1.0.1/suffixes.json",
+    "prefixes": "releases/v1.0.1/prefixes.json",
+    "numbers": "releases/v1.0.1/numbers.json",
+    "genders": "releases/v1.0.1/genders.json",
+    "prepositions": "releases/v1.0.1/prepositions.json",
+    "cases": "releases/v1.0.1/cases.json"
+  },
+  "releases": [
+    {
+      "dataVersion": "v1.0.0",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "files": {
+        "sentences": "releases/v1.0.0/sentences.json",
+        "words": "releases/v1.0.0/words.json",
+        "verbs": "releases/v1.0.0/verbs.json",
+        "degrees": "releases/v1.0.0/degrees.json",
+        "suffixes": "releases/v1.0.0/suffixes.json",
+        "prefixes": "releases/v1.0.0/prefixes.json",
+        "numbers": "releases/v1.0.0/numbers.json",
+        "genders": "releases/v1.0.0/genders.json",
+        "prepositions": "releases/v1.0.0/prepositions.json",
+        "cases": "releases/v1.0.0/cases.json"
+      }
+    }
+  ]
 }
