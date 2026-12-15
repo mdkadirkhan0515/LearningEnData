@@ -1,0 +1,2670 @@
+{
+  "lang": "en-GB",
+  "voice_name": "en-gb-piper-alba-medium",
+  "sentence": [
+    {
+      "sl_id": 1,
+      "data_1": "Good morning, how are you?",
+      "data_2": "সুপ্রভাত, আপনি কেমন আছেন?",
+      "text_1": "Good morning, how are you?",
+      "text_2": null,
+      "ipa": "/ɡʊd ˈmɔːnɪŋ haʊ ɑː juː/"
+    },
+    {
+      "sl_id": 2,
+      "data_1": "I am learning English every day.",
+      "data_2": "আমি প্রতিদিন ইংরেজি শিখছি।",
+      "text_1": "I am learning English every day.",
+      "text_2": null,
+      "ipa": "/aɪ æm ˈlɜːnɪŋ ˈɪŋɡlɪʃ ˈevri deɪ/"
+    },
+    {
+      "sl_id": 3,
+      "data_1": "Could you please help me?",
+      "data_2": "আপনি কি দয়া করে আমাকে সাহায্য করতে পারেন?",
+      "text_1": "Could you please help me?",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 4,
+      "data_1": "What would you like to eat?",
+      "data_2": "আপনি কী খেতে চান?",
+      "text_1": "What would you like to eat?",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 5,
+      "data_1": "I will call you in the evening.",
+      "data_2": "আমি সন্ধ্যায় আপনাকে ফোন করব।",
+      "text_1": "I will call you in the evening.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 6,
+      "data_1": "Please speak a little more slowly.",
+      "data_2": "দয়া করে একটু ধীরে কথা বলুন।",
+      "text_1": "Please speak a little more slowly.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 7,
+      "data_1": "Where is the nearest bus stop?",
+      "data_2": "সবচেয়ে কাছের বাসস্ট্যান্ড কোথায়?",
+      "text_1": "Where is the nearest bus stop?",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 8,
+      "data_1": "I have finished my homework.",
+      "data_2": "আমি আমার বাড়ির কাজ শেষ করেছি।",
+      "text_1": "I have finished my homework.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 9,
+      "data_1": "The weather is very pleasant today.",
+      "data_2": "আজকের আবহাওয়া খুব মনোরম।",
+      "text_1": "The weather is very pleasant today.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 10,
+      "data_1": "We are going to the library.",
+      "data_2": "আমরা লাইব্রেরিতে যাচ্ছি।",
+      "text_1": "We are going to the library.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 11,
+      "data_1": "Please give me a glass of water.",
+      "data_2": "দয়া করে আমাকে এক গ্লাস পানি দিন।",
+      "text_1": "Please give me a glass of water.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 12,
+      "data_1": "I do not know the answer.",
+      "data_2": "আমি উত্তরটি জানি না।",
+      "text_1": "I do not know the answer.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 13,
+      "data_1": "Can you repeat the question?",
+      "data_2": "আপনি কি প্রশ্নটি আবার বলতে পারেন?",
+      "text_1": "Can you repeat the question?",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 14,
+      "data_1": "My brother works in a bank.",
+      "data_2": "আমার ভাই একটি ব্যাংকে কাজ করেন।",
+      "text_1": "My brother works in a bank.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 15,
+      "data_1": "She usually wakes up early.",
+      "data_2": "সে সাধারণত সকালে তাড়াতাড়ি ঘুম থেকে ওঠে।",
+      "text_1": "She usually wakes up early.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 16,
+      "data_1": "The train will arrive soon.",
+      "data_2": "ট্রেনটি শিগগিরই পৌঁছাবে।",
+      "text_1": "The train will arrive soon.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 17,
+      "data_1": "I am waiting for my friend.",
+      "data_2": "আমি আমার বন্ধুর জন্য অপেক্ষা করছি।",
+      "text_1": "I am waiting for my friend.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 18,
+      "data_1": "Please keep the door open.",
+      "data_2": "দয়া করে দরজাটি খোলা রাখুন।",
+      "text_1": "Please keep the door open.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 19,
+      "data_1": "This book is very interesting.",
+      "data_2": "এই বইটি খুব আকর্ষণীয়।",
+      "text_1": "This book is very interesting.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 20,
+      "data_1": "We should respect our teachers.",
+      "data_2": "আমাদের শিক্ষকদের সম্মান করা উচিত।",
+      "text_1": "We should respect our teachers.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 21,
+      "data_1": "I would like to learn a new skill.",
+      "data_2": "আমি একটি নতুন দক্ষতা শিখতে চাই।",
+      "text_1": "I would like to learn a new skill.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 22,
+      "data_1": "The children are playing outside.",
+      "data_2": "শিশুরা বাইরে খেলছে।",
+      "text_1": "The children are playing outside.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 23,
+      "data_1": "There is a beautiful garden near my house.",
+      "data_2": "আমার বাড়ির কাছে একটি সুন্দর বাগান আছে।",
+      "text_1": "There is a beautiful garden near my house.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 24,
+      "data_1": "Please write your name here.",
+      "data_2": "দয়া করে এখানে আপনার নাম লিখুন।",
+      "text_1": "Please write your name here.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 25,
+      "data_1": "I have an important meeting tomorrow.",
+      "data_2": "আগামীকাল আমার একটি গুরুত্বপূর্ণ সভা আছে।",
+      "text_1": "I have an important meeting tomorrow.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 26,
+      "data_1": "They arrived at the station on time.",
+      "data_2": "তারা সময়মতো স্টেশনে পৌঁছেছিল।",
+      "text_1": "They arrived at the station on time.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 27,
+      "data_1": "Could you show me the way?",
+      "data_2": "আপনি কি আমাকে পথটি দেখাতে পারেন?",
+      "text_1": "Could you show me the way?",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 28,
+      "data_1": "I need some time to think.",
+      "data_2": "আমার চিন্তা করার জন্য কিছু সময় দরকার।",
+      "text_1": "I need some time to think.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 29,
+      "data_1": "Please turn off the lights.",
+      "data_2": "দয়া করে বাতিগুলো বন্ধ করুন।",
+      "text_1": "Please turn off the lights.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 30,
+      "data_1": "Our school is beside the river.",
+      "data_2": "আমাদের স্কুলটি নদীর পাশে।",
+      "text_1": "Our school is beside the river.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 31,
+      "data_1": "I enjoy reading English stories.",
+      "data_2": "আমি ইংরেজি গল্প পড়তে উপভোগ করি।",
+      "text_1": "I enjoy reading English stories.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 32,
+      "data_1": "The shop opens at nine o'clock.",
+      "data_2": "দোকানটি নয়টায় খোলে।",
+      "text_1": "The shop opens at nine o'clock.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 33,
+      "data_1": "She is preparing dinner for the family.",
+      "data_2": "সে পরিবারের জন্য রাতের খাবার তৈরি করছে।",
+      "text_1": "She is preparing dinner for the family.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 34,
+      "data_1": "We must keep our environment clean.",
+      "data_2": "আমাদের পরিবেশ পরিষ্কার রাখতে হবে।",
+      "text_1": "We must keep our environment clean.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 35,
+      "data_1": "I forgot to bring my notebook.",
+      "data_2": "আমি আমার খাতা আনতে ভুলে গেছি।",
+      "text_1": "I forgot to bring my notebook.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 36,
+      "data_1": "He is talking to his younger sister.",
+      "data_2": "সে তার ছোট বোনের সঙ্গে কথা বলছে।",
+      "text_1": "He is talking to his younger sister.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 37,
+      "data_1": "Please wait here for a few minutes.",
+      "data_2": "দয়া করে এখানে কয়েক মিনিট অপেক্ষা করুন।",
+      "text_1": "Please wait here for a few minutes.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 38,
+      "data_1": "The meeting has already started.",
+      "data_2": "সভাটি ইতিমধ্যে শুরু হয়েছে।",
+      "text_1": "The meeting has already started.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 39,
+      "data_1": "I hope you have a wonderful day.",
+      "data_2": "আশা করি আপনার দিনটি দারুণ কাটবে।",
+      "text_1": "I hope you have a wonderful day.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 40,
+      "data_1": "Do you understand what I mean?",
+      "data_2": "আমি কী বোঝাতে চাইছি, তা কি আপনি বুঝতে পারছেন?",
+      "text_1": "Do you understand what I mean?",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 41,
+      "data_1": "This road leads to the market.",
+      "data_2": "এই রাস্তাটি বাজারের দিকে গেছে।",
+      "text_1": "This road leads to the market.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 42,
+      "data_1": "My parents live in a small village.",
+      "data_2": "আমার বাবা-মা একটি ছোট গ্রামে থাকেন।",
+      "text_1": "My parents live in a small village.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 43,
+      "data_1": "We are proud of your progress.",
+      "data_2": "তোমার অগ্রগতিতে আমরা গর্বিত।",
+      "text_1": "We are proud of your progress.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 44,
+      "data_1": "Please check your answers carefully.",
+      "data_2": "দয়া করে আপনার উত্তরগুলো ভালোভাবে যাচাই করুন।",
+      "text_1": "Please check your answers carefully.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 45,
+      "data_1": "I usually drink tea in the morning.",
+      "data_2": "আমি সাধারণত সকালে চা পান করি।",
+      "text_1": "I usually drink tea in the morning.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 46,
+      "data_1": "The bus was crowded this morning.",
+      "data_2": "আজ সকালে বাসে অনেক ভিড় ছিল।",
+      "text_1": "The bus was crowded this morning.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 47,
+      "data_1": "You can find the information online.",
+      "data_2": "আপনি অনলাইনে তথ্যটি খুঁজে পেতে পারেন।",
+      "text_1": "You can find the information online.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 48,
+      "data_1": "Let's discuss this matter later.",
+      "data_2": "চলুন বিষয়টি পরে আলোচনা করি।",
+      "text_1": "Let's discuss this matter later.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 49,
+      "data_1": "He has been studying for two hours.",
+      "data_2": "সে দুই ঘণ্টা ধরে পড়াশোনা করছে।",
+      "text_1": "He has been studying for two hours.",
+      "text_2": null,
+      "ipa": null
+    },
+    {
+      "sl_id": 50,
+      "data_1": "Thank you for your kind invitation.",
+      "data_2": "আপনার আন্তরিক আমন্ত্রণের জন্য ধন্যবাদ।",
+      "text_1": "Thank you for your kind invitation.",
+      "text_2": null,
+      "ipa": null
+    }
+  ],
+  "word": [
+    {
+      "sl_id": 1,
+      "data_1": "Happy",
+      "data_2": "Joyful",
+      "data_3": "Sad",
+      "ipa": "/ˈhæpi/"
+    },
+    {
+      "sl_id": 2,
+      "data_1": "Fast",
+      "data_2": "Quick",
+      "data_3": "Slow",
+      "ipa": "/fɑːst/"
+    },
+    {
+      "sl_id": 3,
+      "data_1": "Beautiful",
+      "data_2": "Lovely",
+      "data_3": "Ugly",
+      "ipa": "/ˈbjuːtɪfəl/"
+    },
+    {
+      "sl_id": 4,
+      "data_1": "Begin",
+      "data_2": "Start",
+      "data_3": "Finish",
+      "ipa": "/bɪˈɡɪn/"
+    },
+    {
+      "sl_id": 5,
+      "data_1": "Large",
+      "data_2": "Big",
+      "data_3": "Small",
+      "ipa": "/lɑːdʒ/"
+    },
+    {
+      "sl_id": 6,
+      "data_1": "Brave",
+      "data_2": "Courageous",
+      "data_3": "Afraid",
+      "ipa": "/breɪv/"
+    },
+    {
+      "sl_id": 7,
+      "data_1": "Clever",
+      "data_2": "Intelligent",
+      "data_3": "Foolish",
+      "ipa": "/ˈklevə/"
+    },
+    {
+      "sl_id": 8,
+      "data_1": "Clean",
+      "data_2": "Neat",
+      "data_3": "Dirty",
+      "ipa": "/kliːn/"
+    },
+    {
+      "sl_id": 9,
+      "data_1": "Easy",
+      "data_2": "Simple",
+      "data_3": "Difficult",
+      "ipa": "/ˈiːzi/"
+    },
+    {
+      "sl_id": 10,
+      "data_1": "Rich",
+      "data_2": "Wealthy",
+      "data_3": "Poor",
+      "ipa": "/rɪtʃ/"
+    },
+    {
+      "sl_id": 11,
+      "data_1": "Strong",
+      "data_2": "Powerful",
+      "data_3": "Weak",
+      "ipa": "/strɒŋ/"
+    },
+    {
+      "sl_id": 12,
+      "data_1": "Quiet",
+      "data_2": "Silent",
+      "data_3": "Noisy",
+      "ipa": "/ˈkwaɪət/"
+    },
+    {
+      "sl_id": 13,
+      "data_1": "Honest",
+      "data_2": "Truthful",
+      "data_3": "Dishonest",
+      "ipa": "/ˈɒnɪst/"
+    },
+    {
+      "sl_id": 14,
+      "data_1": "Ancient",
+      "data_2": "Old",
+      "data_3": "Modern",
+      "ipa": "/ˈeɪnʃənt/"
+    },
+    {
+      "sl_id": 15,
+      "data_1": "Correct",
+      "data_2": "Right",
+      "data_3": "Wrong",
+      "ipa": "/kəˈrekt/"
+    },
+    {
+      "sl_id": 16,
+      "data_1": "Kind",
+      "data_2": "Gentle",
+      "data_3": "Cruel",
+      "ipa": "/kaɪnd/"
+    },
+    {
+      "sl_id": 17,
+      "data_1": "Bright",
+      "data_2": "Shining",
+      "data_3": "Dim",
+      "ipa": "/braɪt/"
+    },
+    {
+      "sl_id": 18,
+      "data_1": "Cold",
+      "data_2": "Chilly",
+      "data_3": "Hot",
+      "ipa": "/kəʊld/"
+    },
+    {
+      "sl_id": 19,
+      "data_1": "Friend",
+      "data_2": "Companion",
+      "data_3": "Enemy",
+      "ipa": "/frend/"
+    },
+    {
+      "sl_id": 20,
+      "data_1": "Beginner",
+      "data_2": "Learner",
+      "data_3": "Expert",
+      "ipa": "/bɪˈɡɪnə/"
+    },
+    {
+      "sl_id": 21,
+      "data_1": "Apple",
+      "data_2": "Fruit",
+      "data_3": "Vegetable",
+      "ipa": "/ˈæpəl/"
+    },
+    {
+      "sl_id": 22,
+      "data_1": "Book",
+      "data_2": "Notebook",
+      "data_3": "Magazine",
+      "ipa": "/bʊk/"
+    },
+    {
+      "sl_id": 23,
+      "data_1": "Water",
+      "data_2": "River",
+      "data_3": "Ocean",
+      "ipa": "/ˈwɔːtə/"
+    },
+    {
+      "sl_id": 24,
+      "data_1": "School",
+      "data_2": "Teacher",
+      "data_3": "Student",
+      "ipa": "/skuːl/"
+    },
+    {
+      "sl_id": 25,
+      "data_1": "Family",
+      "data_2": "Mother",
+      "data_3": "Father",
+      "ipa": "/ˈfæməli/"
+    },
+    {
+      "sl_id": 26,
+      "data_1": "House",
+      "data_2": "Room",
+      "data_3": "Door",
+      "ipa": "/haʊs/"
+    },
+    {
+      "sl_id": 27,
+      "data_1": "Morning",
+      "data_2": "Afternoon",
+      "data_3": "Evening",
+      "ipa": "/ˈmɔːnɪŋ/"
+    },
+    {
+      "sl_id": 28,
+      "data_1": "Market",
+      "data_2": "Shop",
+      "data_3": "Price",
+      "ipa": "/ˈmɑːkɪt/"
+    },
+    {
+      "sl_id": 29,
+      "data_1": "Journey",
+      "data_2": "Ticket",
+      "data_3": "Station",
+      "ipa": "/ˈdʒɜːni/"
+    },
+    {
+      "sl_id": 30,
+      "data_1": "Garden",
+      "data_2": "Flower",
+      "data_3": "Tree",
+      "ipa": "/ˈɡɑːdən/"
+    },
+    {
+      "sl_id": 31,
+      "data_1": "Language",
+      "data_2": "Word",
+      "data_3": "Sentence",
+      "ipa": "/ˈlæŋɡwɪdʒ/"
+    },
+    {
+      "sl_id": 32,
+      "data_1": "Question",
+      "data_2": "Answer",
+      "data_3": "Example",
+      "ipa": "/ˈkwestʃən/"
+    },
+    {
+      "sl_id": 33,
+      "data_1": "Village",
+      "data_2": "City",
+      "data_3": "Country",
+      "ipa": "/ˈvɪlɪdʒ/"
+    },
+    {
+      "sl_id": 34,
+      "data_1": "Knowledge",
+      "data_2": "Practice",
+      "data_3": "Success",
+      "ipa": "/ˈnɒlɪdʒ/"
+    },
+    {
+      "sl_id": 35,
+      "data_1": "Health",
+      "data_2": "Exercise",
+      "data_3": "Rest",
+      "ipa": "/helθ/"
+    },
+    {
+      "sl_id": 36,
+      "data_1": "Computer",
+      "data_2": "Keyboard",
+      "data_3": "Screen",
+      "ipa": "/kəmˈpjuːtə/"
+    },
+    {
+      "sl_id": 37,
+      "data_1": "Food",
+      "data_2": "Breakfast",
+      "data_3": "Dinner",
+      "ipa": "/fuːd/"
+    },
+    {
+      "sl_id": 38,
+      "data_1": "Friendship",
+      "data_2": "Trust",
+      "data_3": "Respect",
+      "ipa": "/ˈfrendʃɪp/"
+    },
+    {
+      "sl_id": 39,
+      "data_1": "River",
+      "data_2": "Mountain",
+      "data_3": "Forest",
+      "ipa": "/ˈrɪvə/"
+    },
+    {
+      "sl_id": 40,
+      "data_1": "Window",
+      "data_2": "Curtain",
+      "data_3": "Wall",
+      "ipa": "/ˈwɪndəʊ/"
+    },
+    {
+      "sl_id": 41,
+      "data_1": "Travel",
+      "data_2": "Explore",
+      "data_3": "Discover",
+      "ipa": "/ˈtrævəl/"
+    },
+    {
+      "sl_id": 42,
+      "data_1": "Music",
+      "data_2": "Song",
+      "data_3": "Melody",
+      "ipa": "/ˈmjuːzɪk/"
+    },
+    {
+      "sl_id": 43,
+      "data_1": "Problem",
+      "data_2": "Issue",
+      "data_3": "Solution",
+      "ipa": "/ˈprɒbləm/"
+    },
+    {
+      "sl_id": 44,
+      "data_1": "Dream",
+      "data_2": "Goal",
+      "data_3": "Plan",
+      "ipa": "/driːm/"
+    },
+    {
+      "sl_id": 45,
+      "data_1": "Light",
+      "data_2": "Lamp",
+      "data_3": "Shadow",
+      "ipa": "/laɪt/"
+    },
+    {
+      "sl_id": 46,
+      "data_1": "Time",
+      "data_2": "Minute",
+      "data_3": "Hour",
+      "ipa": "/taɪm/"
+    },
+    {
+      "sl_id": 47,
+      "data_1": "Careful",
+      "data_2": "Cautious",
+      "data_3": "Careless",
+      "ipa": "/ˈkeəfəl/"
+    },
+    {
+      "sl_id": 48,
+      "data_1": "Useful",
+      "data_2": "Helpful",
+      "data_3": "Useless",
+      "ipa": "/ˈjuːsfəl/"
+    },
+    {
+      "sl_id": 49,
+      "data_1": "Polite",
+      "data_2": "Respectful",
+      "data_3": "Rude",
+      "ipa": "/pəˈlaɪt/"
+    },
+    {
+      "sl_id": 50,
+      "data_1": "Safe",
+      "data_2": "Secure",
+      "data_3": "Dangerous",
+      "ipa": "/seɪf/"
+    }
+  ],
+  "verb": [
+    {
+      "sl_id": 1,
+      "data_1": "Go",
+      "data_2": "Went",
+      "data_3": "Gone",
+      "ipa": "/ɡəʊ/"
+    },
+    {
+      "sl_id": 2,
+      "data_1": "Write",
+      "data_2": "Wrote",
+      "data_3": "Written",
+      "ipa": "/raɪt/"
+    },
+    {
+      "sl_id": 3,
+      "data_1": "Come",
+      "data_2": "Came",
+      "data_3": "Come",
+      "ipa": "/kʌm/"
+    },
+    {
+      "sl_id": 4,
+      "data_1": "Eat",
+      "data_2": "Ate",
+      "data_3": "Eaten",
+      "ipa": "/iːt/"
+    },
+    {
+      "sl_id": 5,
+      "data_1": "Drink",
+      "data_2": "Drank",
+      "data_3": "Drunk",
+      "ipa": "/drɪŋk/"
+    },
+    {
+      "sl_id": 6,
+      "data_1": "Speak",
+      "data_2": "Spoke",
+      "data_3": "Spoken",
+      "ipa": "/spiːk/"
+    },
+    {
+      "sl_id": 7,
+      "data_1": "See",
+      "data_2": "Saw",
+      "data_3": "Seen",
+      "ipa": "/siː/"
+    },
+    {
+      "sl_id": 8,
+      "data_1": "Take",
+      "data_2": "Took",
+      "data_3": "Taken",
+      "ipa": "/teɪk/"
+    },
+    {
+      "sl_id": 9,
+      "data_1": "Give",
+      "data_2": "Gave",
+      "data_3": "Given",
+      "ipa": "/ɡɪv/"
+    },
+    {
+      "sl_id": 10,
+      "data_1": "Make",
+      "data_2": "Made",
+      "data_3": "Made",
+      "ipa": "/meɪk/"
+    },
+    {
+      "sl_id": 11,
+      "data_1": "Do",
+      "data_2": "Did",
+      "data_3": "Done",
+      "ipa": "/duː/"
+    },
+    {
+      "sl_id": 12,
+      "data_1": "Have",
+      "data_2": "Had",
+      "data_3": "Had",
+      "ipa": "/hæv/"
+    },
+    {
+      "sl_id": 13,
+      "data_1": "Get",
+      "data_2": "Got",
+      "data_3": "Got",
+      "ipa": "/ɡet/"
+    },
+    {
+      "sl_id": 14,
+      "data_1": "Know",
+      "data_2": "Knew",
+      "data_3": "Known",
+      "ipa": "/nəʊ/"
+    },
+    {
+      "sl_id": 15,
+      "data_1": "Think",
+      "data_2": "Thought",
+      "data_3": "Thought",
+      "ipa": "/θɪŋk/"
+    },
+    {
+      "sl_id": 16,
+      "data_1": "Buy",
+      "data_2": "Bought",
+      "data_3": "Bought",
+      "ipa": "/baɪ/"
+    },
+    {
+      "sl_id": 17,
+      "data_1": "Bring",
+      "data_2": "Brought",
+      "data_3": "Brought",
+      "ipa": "/brɪŋ/"
+    },
+    {
+      "sl_id": 18,
+      "data_1": "Teach",
+      "data_2": "Taught",
+      "data_3": "Taught",
+      "ipa": "/tiːtʃ/"
+    },
+    {
+      "sl_id": 19,
+      "data_1": "Learn",
+      "data_2": "Learned",
+      "data_3": "Learned",
+      "ipa": "/lɜːn/"
+    },
+    {
+      "sl_id": 20,
+      "data_1": "Read",
+      "data_2": "Read",
+      "data_3": "Read",
+      "ipa": "/riːd/"
+    },
+    {
+      "sl_id": 21,
+      "data_1": "Run",
+      "data_2": "Ran",
+      "data_3": "Run",
+      "ipa": "/rʌn/"
+    },
+    {
+      "sl_id": 22,
+      "data_1": "Swim",
+      "data_2": "Swam",
+      "data_3": "Swum",
+      "ipa": "/swɪm/"
+    },
+    {
+      "sl_id": 23,
+      "data_1": "Sing",
+      "data_2": "Sang",
+      "data_3": "Sung",
+      "ipa": "/sɪŋ/"
+    },
+    {
+      "sl_id": 24,
+      "data_1": "Begin",
+      "data_2": "Began",
+      "data_3": "Begun",
+      "ipa": "/bɪˈɡɪn/"
+    },
+    {
+      "sl_id": 25,
+      "data_1": "Break",
+      "data_2": "Broke",
+      "data_3": "Broken",
+      "ipa": "/breɪk/"
+    },
+    {
+      "sl_id": 26,
+      "data_1": "Choose",
+      "data_2": "Chose",
+      "data_3": "Chosen",
+      "ipa": "/tʃuːz/"
+    },
+    {
+      "sl_id": 27,
+      "data_1": "Drive",
+      "data_2": "Drove",
+      "data_3": "Driven",
+      "ipa": "/draɪv/"
+    },
+    {
+      "sl_id": 28,
+      "data_1": "Fall",
+      "data_2": "Fell",
+      "data_3": "Fallen",
+      "ipa": "/fɔːl/"
+    },
+    {
+      "sl_id": 29,
+      "data_1": "Fly",
+      "data_2": "Flew",
+      "data_3": "Flown",
+      "ipa": "/flaɪ/"
+    },
+    {
+      "sl_id": 30,
+      "data_1": "Forget",
+      "data_2": "Forgot",
+      "data_3": "Forgotten",
+      "ipa": "/fəˈɡet/"
+    },
+    {
+      "sl_id": 31,
+      "data_1": "Keep",
+      "data_2": "Kept",
+      "data_3": "Kept",
+      "ipa": "/kiːp/"
+    },
+    {
+      "sl_id": 32,
+      "data_1": "Leave",
+      "data_2": "Left",
+      "data_3": "Left",
+      "ipa": "/liːv/"
+    },
+    {
+      "sl_id": 33,
+      "data_1": "Meet",
+      "data_2": "Met",
+      "data_3": "Met",
+      "ipa": "/miːt/"
+    },
+    {
+      "sl_id": 34,
+      "data_1": "Pay",
+      "data_2": "Paid",
+      "data_3": "Paid",
+      "ipa": "/peɪ/"
+    },
+    {
+      "sl_id": 35,
+      "data_1": "Put",
+      "data_2": "Put",
+      "data_3": "Put",
+      "ipa": "/pʊt/"
+    },
+    {
+      "sl_id": 36,
+      "data_1": "Send",
+      "data_2": "Sent",
+      "data_3": "Sent",
+      "ipa": "/send/"
+    },
+    {
+      "sl_id": 37,
+      "data_1": "Sit",
+      "data_2": "Sat",
+      "data_3": "Sat",
+      "ipa": "/sɪt/"
+    },
+    {
+      "sl_id": 38,
+      "data_1": "Sleep",
+      "data_2": "Slept",
+      "data_3": "Slept",
+      "ipa": "/sliːp/"
+    },
+    {
+      "sl_id": 39,
+      "data_1": "Stand",
+      "data_2": "Stood",
+      "data_3": "Stood",
+      "ipa": "/stænd/"
+    },
+    {
+      "sl_id": 40,
+      "data_1": "Tell",
+      "data_2": "Told",
+      "data_3": "Told",
+      "ipa": "/tel/"
+    },
+    {
+      "sl_id": 41,
+      "data_1": "Understand",
+      "data_2": "Understood",
+      "data_3": "Understood",
+      "ipa": "/ˌʌndəˈstænd/"
+    },
+    {
+      "sl_id": 42,
+      "data_1": "Wear",
+      "data_2": "Wore",
+      "data_3": "Worn",
+      "ipa": "/weə/"
+    },
+    {
+      "sl_id": 43,
+      "data_1": "Win",
+      "data_2": "Won",
+      "data_3": "Won",
+      "ipa": "/wɪn/"
+    },
+    {
+      "sl_id": 44,
+      "data_1": "Build",
+      "data_2": "Built",
+      "data_3": "Built",
+      "ipa": "/bɪld/"
+    },
+    {
+      "sl_id": 45,
+      "data_1": "Catch",
+      "data_2": "Caught",
+      "data_3": "Caught",
+      "ipa": "/kætʃ/"
+    },
+    {
+      "sl_id": 46,
+      "data_1": "Feel",
+      "data_2": "Felt",
+      "data_3": "Felt",
+      "ipa": "/fiːl/"
+    },
+    {
+      "sl_id": 47,
+      "data_1": "Find",
+      "data_2": "Found",
+      "data_3": "Found",
+      "ipa": "/faɪnd/"
+    },
+    {
+      "sl_id": 48,
+      "data_1": "Hear",
+      "data_2": "Heard",
+      "data_3": "Heard",
+      "ipa": "/hɪə/"
+    },
+    {
+      "sl_id": 49,
+      "data_1": "Hold",
+      "data_2": "Held",
+      "data_3": "Held",
+      "ipa": "/həʊld/"
+    },
+    {
+      "sl_id": 50,
+      "data_1": "Lose",
+      "data_2": "Lost",
+      "data_3": "Lost",
+      "ipa": "/luːz/"
+    }
+  ],
+  "suffix": [
+    {
+      "sl_id": 1,
+      "data_1": "Kind",
+      "data_2": "Kindness",
+      "ipa": "/ˈkaɪndnəs/"
+    },
+    {
+      "sl_id": 2,
+      "data_1": "Care",
+      "data_2": "Careful",
+      "ipa": "/ˈkeəfʊl/"
+    },
+    {
+      "sl_id": 3,
+      "data_1": "Hope",
+      "data_2": "Hopeful",
+      "ipa": "/ˈhəʊpfəl/"
+    },
+    {
+      "sl_id": 4,
+      "data_1": "Use",
+      "data_2": "Useful",
+      "ipa": "/ˈjuːsfəl/"
+    },
+    {
+      "sl_id": 5,
+      "data_1": "Beauty",
+      "data_2": "Beautiful",
+      "ipa": "/ˈbjuːtɪfəl/"
+    },
+    {
+      "sl_id": 6,
+      "data_1": "Happy",
+      "data_2": "Happiness",
+      "ipa": "/ˈhæpinəs/"
+    },
+    {
+      "sl_id": 7,
+      "data_1": "Dark",
+      "data_2": "Darkness",
+      "ipa": "/ˈdɑːknəs/"
+    },
+    {
+      "sl_id": 8,
+      "data_1": "Weak",
+      "data_2": "Weakness",
+      "ipa": "/ˈwiːknəs/"
+    },
+    {
+      "sl_id": 9,
+      "data_1": "Teach",
+      "data_2": "Teacher",
+      "ipa": "/ˈtiːtʃə/"
+    },
+    {
+      "sl_id": 10,
+      "data_1": "Work",
+      "data_2": "Worker",
+      "ipa": "/ˈwɜːkə/"
+    },
+    {
+      "sl_id": 11,
+      "data_1": "Drive",
+      "data_2": "Driver",
+      "ipa": "/ˈdraɪvə/"
+    },
+    {
+      "sl_id": 12,
+      "data_1": "Act",
+      "data_2": "Actor",
+      "ipa": "/ˈæktə/"
+    },
+    {
+      "sl_id": 13,
+      "data_1": "Invent",
+      "data_2": "Inventor",
+      "ipa": "/ɪnˈventə/"
+    },
+    {
+      "sl_id": 14,
+      "data_1": "Music",
+      "data_2": "Musician",
+      "ipa": "/mjuˈzɪʃən/"
+    },
+    {
+      "sl_id": 15,
+      "data_1": "Quick",
+      "data_2": "Quickly",
+      "ipa": "/ˈkwɪkli/"
+    },
+    {
+      "sl_id": 16,
+      "data_1": "Slow",
+      "data_2": "Slowly",
+      "ipa": "/ˈsləʊli/"
+    },
+    {
+      "sl_id": 17,
+      "data_1": "Friend",
+      "data_2": "Friendly",
+      "ipa": "/ˈfrendli/"
+    },
+    {
+      "sl_id": 18,
+      "data_1": "Child",
+      "data_2": "Childhood",
+      "ipa": "/ˈtʃaɪldhʊd/"
+    },
+    {
+      "sl_id": 19,
+      "data_1": "Develop",
+      "data_2": "Development",
+      "ipa": "/dɪˈveləpmənt/"
+    },
+    {
+      "sl_id": 20,
+      "data_1": "Move",
+      "data_2": "Movement",
+      "ipa": "/ˈmuːvmənt/"
+    },
+    {
+      "sl_id": 21,
+      "data_1": "Enjoy",
+      "data_2": "Enjoyment",
+      "ipa": "/ɪnˈdʒɔɪmənt/"
+    },
+    {
+      "sl_id": 22,
+      "data_1": "Govern",
+      "data_2": "Government",
+      "ipa": "/ˈɡʌvənmənt/"
+    },
+    {
+      "sl_id": 23,
+      "data_1": "Agree",
+      "data_2": "Agreement",
+      "ipa": "/əˈɡriːmənt/"
+    },
+    {
+      "sl_id": 24,
+      "data_1": "Improve",
+      "data_2": "Improvement",
+      "ipa": "/ɪmˈpruːvmənt/"
+    },
+    {
+      "sl_id": 25,
+      "data_1": "Manage",
+      "data_2": "Management",
+      "ipa": "/ˈmænɪdʒmənt/"
+    },
+    {
+      "sl_id": 26,
+      "data_1": "Create",
+      "data_2": "Creation",
+      "ipa": "/kriˈeɪʃən/"
+    },
+    {
+      "sl_id": 27,
+      "data_1": "Educate",
+      "data_2": "Education",
+      "ipa": "/ˌedʒuˈkeɪʃən/"
+    },
+    {
+      "sl_id": 28,
+      "data_1": "Inform",
+      "data_2": "Information",
+      "ipa": "/ˌɪnfəˈmeɪʃən/"
+    },
+    {
+      "sl_id": 29,
+      "data_1": "Act",
+      "data_2": "Action",
+      "ipa": "/ˈækʃən/"
+    },
+    {
+      "sl_id": 30,
+      "data_1": "Invite",
+      "data_2": "Invitation",
+      "ipa": "/ˌɪnvɪˈteɪʃən/"
+    },
+    {
+      "sl_id": 31,
+      "data_1": "Decide",
+      "data_2": "Decision",
+      "ipa": "/dɪˈsɪʒən/"
+    },
+    {
+      "sl_id": 32,
+      "data_1": "Discuss",
+      "data_2": "Discussion",
+      "ipa": "/dɪˈskʌʃən/"
+    },
+    {
+      "sl_id": 33,
+      "data_1": "Active",
+      "data_2": "Activity",
+      "ipa": "/ækˈtɪvɪti/"
+    },
+    {
+      "sl_id": 34,
+      "data_1": "National",
+      "data_2": "Nationality",
+      "ipa": "/ˌnæʃəˈnæləti/"
+    },
+    {
+      "sl_id": 35,
+      "data_1": "Personal",
+      "data_2": "Personality",
+      "ipa": "/ˌpɜːsəˈnæləti/"
+    },
+    {
+      "sl_id": 36,
+      "data_1": "Possible",
+      "data_2": "Possibility",
+      "ipa": "/ˌpɒsəˈbɪləti/"
+    },
+    {
+      "sl_id": 37,
+      "data_1": "Comfort",
+      "data_2": "Comfortable",
+      "ipa": "/ˈkʌmftəbəl/"
+    },
+    {
+      "sl_id": 38,
+      "data_1": "Reason",
+      "data_2": "Reasonable",
+      "ipa": "/ˈriːzənəbəl/"
+    },
+    {
+      "sl_id": 39,
+      "data_1": "Enjoy",
+      "data_2": "Enjoyable",
+      "ipa": "/ɪnˈdʒɔɪəbəl/"
+    },
+    {
+      "sl_id": 40,
+      "data_1": "Fashion",
+      "data_2": "Fashionable",
+      "ipa": "/ˈfæʃənəbəl/"
+    },
+    {
+      "sl_id": 41,
+      "data_1": "Care",
+      "data_2": "Careless",
+      "ipa": "/ˈkeələs/"
+    },
+    {
+      "sl_id": 42,
+      "data_1": "Home",
+      "data_2": "Homeless",
+      "ipa": "/ˈhəʊmləs/"
+    },
+    {
+      "sl_id": 43,
+      "data_1": "Power",
+      "data_2": "Powerless",
+      "ipa": "/ˈpaʊələs/"
+    },
+    {
+      "sl_id": 44,
+      "data_1": "End",
+      "data_2": "Endless",
+      "ipa": "/ˈendləs/"
+    },
+    {
+      "sl_id": 45,
+      "data_1": "Hope",
+      "data_2": "Hopeless",
+      "ipa": "/ˈhəʊpləs/"
+    },
+    {
+      "sl_id": 46,
+      "data_1": "Read",
+      "data_2": "Reader",
+      "ipa": "/ˈriːdə/"
+    },
+    {
+      "sl_id": 47,
+      "data_1": "Bake",
+      "data_2": "Bakery",
+      "ipa": "/ˈbeɪkəri/"
+    },
+    {
+      "sl_id": 48,
+      "data_1": "Bank",
+      "data_2": "Banker",
+      "ipa": "/ˈbæŋkə/"
+    },
+    {
+      "sl_id": 49,
+      "data_1": "Translate",
+      "data_2": "Translation",
+      "ipa": "/trænsˈleɪʃən/"
+    },
+    {
+      "sl_id": 50,
+      "data_1": "Perform",
+      "data_2": "Performance",
+      "ipa": "/pəˈfɔːməns/"
+    }
+  ],
+  "prefix": [
+    {
+      "sl_id": 1,
+      "data_1": "Happy",
+      "data_2": "Unhappy",
+      "ipa": "/ʌnˈhæpi/"
+    },
+    {
+      "sl_id": 2,
+      "data_1": "Possible",
+      "data_2": "Impossible",
+      "ipa": "/ɪmˈpɒsəbəl/"
+    },
+    {
+      "sl_id": 3,
+      "data_1": "Regular",
+      "data_2": "Irregular",
+      "ipa": "/ɪˈreɡjələ/"
+    },
+    {
+      "sl_id": 4,
+      "data_1": "Legal",
+      "data_2": "Illegal",
+      "ipa": "/ɪˈliːɡəl/"
+    },
+    {
+      "sl_id": 5,
+      "data_1": "Honest",
+      "data_2": "Dishonest",
+      "ipa": "/dɪsˈɒnɪst/"
+    },
+    {
+      "sl_id": 6,
+      "data_1": "Agree",
+      "data_2": "Disagree",
+      "ipa": "/ˌdɪsəˈɡriː/"
+    },
+    {
+      "sl_id": 7,
+      "data_1": "Like",
+      "data_2": "Dislike",
+      "ipa": "/dɪsˈlaɪk/"
+    },
+    {
+      "sl_id": 8,
+      "data_1": "Write",
+      "data_2": "Rewrite",
+      "ipa": "/ˌriːˈraɪt/"
+    },
+    {
+      "sl_id": 9,
+      "data_1": "Build",
+      "data_2": "Rebuild",
+      "ipa": "/ˌriːˈbɪld/"
+    },
+    {
+      "sl_id": 10,
+      "data_1": "Use",
+      "data_2": "Reuse",
+      "ipa": "/ˌriːˈjuːz/"
+    },
+    {
+      "sl_id": 11,
+      "data_1": "View",
+      "data_2": "Preview",
+      "ipa": "/ˈpriːvjuː/"
+    },
+    {
+      "sl_id": 12,
+      "data_1": "School",
+      "data_2": "Preschool",
+      "ipa": "/ˈpriːskuːl/"
+    },
+    {
+      "sl_id": 13,
+      "data_1": "Pay",
+      "data_2": "Repay",
+      "ipa": "/ˌriːˈpeɪ/"
+    },
+    {
+      "sl_id": 14,
+      "data_1": "Heat",
+      "data_2": "Preheat",
+      "ipa": "/ˌpriːˈhiːt/"
+    },
+    {
+      "sl_id": 15,
+      "data_1": "Connect",
+      "data_2": "Disconnect",
+      "ipa": "/ˌdɪskəˈnekt/"
+    },
+    {
+      "sl_id": 16,
+      "data_1": "Understand",
+      "data_2": "Misunderstand",
+      "ipa": "/ˌmɪsʌndəˈstænd/"
+    },
+    {
+      "sl_id": 17,
+      "data_1": "Appear",
+      "data_2": "Disappear",
+      "ipa": "/ˌdɪsəˈpɪə/"
+    },
+    {
+      "sl_id": 18,
+      "data_1": "Approve",
+      "data_2": "Disapprove",
+      "ipa": "/ˌdɪsəˈpruːv/"
+    },
+    {
+      "sl_id": 19,
+      "data_1": "Place",
+      "data_2": "Replace",
+      "ipa": "/rɪˈpleɪs/"
+    },
+    {
+      "sl_id": 20,
+      "data_1": "Start",
+      "data_2": "Restart",
+      "ipa": "/ˌriːˈstɑːt/"
+    },
+    {
+      "sl_id": 21,
+      "data_1": "Cook",
+      "data_2": "Overcook",
+      "ipa": "/ˌəʊvəˈkʊk/"
+    },
+    {
+      "sl_id": 22,
+      "data_1": "Load",
+      "data_2": "Download",
+      "ipa": "/ˌdaʊnˈləʊd/"
+    },
+    {
+      "sl_id": 23,
+      "data_1": "View",
+      "data_2": "Review",
+      "ipa": "/rɪˈvjuː/"
+    },
+    {
+      "sl_id": 24,
+      "data_1": "National",
+      "data_2": "International",
+      "ipa": "/ˌɪntəˈnæʃənəl/"
+    },
+    {
+      "sl_id": 25,
+      "data_1": "Active",
+      "data_2": "Inactive",
+      "ipa": "/ɪnˈæktɪv/"
+    },
+    {
+      "sl_id": 26,
+      "data_1": "Correct",
+      "data_2": "Incorrect",
+      "ipa": "/ˌɪnkəˈrekt/"
+    },
+    {
+      "sl_id": 27,
+      "data_1": "Mature",
+      "data_2": "Immature",
+      "ipa": "/ˌɪməˈtʃʊə/"
+    },
+    {
+      "sl_id": 28,
+      "data_1": "Patient",
+      "data_2": "Impatient",
+      "ipa": "/ɪmˈpeɪʃənt/"
+    },
+    {
+      "sl_id": 29,
+      "data_1": "Moral",
+      "data_2": "Immoral",
+      "ipa": "/ɪˈmɒrəl/"
+    },
+    {
+      "sl_id": 30,
+      "data_1": "Responsible",
+      "data_2": "Irresponsible",
+      "ipa": "/ˌɪrɪˈspɒnsəbəl/"
+    },
+    {
+      "sl_id": 31,
+      "data_1": "Understand",
+      "data_2": "Overunderstand",
+      "ipa": "/ˌəʊvəʌndəˈstænd/"
+    },
+    {
+      "sl_id": 32,
+      "data_1": "Cook",
+      "data_2": "Undercook",
+      "ipa": "/ˌʌndəˈkʊk/"
+    },
+    {
+      "sl_id": 33,
+      "data_1": "Estimate",
+      "data_2": "Overestimate",
+      "ipa": "/ˌəʊvərˈestɪmeɪt/"
+    },
+    {
+      "sl_id": 34,
+      "data_1": "Pay",
+      "data_2": "Underpay",
+      "ipa": "/ˌʌndəˈpeɪ/"
+    },
+    {
+      "sl_id": 35,
+      "data_1": "Charge",
+      "data_2": "Recharge",
+      "ipa": "/ˌriːˈtʃɑːdʒ/"
+    },
+    {
+      "sl_id": 36,
+      "data_1": "Organize",
+      "data_2": "Reorganize",
+      "ipa": "/ˌriːˈɔːɡənaɪz/"
+    },
+    {
+      "sl_id": 37,
+      "data_1": "Tell",
+      "data_2": "Retell",
+      "ipa": "/ˌriːˈtel/"
+    },
+    {
+      "sl_id": 38,
+      "data_1": "Do",
+      "data_2": "Undo",
+      "ipa": "/ʌnˈduː/"
+    },
+    {
+      "sl_id": 39,
+      "data_1": "Lock",
+      "data_2": "Unlock",
+      "ipa": "/ʌnˈlɒk/"
+    },
+    {
+      "sl_id": 40,
+      "data_1": "Pack",
+      "data_2": "Unpack",
+      "ipa": "/ʌnˈpæk/"
+    },
+    {
+      "sl_id": 41,
+      "data_1": "Known",
+      "data_2": "Unknown",
+      "ipa": "/ʌnˈnəʊn/"
+    },
+    {
+      "sl_id": 42,
+      "data_1": "Fair",
+      "data_2": "Unfair",
+      "ipa": "/ʌnˈfeə/"
+    },
+    {
+      "sl_id": 43,
+      "data_1": "Safe",
+      "data_2": "Unsafe",
+      "ipa": "/ʌnˈseɪf/"
+    },
+    {
+      "sl_id": 44,
+      "data_1": "Certain",
+      "data_2": "Uncertain",
+      "ipa": "/ʌnˈsɜːtən/"
+    },
+    {
+      "sl_id": 45,
+      "data_1": "Trust",
+      "data_2": "Distrust",
+      "ipa": "/dɪsˈtrʌst/"
+    },
+    {
+      "sl_id": 46,
+      "data_1": "Honour",
+      "data_2": "Dishonour",
+      "ipa": "/dɪsˈɒnə/"
+    },
+    {
+      "sl_id": 47,
+      "data_1": "Patient",
+      "data_2": "Impatient",
+      "ipa": "/ɪmˈpeɪʃənt/"
+    },
+    {
+      "sl_id": 48,
+      "data_1": "Perfect",
+      "data_2": "Imperfect",
+      "ipa": "/ɪmˈpɜːfɪkt/"
+    },
+    {
+      "sl_id": 49,
+      "data_1": "Visible",
+      "data_2": "Invisible",
+      "ipa": "/ɪnˈvɪzəbəl/"
+    },
+    {
+      "sl_id": 50,
+      "data_1": "Polite",
+      "data_2": "Impolite",
+      "ipa": "/ˌɪmpəˈlaɪt/"
+    }
+  ],
+  "person": [
+    {
+      "sl_id": 1,
+      "data_1": "I",
+      "data_2": "Me",
+      "data_3": "My",
+      "ipa": "/aɪ/"
+    },
+    {
+      "sl_id": 2,
+      "data_1": "We",
+      "data_2": "Us",
+      "data_3": "Our",
+      "ipa": "/wiː/"
+    },
+    {
+      "sl_id": 3,
+      "data_1": "He",
+      "data_2": "Him",
+      "data_3": "His",
+      "ipa": "/hiː/"
+    },
+    {
+      "sl_id": 4,
+      "data_1": "She",
+      "data_2": "Her",
+      "data_3": "Her",
+      "ipa": "/ʃiː/"
+    },
+    {
+      "sl_id": 5,
+      "data_1": "They",
+      "data_2": "Them",
+      "data_3": "Their",
+      "ipa": "/ðeɪ/"
+    },
+    {
+      "sl_id": 6,
+      "data_1": "You",
+      "data_2": "You",
+      "data_3": "Your",
+      "ipa": "/juː/"
+    },
+    {
+      "sl_id": 7,
+      "data_1": "It",
+      "data_2": "It",
+      "data_3": "Its",
+      "ipa": "/ɪt/"
+    },
+    {
+      "sl_id": 8,
+      "data_1": "Who",
+      "data_2": "Whom",
+      "data_3": "Whose",
+      "ipa": "/huː/"
+    },
+    {
+      "sl_id": 9,
+      "data_1": "This",
+      "data_2": "This",
+      "data_3": "This",
+      "ipa": "/ðɪs/"
+    },
+    {
+      "sl_id": 10,
+      "data_1": "That",
+      "data_2": "That",
+      "data_3": "That",
+      "ipa": "/ðæt/"
+    },
+    {
+      "sl_id": 11,
+      "data_1": "These",
+      "data_2": "These",
+      "data_3": "These",
+      "ipa": "/ðiːz/"
+    },
+    {
+      "sl_id": 12,
+      "data_1": "Those",
+      "data_2": "Those",
+      "data_3": "Those",
+      "ipa": "/ðəʊz/"
+    },
+    {
+      "sl_id": 13,
+      "data_1": "Someone",
+      "data_2": "Someone",
+      "data_3": "Someone's",
+      "ipa": "/ˈsʌmwʌn/"
+    },
+    {
+      "sl_id": 14,
+      "data_1": "Somebody",
+      "data_2": "Somebody",
+      "data_3": "Somebody's",
+      "ipa": "/ˈsʌmbɒdi/"
+    },
+    {
+      "sl_id": 15,
+      "data_1": "Anyone",
+      "data_2": "Anyone",
+      "data_3": "Anyone's",
+      "ipa": "/ˈeniwʌn/"
+    },
+    {
+      "sl_id": 16,
+      "data_1": "Everybody",
+      "data_2": "Everybody",
+      "data_3": "Everybody's",
+      "ipa": "/ˈevribɒdi/"
+    },
+    {
+      "sl_id": 17,
+      "data_1": "Nobody",
+      "data_2": "Nobody",
+      "data_3": "Nobody's",
+      "ipa": "/ˈnəʊbɒdi/"
+    },
+    {
+      "sl_id": 18,
+      "data_1": "One",
+      "data_2": "One",
+      "data_3": "One's",
+      "ipa": "/wʌn/"
+    },
+    {
+      "sl_id": 19,
+      "data_1": "Myself",
+      "data_2": "Myself",
+      "data_3": "My own",
+      "ipa": "/maɪˈself/"
+    },
+    {
+      "sl_id": 20,
+      "data_1": "Yourself",
+      "data_2": "Yourself",
+      "data_3": "Your own",
+      "ipa": "/jɔːˈself/"
+    },
+    {
+      "sl_id": 21,
+      "data_1": "Himself",
+      "data_2": "Himself",
+      "data_3": "His own",
+      "ipa": "/hɪmˈself/"
+    },
+    {
+      "sl_id": 22,
+      "data_1": "Herself",
+      "data_2": "Herself",
+      "data_3": "Her own",
+      "ipa": "/hɜːˈself/"
+    },
+    {
+      "sl_id": 23,
+      "data_1": "Ourselves",
+      "data_2": "Ourselves",
+      "data_3": "Our own",
+      "ipa": "/aʊəˈselvz/"
+    },
+    {
+      "sl_id": 24,
+      "data_1": "Themselves",
+      "data_2": "Themselves",
+      "data_3": "Their own",
+      "ipa": "/ðəmˈselvz/"
+    },
+    {
+      "sl_id": 25,
+      "data_1": "Whoever",
+      "data_2": "Whomever",
+      "data_3": "Whosever",
+      "ipa": "/huːˈevə/"
+    },
+    {
+      "sl_id": 26,
+      "data_1": "Each other",
+      "data_2": "Each other",
+      "data_3": "Each other's",
+      "ipa": "/iːtʃ ˈʌðə/"
+    },
+    {
+      "sl_id": 27,
+      "data_1": "One another",
+      "data_2": "One another",
+      "data_3": "One another's",
+      "ipa": "/wʌn əˈnʌðə/"
+    },
+    {
+      "sl_id": 28,
+      "data_1": "Anybody",
+      "data_2": "Anybody",
+      "data_3": "Anybody's",
+      "ipa": "/ˈenibɒdi/"
+    },
+    {
+      "sl_id": 29,
+      "data_1": "Anything",
+      "data_2": "Anything",
+      "data_3": "Anything's",
+      "ipa": "/ˈeniθɪŋ/"
+    },
+    {
+      "sl_id": 30,
+      "data_1": "Something",
+      "data_2": "Something",
+      "data_3": "Something's",
+      "ipa": "/ˈsʌmθɪŋ/"
+    },
+    {
+      "sl_id": 31,
+      "data_1": "Nothing",
+      "data_2": "Nothing",
+      "data_3": "Nothing's",
+      "ipa": "/ˈnʌθɪŋ/"
+    },
+    {
+      "sl_id": 32,
+      "data_1": "Both",
+      "data_2": "Both",
+      "data_3": "Both",
+      "ipa": "/bəʊθ/"
+    },
+    {
+      "sl_id": 33,
+      "data_1": "All",
+      "data_2": "All",
+      "data_3": "All",
+      "ipa": "/ɔːl/"
+    },
+    {
+      "sl_id": 34,
+      "data_1": "Either",
+      "data_2": "Either",
+      "data_3": "Either",
+      "ipa": "/ˈaɪðə/"
+    },
+    {
+      "sl_id": 35,
+      "data_1": "Neither",
+      "data_2": "Neither",
+      "data_3": "Neither",
+      "ipa": "/ˈnaɪðə/"
+    },
+    {
+      "sl_id": 36,
+      "data_1": "Few",
+      "data_2": "Few",
+      "data_3": "Few",
+      "ipa": "/fjuː/"
+    },
+    {
+      "sl_id": 37,
+      "data_1": "Many",
+      "data_2": "Many",
+      "data_3": "Many",
+      "ipa": "/ˈmeni/"
+    },
+    {
+      "sl_id": 38,
+      "data_1": "Several",
+      "data_2": "Several",
+      "data_3": "Several",
+      "ipa": "/ˈsevrəl/"
+    },
+    {
+      "sl_id": 39,
+      "data_1": "Most",
+      "data_2": "Most",
+      "data_3": "Most",
+      "ipa": "/məʊst/"
+    },
+    {
+      "sl_id": 40,
+      "data_1": "None",
+      "data_2": "None",
+      "data_3": "None",
+      "ipa": "/nʌn/"
+    },
+    {
+      "sl_id": 41,
+      "data_1": "Whichever",
+      "data_2": "Whichever",
+      "data_3": "Whichever",
+      "ipa": "/wɪtʃˈevə/"
+    },
+    {
+      "sl_id": 42,
+      "data_1": "Whatever",
+      "data_2": "Whatever",
+      "data_3": "Whatever",
+      "ipa": "/wɒtˈevə/"
+    },
+    {
+      "sl_id": 43,
+      "data_1": "Whoever",
+      "data_2": "Whoever",
+      "data_3": "Whoever",
+      "ipa": "/huːˈevə/"
+    },
+    {
+      "sl_id": 44,
+      "data_1": "Other",
+      "data_2": "Other",
+      "data_3": "Other's",
+      "ipa": "/ˈʌðə/"
+    },
+    {
+      "sl_id": 45,
+      "data_1": "Another",
+      "data_2": "Another",
+      "data_3": "Another's",
+      "ipa": "/əˈnʌðə/"
+    },
+    {
+      "sl_id": 46,
+      "data_1": "Such",
+      "data_2": "Such",
+      "data_3": "Such",
+      "ipa": "/sʌtʃ/"
+    },
+    {
+      "sl_id": 47,
+      "data_1": "Same",
+      "data_2": "Same",
+      "data_3": "Same",
+      "ipa": "/seɪm/"
+    },
+    {
+      "sl_id": 48,
+      "data_1": "Former",
+      "data_2": "Former",
+      "data_3": "Former",
+      "ipa": "/ˈfɔːmə/"
+    },
+    {
+      "sl_id": 49,
+      "data_1": "Latter",
+      "data_2": "Latter",
+      "data_3": "Latter",
+      "ipa": "/ˈlætə/"
+    },
+    {
+      "sl_id": 50,
+      "data_1": "Several people",
+      "data_2": "Several people",
+      "data_3": "Several people's",
+      "ipa": "/ˈsevrəl ˈpiːpəl/"
+    }
+  ],
+  "preposition": [
+    {
+      "sl_id": 1,
+      "data_1": "Interested in",
+      "data_2": "He is interested in music.",
+      "ipa": "/ˈɪntrəstɪd ɪn/"
+    },
+    {
+      "sl_id": 2,
+      "data_1": "Afraid of",
+      "data_2": "She is afraid of dogs.",
+      "ipa": "/əˈfreɪd ɒv/"
+    },
+    {
+      "sl_id": 3,
+      "data_1": "Good at",
+      "data_2": "I am good at mathematics.",
+      "ipa": "/ɡʊd æt/"
+    },
+    {
+      "sl_id": 4,
+      "data_1": "Depend on",
+      "data_2": "Children depend on their parents.",
+      "ipa": "/dɪˈpend ɒn/"
+    },
+    {
+      "sl_id": 5,
+      "data_1": "Listen to",
+      "data_2": "Please listen to the teacher.",
+      "ipa": "/ˈlɪsən tuː/"
+    },
+    {
+      "sl_id": 6,
+      "data_1": "Look at",
+      "data_2": "Look at the picture.",
+      "ipa": "/lʊk æt/"
+    },
+    {
+      "sl_id": 7,
+      "data_1": "Wait for",
+      "data_2": "We are waiting for the bus.",
+      "ipa": "/weɪt fɔː/"
+    },
+    {
+      "sl_id": 8,
+      "data_1": "Belong to",
+      "data_2": "This book belongs to me.",
+      "ipa": "/bɪˈlɒŋ tuː/"
+    },
+    {
+      "sl_id": 9,
+      "data_1": "Talk about",
+      "data_2": "They talked about the lesson.",
+      "ipa": "/tɔːk əˈbaʊt/"
+    },
+    {
+      "sl_id": 10,
+      "data_1": "Believe in",
+      "data_2": "I believe in hard work.",
+      "ipa": "/bɪˈliːv ɪn/"
+    },
+    {
+      "sl_id": 11,
+      "data_1": "Apply for",
+      "data_2": "She will apply for the job.",
+      "ipa": "/əˈplaɪ fɔː/"
+    },
+    {
+      "sl_id": 12,
+      "data_1": "Arrive at",
+      "data_2": "We arrived at the station.",
+      "ipa": "/əˈraɪv æt/"
+    },
+    {
+      "sl_id": 13,
+      "data_1": "Arrive in",
+      "data_2": "They arrived in London.",
+      "ipa": "/əˈraɪv ɪn/"
+    },
+    {
+      "sl_id": 14,
+      "data_1": "Agree with",
+      "data_2": "I agree with your opinion.",
+      "ipa": "/əˈɡriː wɪð/"
+    },
+    {
+      "sl_id": 15,
+      "data_1": "Apologize for",
+      "data_2": "He apologized for the mistake.",
+      "ipa": "/əˈpɒlədʒaɪz fɔː/"
+    },
+    {
+      "sl_id": 16,
+      "data_1": "Care about",
+      "data_2": "Parents care about their children.",
+      "ipa": "/keər əˈbaʊt/"
+    },
+    {
+      "sl_id": 17,
+      "data_1": "consist of",
+      "data_2": "The team consists of five players.",
+      "ipa": "/kənˈsɪst ɒv/"
+    },
+    {
+      "sl_id": 18,
+      "data_1": "Laugh at",
+      "data_2": "Do not laugh at others.",
+      "ipa": "/lɑːf æt/"
+    },
+    {
+      "sl_id": 19,
+      "data_1": "Pay for",
+      "data_2": "I paid for the tickets.",
+      "ipa": "/peɪ fɔː/"
+    },
+    {
+      "sl_id": 20,
+      "data_1": "Prepare for",
+      "data_2": "We are preparing for the exam.",
+      "ipa": "/prɪˈpeə fɔː/"
+    },
+    {
+      "sl_id": 21,
+      "data_1": "Search for",
+      "data_2": "She is searching for her keys.",
+      "ipa": "/sɜːtʃ fɔː/"
+    },
+    {
+      "sl_id": 22,
+      "data_1": "Suffer from",
+      "data_2": "He suffers from a cold.",
+      "ipa": "/ˈsʌfə frɒm/"
+    },
+    {
+      "sl_id": 23,
+      "data_1": "Think about",
+      "data_2": "Think about your future.",
+      "ipa": "/θɪŋk əˈbaʊt/"
+    },
+    {
+      "sl_id": 24,
+      "data_1": "Worry about",
+      "data_2": "Do not worry about the result.",
+      "ipa": "/ˈwʌri əˈbaʊt/"
+    },
+    {
+      "sl_id": 25,
+      "data_1": "According to",
+      "data_2": "According to the report, it is safe.",
+      "ipa": "/əˈkɔːdɪŋ tuː/"
+    },
+    {
+      "sl_id": 26,
+      "data_1": "Because of",
+      "data_2": "The match stopped because of rain.",
+      "ipa": "/bɪˈkɒz ɒv/"
+    },
+    {
+      "sl_id": 27,
+      "data_1": "In front of",
+      "data_2": "The car is in front of the house.",
+      "ipa": "/ɪn frʌnt ɒv/"
+    },
+    {
+      "sl_id": 28,
+      "data_1": "Instead of",
+      "data_2": "Drink water instead of soda.",
+      "ipa": "/ɪnˈsted ɒv/"
+    },
+    {
+      "sl_id": 29,
+      "data_1": "On behalf of",
+      "data_2": "I am speaking on behalf of my team.",
+      "ipa": "/ɒn bɪˈhɑːf ɒv/"
+    },
+    {
+      "sl_id": 30,
+      "data_1": "In spite of",
+      "data_2": "They continued in spite of the rain.",
+      "ipa": "/ɪn spaɪt ɒv/"
+    },
+    {
+      "sl_id": 31,
+      "data_1": "Due to",
+      "data_2": "The flight was delayed due to fog.",
+      "ipa": "/djuː tuː/"
+    },
+    {
+      "sl_id": 32,
+      "data_1": "Apart from",
+      "data_2": "Apart from English, she studies French.",
+      "ipa": "/əˈpɑːt frɒm/"
+    },
+    {
+      "sl_id": 33,
+      "data_1": "Along with",
+      "data_2": "He came along with his brother.",
+      "ipa": "/əˈlɒŋ wɪð/"
+    },
+    {
+      "sl_id": 34,
+      "data_1": "As well as",
+      "data_2": "She teaches science as well as English.",
+      "ipa": "/æz wel æz/"
+    },
+    {
+      "sl_id": 35,
+      "data_1": "Close to",
+      "data_2": "Our house is close to the school.",
+      "ipa": "/kləʊs tuː/"
+    },
+    {
+      "sl_id": 36,
+      "data_1": "Far from",
+      "data_2": "The village is far from the city.",
+      "ipa": "/fɑː frɒm/"
+    },
+    {
+      "sl_id": 37,
+      "data_1": "Next to",
+      "data_2": "The bank is next to the post office.",
+      "ipa": "/nekst tuː/"
+    },
+    {
+      "sl_id": 38,
+      "data_1": "Out of",
+      "data_2": "He took a book out of the bag.",
+      "ipa": "/aʊt ɒv/"
+    },
+    {
+      "sl_id": 39,
+      "data_1": "On top of",
+      "data_2": "The keys are on top of the table.",
+      "ipa": "/ɒn tɒp ɒv/"
+    },
+    {
+      "sl_id": 40,
+      "data_1": "By means of",
+      "data_2": "They solved it by means of teamwork.",
+      "ipa": "/baɪ miːnz ɒv/"
+    },
+    {
+      "sl_id": 41,
+      "data_1": "Prior to",
+      "data_2": "Wash your hands prior to eating.",
+      "ipa": "/ˈpraɪə tuː/"
+    },
+    {
+      "sl_id": 42,
+      "data_1": "Regardless of",
+      "data_2": "Everyone can apply regardless of age.",
+      "ipa": "/rɪˈɡɑːdləs ɒv/"
+    },
+    {
+      "sl_id": 43,
+      "data_1": "With regard to",
+      "data_2": "I have a question with regard to this topic.",
+      "ipa": "/wɪð rɪˈɡɑːd tuː/"
+    },
+    {
+      "sl_id": 44,
+      "data_1": "In addition to",
+      "data_2": "In addition to tea, we served juice.",
+      "ipa": "/ɪn əˈdɪʃən tuː/"
+    },
+    {
+      "sl_id": 45,
+      "data_1": "In case of",
+      "data_2": "Call this number in case of emergency.",
+      "ipa": "/ɪn keɪs ɒv/"
+    },
+    {
+      "sl_id": 46,
+      "data_1": "By way of",
+      "data_2": "We travelled by way of the old road.",
+      "ipa": "/baɪ weɪ ɒv/"
+    },
+    {
+      "sl_id": 47,
+      "data_1": "In place of",
+      "data_2": "Use this box in place of the old one.",
+      "ipa": "/ɪn pleɪs ɒv/"
+    },
+    {
+      "sl_id": 48,
+      "data_1": "On account of",
+      "data_2": "The event was cancelled on account of rain.",
+      "ipa": "/ɒn əˈkaʊnt ɒv/"
+    },
+    {
+      "sl_id": 49,
+      "data_1": "In connection with",
+      "data_2": "He called in connection with the project.",
+      "ipa": "/ɪn kəˈnekʃən wɪð/"
+    },
+    {
+      "sl_id": 50,
+      "data_1": "In exchange for",
+      "data_2": "She gave me a pen in exchange for a book.",
+      "ipa": "/ɪn ɪksˈtʃeɪndʒ fɔː/"
+    }
+  ],
+  "number": [
+    {
+      "sl_id": 1,
+      "data_1": "Child",
+      "data_2": "Children",
+      "ipa": "/tʃaɪld/"
+    },
+    {
+      "sl_id": 2,
+      "data_1": "Book",
+      "data_2": "Books",
+      "ipa": "/bʊk/"
+    },
+    {
+      "sl_id": 3,
+      "data_1": "Box",
+      "data_2": "Boxes",
+      "ipa": "/bɒks/"
+    },
+    {
+      "sl_id": 4,
+      "data_1": "City",
+      "data_2": "Cities",
+      "ipa": "/ˈsɪti/"
+    },
+    {
+      "sl_id": 5,
+      "data_1": "Baby",
+      "data_2": "Babies",
+      "ipa": "/ˈbeɪbi/"
+    },
+    {
+      "sl_id": 6,
+      "data_1": "Man",
+      "data_2": "Men",
+      "ipa": "/mæn/"
+    },
+    {
+      "sl_id": 7,
+      "data_1": "Woman",
+      "data_2": "Women",
+      "ipa": "/ˈwʊmən/"
+    },
+    {
+      "sl_id": 8,
+      "data_1": "Foot",
+      "data_2": "Feet",
+      "ipa": "/fʊt/"
+    },
+    {
+      "sl_id": 9,
+      "data_1": "Tooth",
+      "data_2": "Teeth",
+      "ipa": "/tuːθ/"
+    },
+    {
+      "sl_id": 10,
+      "data_1": "Mouse",
+      "data_2": "Mice",
+      "ipa": "/maʊs/"
+    },
+    {
+      "sl_id": 11,
+      "data_1": "Goose",
+      "data_2": "Geese",
+      "ipa": "/ɡuːs/"
+    },
+    {
+      "sl_id": 12,
+      "data_1": "Person",
+      "data_2": "People",
+      "ipa": "/ˈpɜːsən/"
+    },
+    {
+      "sl_id": 13,
+      "data_1": "Ox",
+      "data_2": "Oxen",
+      "ipa": "/ɒks/"
+    },
+    {
+      "sl_id": 14,
+      "data_1": "Leaf",
+      "data_2": "Leaves",
+      "ipa": "/liːf/"
+    },
+    {
+      "sl_id": 15,
+      "data_1": "Knife",
+      "data_2": "Knives",
+      "ipa": "/naɪf/"
+    },
+    {
+      "sl_id": 16,
+      "data_1": "Wife",
+      "data_2": "Wives",
+      "ipa": "/waɪf/"
+    },
+    {
+      "sl_id": 17,
+      "data_1": "Life",
+      "data_2": "Lives",
+      "ipa": "/laɪf/"
+    },
+    {
+      "sl_id": 18,
+      "data_1": "Wolf",
+      "data_2": "Wolves",
+      "ipa": "/wʊlf/"
+    },
+    {
+      "sl_id": 19,
+      "data_1": "Potato",
+      "data_2": "Potatoes",
+      "ipa": "/pəˈteɪtəʊ/"
+    },
+    {
+      "sl_id": 20,
+      "data_1": "Tomato",
+      "data_2": "Tomatoes",
+      "ipa": "/təˈmɑːtəʊ/"
+    },
+    {
+      "sl_id": 21,
+      "data_1": "Photo",
+      "data_2": "Photos",
+      "ipa": "/ˈfəʊtəʊ/"
+    },
+    {
+      "sl_id": 22,
+      "data_1": "Piano",
+      "data_2": "Pianos",
+      "ipa": "/piˈænəʊ/"
+    },
+    {
+      "sl_id": 23,
+      "data_1": "Sheep",
+      "data_2": "Sheep",
+      "ipa": "/ʃiːp/"
+    },
+    {
+      "sl_id": 24,
+      "data_1": "Deer",
+      "data_2": "Deer",
+      "ipa": "/dɪə/"
+    },
+    {
+      "sl_id": 25,
+      "data_1": "Fish",
+      "data_2": "Fish",
+      "ipa": "/fɪʃ/"
+    },
+    {
+      "sl_id": 26,
+      "data_1": "Series",
+      "data_2": "Series",
+      "ipa": "/ˈsɪəriːz/"
+    },
+    {
+      "sl_id": 27,
+      "data_1": "Species",
+      "data_2": "Species",
+      "ipa": "/ˈspiːʃiːz/"
+    },
+    {
+      "sl_id": 28,
+      "data_1": "Aircraft",
+      "data_2": "Aircraft",
+      "ipa": "/ˈeəkrɑːft/"
+    },
+    {
+      "sl_id": 29,
+      "data_1": "Analysis",
+      "data_2": "Analyses",
+      "ipa": "/əˈnæləsɪs/"
+    },
+    {
+      "sl_id": 30,
+      "data_1": "Basis",
+      "data_2": "Bases",
+      "ipa": "/ˈbeɪsɪs/"
+    },
+    {
+      "sl_id": 31,
+      "data_1": "Crisis",
+      "data_2": "Crises",
+      "ipa": "/ˈkraɪsɪs/"
+    },
+    {
+      "sl_id": 32,
+      "data_1": "Thesis",
+      "data_2": "Theses",
+      "ipa": "/ˈθiːsɪs/"
+    },
+    {
+      "sl_id": 33,
+      "data_1": "Phenomenon",
+      "data_2": "Phenomena",
+      "ipa": "/fəˈnɒmɪnən/"
+    },
+    {
+      "sl_id": 34,
+      "data_1": "Criterion",
+      "data_2": "Criteria",
+      "ipa": "/kraɪˈtɪəriən/"
+    },
+    {
+      "sl_id": 35,
+      "data_1": "Datum",
+      "data_2": "Data",
+      "ipa": "/ˈdeɪtəm/"
+    },
+    {
+      "sl_id": 36,
+      "data_1": "Medium",
+      "data_2": "Media",
+      "ipa": "/ˈmiːdiəm/"
+    },
+    {
+      "sl_id": 37,
+      "data_1": "Radius",
+      "data_2": "Radii",
+      "ipa": "/ˈreɪdiəs/"
+    },
+    {
+      "sl_id": 38,
+      "data_1": "Fungus",
+      "data_2": "Fungi",
+      "ipa": "/ˈfʌŋɡəs/"
+    },
+    {
+      "sl_id": 39,
+      "data_1": "Cactus",
+      "data_2": "Cacti",
+      "ipa": "/ˈkæktəs/"
+    },
+    {
+      "sl_id": 40,
+      "data_1": "Alumnus",
+      "data_2": "Alumni",
+      "ipa": "/əˈlʌmnəs/"
+    },
+    {
+      "sl_id": 41,
+      "data_1": "One",
+      "data_2": "First",
+      "ipa": "/wʌn/"
+    },
+    {
+      "sl_id": 42,
+      "data_1": "Two",
+      "data_2": "Second",
+      "ipa": "/tuː/"
+    },
+    {
+      "sl_id": 43,
+      "data_1": "Three",
+      "data_2": "Third",
+      "ipa": "/θriː/"
+    },
+    {
+      "sl_id": 44,
+      "data_1": "Four",
+      "data_2": "Fourth",
+      "ipa": "/fɔː/"
+    },
+    {
+      "sl_id": 45,
+      "data_1": "Five",
+      "data_2": "Fifth",
+      "ipa": "/faɪv/"
+    },
+    {
+      "sl_id": 46,
+      "data_1": "Six",
+      "data_2": "Sixth",
+      "ipa": "/sɪks/"
+    },
+    {
+      "sl_id": 47,
+      "data_1": "Seven",
+      "data_2": "Seventh",
+      "ipa": "/ˈsevən/"
+    },
+    {
+      "sl_id": 48,
+      "data_1": "Eight",
+      "data_2": "Eighth",
+      "ipa": "/eɪt/"
+    },
+    {
+      "sl_id": 49,
+      "data_1": "Nine",
+      "data_2": "Ninth",
+      "ipa": "/naɪn/"
+    },
+    {
+      "sl_id": 50,
+      "data_1": "Ten",
+      "data_2": "Tenth",
+      "ipa": "/ten/"
+    }
+  ]
+}
