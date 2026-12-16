@@ -1,4 +1,11 @@
 {
+  "schemaVersion": "1.0.0",
+  "manifestId": "learningen_natural_world",
+  "world": {
+    "worldId": "natural_world",
+    "layout": "vertical",
+    "visualStyle": "hybrid_2_5d"
+  },
   "versions": [
     {
       "version": 1,
@@ -14,6 +21,43 @@
       "version": 3,
       "title": "Level 3 - Grammar Core",
       "url": "versions/v_3.json"
+    }
+  ],
+  "islands": [
+    {
+      "islandId": "island_01",
+      "order": 1,
+      "name": "Green Meadow",
+      "visualId": "meadow",
+      "levelIds": ["level_001", "level_002", "level_003", "level_004", "level_005"]
+    },
+    {
+      "islandId": "island_02",
+      "order": 2,
+      "name": "Forest Valley",
+      "visualId": "forest",
+      "levelIds": ["level_006", "level_007", "level_008"]
+    },
+    {
+      "islandId": "island_03",
+      "order": 3,
+      "name": "Riverland",
+      "visualId": "river",
+      "levelIds": ["level_009", "level_010", "level_011", "level_012"]
+    },
+    {
+      "islandId": "island_04",
+      "order": 4,
+      "name": "Highland",
+      "visualId": "highland",
+      "levelIds": ["level_013", "level_014", "level_015"]
+    },
+    {
+      "islandId": "island_05",
+      "order": 5,
+      "name": "Coastal Delta",
+      "visualId": "delta",
+      "levelIds": ["level_016", "level_017", "level_018", "level_019", "level_020"]
     }
   ]
 }
