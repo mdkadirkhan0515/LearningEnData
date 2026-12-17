@@ -1,26 +1,64 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "2.0.0",
   "manifestId": "learningen_natural_world",
+  "title": "LearningEn World & Format Manifest (V4)",
   "world": {
     "worldId": "natural_world",
     "layout": "vertical",
-    "visualStyle": "hybrid_2_5d"
+    "visualStyle": "monochrome_2_5d"
   },
+  "learningFormats": [
+    {
+      "lesson_id": 1,
+      "formatId": "verb_forms",
+      "title": "Verb Forms",
+      "subtitleBn": "ক্রিয়ার রূপ",
+      "uiColumns": ["SL", "Present", "Past", "Past Participle"],
+      "dataColumns": ["data_1", "data_2", "data_3"],
+      "ttsColumns": ["text_1", "text_2", "text_3"]
+    },
+    {
+      "lesson_id": 2,
+      "formatId": "degree_of_comparison",
+      "title": "Degree of Comparison",
+      "subtitleBn": "তুলনার মাত্রা",
+      "uiColumns": ["SL", "Positive", "Superlative", "Comparative"],
+      "dataColumns": ["data_1", "data_2", "data_3"],
+      "ttsColumns": ["text_1", "text_2", "text_3"]
+    },
+    {
+      "lesson_id": 3,
+      "formatId": "number",
+      "title": "Number",
+      "subtitleBn": "বচন",
+      "uiColumns": ["SL", "Singular", "Plural"],
+      "dataColumns": ["data_1", "data_2"],
+      "ttsColumns": ["text_1", "text_2"]
+    },
+    {
+      "lesson_id": 4,
+      "formatId": "prefix_and_suffix",
+      "title": "Prefix & Suffix",
+      "subtitleBn": "উপসর্গ ও প্রত্যয়",
+      "uiColumns": ["SL", "Root Word", "Prefix", "Suffix"],
+      "dataColumns": ["data_1", "data_2", "data_3"],
+      "ttsColumns": ["text_1", "text_2", "text_3"]
+    },
+    {
+      "lesson_id": 5,
+      "formatId": "synonyms_and_antonyms",
+      "title": "Synonyms & Antonyms",
+      "subtitleBn": "সমার্থক ও বিপরীতার্থক শব্দ",
+      "uiColumns": ["SL", "Root Word", "Synonyms", "Antonyms"],
+      "dataColumns": ["data_1", "data_2", "data_3"],
+      "ttsColumns": ["text_1", "text_2", "text_3"]
+    }
+  ],
   "versions": [
     {
       "version": 1,
-      "title": "Level 1 - Basics",
-      "url": "versions/v_1.json"
-    },
-    {
-      "version": 2,
-      "title": "Level 2 - Daily Use",
-      "url": "versions/v_2.json"
-    },
-    {
-      "version": 3,
-      "title": "Level 3 - Grammar Core",
-      "url": "versions/v_3.json"
+      "title": "Version 1 - Green Meadow Foundations",
+      "indexUrl": "versions/v_1/index.json"
     }
   ],
   "islands": [
@@ -29,7 +67,44 @@
       "order": 1,
       "name": "Green Meadow",
       "visualId": "meadow",
-      "levelIds": ["level_001", "level_002", "level_003", "level_004", "level_005"]
+      "levelIds": ["level_001", "level_002", "level_003", "level_004", "level_005"],
+      "levels": [
+        {
+          "levelId": "level_001",
+          "label": "Level 1",
+          "version": 1,
+          "url": "versions/v_1/level_1.json",
+          "prerequisiteLevelIds": []
+        },
+        {
+          "levelId": "level_002",
+          "label": "Level 2",
+          "version": 1,
+          "url": "versions/v_1/level_2.json",
+          "prerequisiteLevelIds": ["level_001"]
+        },
+        {
+          "levelId": "level_003",
+          "label": "Level 3",
+          "version": 1,
+          "url": "versions/v_1/level_3.json",
+          "prerequisiteLevelIds": ["level_002"]
+        },
+        {
+          "levelId": "level_004",
+          "label": "Level 4",
+          "version": 1,
+          "url": "versions/v_1/level_4.json",
+          "prerequisiteLevelIds": ["level_003"]
+        },
+        {
+          "levelId": "level_005",
+          "label": "Level 5",
+          "version": 1,
+          "url": "versions/v_1/level_5.json",
+          "prerequisiteLevelIds": ["level_004"]
+        }
+      ]
     },
     {
       "islandId": "island_02",
