@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "2.0.0",
+  "version": 1,
+  "levelId": "level_001",
+  "islandId": "island_01",
+  "title": "Level 1 - Core Everyday Forms",
+  "items": [
+    {
+      "lesson_id": 1,
+      "sl_id": 1,
+      "data_1": "Go — যাওয়া",
+      "data_2": "Went — গিয়েছিল",
+      "data_3": "Gone — গিয়েছে",
+      "text_1": "Go",
+      "text_2": "Went",
+      "text_3": "Gone"
+    },
+    {
+      "lesson_id": 1,
+      "sl_id": 2,
+      "data_1": "Write — লেখা",
+      "data_2": "Wrote — লিখেছিল",
+      "data_3": "Written — লিখেছে",
+      "text_1": "Write",
+      "text_2": "Wrote",
+      "text_3": "Written"
+    },
+    {
+      "lesson_id": 2,
+      "sl_id": 1,
+      "data_1": "Good — ভালো",
+      "data_2": "Best — সবচেয়ে ভালো",
+      "data_3": "Better — তুলনামূলক ভালো",
+      "text_1": "Good",
+      "text_2": "Best",
+      "text_3": "Better"
+    },
+    {
+      "lesson_id": 2,
+      "sl_id": 2,
+      "data_1": "Tall — লম্বা",
+      "data_2": "Tallest — সবচেয়ে লম্বা",
+      "data_3": "Taller — অধিক লম্বা",
+      "text_1": "Tall",
+      "text_2": "Tallest",
+      "text_3": "Taller"
+    },
+    {
+      "lesson_id": 3,
+      "sl_id": 1,
+      "data_1": "Child — শিশু",
+      "data_2": "Children — শিশুরা",
+      "data_3": null,
+      "text_1": "Child",
+      "text_2": "Children",
+      "text_3": null
+    },
+    {
+      "lesson_id": 3,
+      "sl_id": 2,
+      "data_1": "Book — বই",
+      "data_2": "Books — বইগুলো",
+      "data_3": null,
+      "text_1": "Book",
+      "text_2": "Books",
+      "text_3": null
+    },
+    {
+      "lesson_id": 4,
+      "sl_id": 1,
+      "data_1": "Happy — সুখী",
+      "data_2": "Unhappy — অসুখী",
+      "data_3": "Happiness — সুখ",
+      "text_1": "Happy",
+      "text_2": "Unhappy",
+      "text_3": "Happiness"
+    },
+    {
+      "lesson_id": 4,
+      "sl_id": 2,
+      "data_1": "Kind — দয়ালু",
+      "data_2": "Unkind — নির্দয়",
+      "data_3": "Kindness — দয়া",
+      "text_1": "Kind",
+      "text_2": "Unkind",
+      "text_3": "Kindness"
+    },
+    {
+      "lesson_id": 5,
+      "sl_id": 1,
+      "data_1": "Big — বড়",
+      "data_2": "Large — বিশাল",
+      "data_3": "Small — ছোট",
+      "text_1": "Big",
+      "text_2": "Large",
+      "text_3": "Small"
+    },
+    {
+      "lesson_id": 5,
+      "sl_id": 2,
+      "data_1": "Fast — দ্রুত",
+      "data_2": "Quick — তাড়াতাড়ি",
+      "data_3": "Slow — ধীর",
+      "text_1": "Fast",
+      "text_2": "Quick",
+      "text_3": "Slow"
+    }
+  ]
+}
