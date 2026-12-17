@@ -1,78 +1,18 @@
 {
   "schemaVersion": "2.0.0",
   "version": 1,
-  "title": "Version 1 - Green Meadow Foundations",
-  "islandId": "island_01",
   "formats": [
-    {
-      "lesson_id": 1,
-      "formatId": "verb_forms",
-      "title": "Verb Forms"
-    },
-    {
-      "lesson_id": 2,
-      "formatId": "degree_of_comparison",
-      "title": "Degree of Comparison"
-    },
-    {
-      "lesson_id": 3,
-      "formatId": "number",
-      "title": "Number"
-    },
-    {
-      "lesson_id": 4,
-      "formatId": "prefix_and_suffix",
-      "title": "Prefix & Suffix"
-    },
-    {
-      "lesson_id": 5,
-      "formatId": "synonyms_and_antonyms",
-      "title": "Synonyms & Antonyms"
-    }
+    "verb_forms",
+    "degree_of_comparison",
+    "number",
+    "prefix_and_suffix",
+    "synonyms_and_antonyms"
   ],
   "levels": [
     {
       "levelId": "level_001",
-      "order": 1,
-      "title": "Level 1 - Core Everyday Forms",
       "file": "level_1.json",
-      "prerequisiteLevelIds": []
-    },
-    {
-      "levelId": "level_002",
-      "order": 2,
-      "title": "Level 2 - Common Patterns",
-      "file": "level_2.json",
-      "prerequisiteLevelIds": [
-        "level_001"
-      ]
-    },
-    {
-      "levelId": "level_003",
-      "order": 3,
-      "title": "Level 3 - Everyday Practice",
-      "file": "level_3.json",
-      "prerequisiteLevelIds": [
-        "level_002"
-      ]
-    },
-    {
-      "levelId": "level_004",
-      "order": 4,
-      "title": "Level 4 - Skill Builder",
-      "file": "level_4.json",
-      "prerequisiteLevelIds": [
-        "level_003"
-      ]
-    },
-    {
-      "levelId": "level_005",
-      "order": 5,
-      "title": "Level 5 - Review Challenge",
-      "file": "level_5.json",
-      "prerequisiteLevelIds": [
-        "level_004"
-      ]
+      "title": "Level 1"
     }
   ]
 }
