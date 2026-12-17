@@ -13,6 +13,26 @@
       "levelId": "level_001",
       "file": "level_1.json",
       "title": "Level 1"
+    },
+    {
+      "levelId": "level_002",
+      "file": "level_2.json",
+      "title": "Level 2"
+    },
+    {
+      "levelId": "level_003",
+      "file": "level_3.json",
+      "title": "Level 3"
+    },
+    {
+      "levelId": "level_004",
+      "file": "level_4.json",
+      "title": "Level 4"
+    },
+    {
+      "levelId": "level_005",
+      "file": "level_5.json",
+      "title": "Level 5"
     }
   ]
 }
