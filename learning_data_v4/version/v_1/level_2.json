@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "2.0.0",
+  "version": 1,
+  "levelId": "level_002",
+  "islandId": "island_01",
+  "title": "Level 2 - Common Patterns",
+  "items": [
+    {
+      "lesson_id": 1,
+      "sl_id": 1,
+      "data_1": "Speak — কথা বলা",
+      "data_2": "Spoke — কথা বলেছিল",
+      "data_3": "Spoken — কথা বলেছে",
+      "text_1": "Speak",
+      "text_2": "Spoke",
+      "text_3": "Spoken"
+    },
+    {
+      "lesson_id": 1,
+      "sl_id": 2,
+      "data_1": "Speak — কথা বলা",
+      "data_2": "Spoke — কথা বলেছিল",
+      "data_3": "Spoken — কথা বলেছে",
+      "text_1": "Speak",
+      "text_2": "Spoke",
+      "text_3": "Spoken"
+    },
+    {
+      "lesson_id": 2,
+      "sl_id": 1,
+      "data_1": "Strong — শক্তিশালী",
+      "data_2": "Strongest — সবচেয়ে শক্তিশালী",
+      "data_3": "Stronger — বেশি শক্তিশালী",
+      "text_1": "Strong",
+      "text_2": "Strongest",
+      "text_3": "Stronger"
+    },
+    {
+      "lesson_id": 2,
+      "sl_id": 2,
+      "data_1": "Strong — শক্তিশালী",
+      "data_2": "Strongest — সবচেয়ে শক্তিশালী",
+      "data_3": "Stronger — বেশি শক্তিশালী",
+      "text_1": "Strong",
+      "text_2": "Strongest",
+      "text_3": "Stronger"
+    },
+    {
+      "lesson_id": 3,
+      "sl_id": 1,
+      "data_1": "Leaf — পাতা",
+      "data_2": "Leaves — পাতাগুলো",
+      "data_3": null,
+      "text_1": "Leaf",
+      "text_2": "Leaves",
+      "text_3": null
+    },
+    {
+      "lesson_id": 3,
+      "sl_id": 2,
+      "data_1": "Leaf — পাতা",
+      "data_2": "Leaves — পাতাগুলো",
+      "data_3": null,
+      "text_1": "Leaf",
+      "text_2": "Leaves",
+      "text_3": null
+    },
+    {
+      "lesson_id": 4,
+      "sl_id": 1,
+      "data_1": "Care — যত্ন",
+      "data_2": "Uncaring — উদাসীন",
+      "data_3": "Careful — যত্নবান",
+      "text_1": "Care",
+      "text_2": "Uncaring",
+      "text_3": "Careful"
+    },
+    {
+      "lesson_id": 4,
+      "sl_id": 2,
+      "data_1": "Care — যত্ন",
+      "data_2": "Uncaring — উদাসীন",
+      "data_3": "Careful — যত্নবান",
+      "text_1": "Care",
+      "text_2": "Uncaring",
+      "text_3": "Careful"
+    },
+    {
+      "lesson_id": 5,
+      "sl_id": 1,
+      "data_1": "Bright — উজ্জ্বল",
+      "data_2": "Shiny — চকচকে",
+      "data_3": "Dark — অন্ধকার",
+      "text_1": "Bright",
+      "text_2": "Shiny",
+      "text_3": "Dark"
+    },
+    {
+      "lesson_id": 5,
+      "sl_id": 2,
+      "data_1": "Bright — উজ্জ্বল",
+      "data_2": "Shiny — চকচকে",
+      "data_3": "Dark — অন্ধকার",
+      "text_1": "Bright",
+      "text_2": "Shiny",
+      "text_3": "Dark"
+    }
+  ]
+}
