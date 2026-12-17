@@ -1,8 +1,7 @@
 {
   "schemaVersion": "2.0.0",
-  "manifestId": "learningen_natural_world_sample",
-  "title": "LearningEn Sample World Manifest",
-  "baseUrl": "https://raw.githubusercontent.com/mdkadirkhan0515/LearningEnData/main/learning_data_v4",
+  "manifestId": "learningen_v4",
+  "title": "LearningEn V4",
   "world": {
     "worldId": "natural_world",
     "layout": "vertical",
@@ -98,7 +97,7 @@
       "lesson_id": 5,
       "formatId": "synonyms_and_antonyms",
       "title": "Synonyms & Antonyms",
-      "subtitleBn": "সমার্থক ও বিপরীতার্থক শব্দ",
+      "subtitleBn": "সমার্থক ও বিপরীতার্থক",
       "uiColumns": [
         "SL",
         "Root Word",
@@ -120,7 +119,7 @@
   "versions": [
     {
       "version": 1,
-      "title": "Version 1 - Green Meadow Foundations",
+      "title": "Version 1",
       "indexUrl": "versions/v_1/index.json"
     }
   ],
@@ -131,11 +130,7 @@
       "name": "Green Meadow",
       "visualId": "meadow",
       "levelIds": [
-        "level_001",
-        "level_002",
-        "level_003",
-        "level_004",
-        "level_005"
+        "level_001"
       ],
       "levels": [
         {
@@ -143,105 +138,9 @@
           "label": "Level 1",
           "version": 1,
           "url": "versions/v_1/level_1.json",
-          "prerequisites": [],
           "prerequisiteLevelIds": []
-        },
-        {
-          "levelId": "level_002",
-          "label": "Level 2",
-          "version": 2,
-          "url": "versions/v_1/level_2.json",
-          "prerequisites": [
-            "level_001"
-          ],
-          "prerequisiteLevelIds": [
-            "level_001"
-          ]
-        },
-        {
-          "levelId": "level_003",
-          "label": "Level 3",
-          "version": 3,
-          "url": "versions/v_1/level_3.json",
-          "prerequisites": [
-            "level_002"
-          ],
-          "prerequisiteLevelIds": [
-            "level_002"
-          ]
-        },
-        {
-          "levelId": "level_004",
-          "label": "Level 4",
-          "version": 4,
-          "url": "versions/v_1/level_4.json",
-          "prerequisites": [
-            "level_003"
-          ],
-          "prerequisiteLevelIds": [
-            "level_003"
-          ]
-        },
-        {
-          "levelId": "level_005",
-          "label": "Level 5",
-          "version": 5,
-          "url": "versions/v_1/level_5.json",
-          "prerequisites": [
-            "level_004"
-          ],
-          "prerequisiteLevelIds": [
-            "level_004"
-          ]
         }
-      ]
-    },
-    {
-      "islandId": "island_02",
-      "order": 2,
-      "name": "Forest Valley",
-      "visualId": "forest",
-      "levelIds": [
-        "level_006",
-        "level_007",
-        "level_008"
-      ]
-    },
-    {
-      "islandId": "island_03",
-      "order": 3,
-      "name": "Riverland",
-      "visualId": "river",
-      "levelIds": [
-        "level_009",
-        "level_010",
-        "level_011",
-        "level_012"
-      ]
-    },
-    {
-      "islandId": "island_04",
-      "order": 4,
-      "name": "Highland",
-      "visualId": "highland",
-      "levelIds": [
-        "level_013",
-        "level_014",
-        "level_015"
-      ]
-    },
-    {
-      "islandId": "island_05",
-      "order": 5,
-      "name": "Coastal Delta",
-      "visualId": "delta",
-      "levelIds": [
-        "level_016",
-        "level_017",
-        "level_018",
-        "level_019",
-        "level_020"
       ]
     }
   ]
-    }
+}
