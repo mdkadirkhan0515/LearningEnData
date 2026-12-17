@@ -1,7 +1,8 @@
 {
   "schemaVersion": "2.0.0",
-  "manifestId": "learningen_natural_world",
-  "title": "LearningEn World & Format Manifest (V4)",
+  "manifestId": "learningen_natural_world_sample",
+  "title": "LearningEn Sample World Manifest",
+  "baseUrl": "https://raw.githubusercontent.com/mdkadirkhan0515/LearningEnData/main/learning_data_v4",
   "world": {
     "worldId": "natural_world",
     "layout": "vertical",
@@ -13,45 +14,107 @@
       "formatId": "verb_forms",
       "title": "Verb Forms",
       "subtitleBn": "ক্রিয়ার রূপ",
-      "uiColumns": ["SL", "Present", "Past", "Past Participle"],
-      "dataColumns": ["data_1", "data_2", "data_3"],
-      "ttsColumns": ["text_1", "text_2", "text_3"]
+      "uiColumns": [
+        "SL",
+        "Present",
+        "Past",
+        "Past Participle"
+      ],
+      "dataColumns": [
+        "data_1",
+        "data_2",
+        "data_3"
+      ],
+      "ttsColumns": [
+        "text_1",
+        "text_2",
+        "text_3"
+      ]
     },
     {
       "lesson_id": 2,
       "formatId": "degree_of_comparison",
       "title": "Degree of Comparison",
       "subtitleBn": "তুলনার মাত্রা",
-      "uiColumns": ["SL", "Positive", "Superlative", "Comparative"],
-      "dataColumns": ["data_1", "data_2", "data_3"],
-      "ttsColumns": ["text_1", "text_2", "text_3"]
+      "uiColumns": [
+        "SL",
+        "Positive",
+        "Superlative",
+        "Comparative"
+      ],
+      "dataColumns": [
+        "data_1",
+        "data_2",
+        "data_3"
+      ],
+      "ttsColumns": [
+        "text_1",
+        "text_2",
+        "text_3"
+      ]
     },
     {
       "lesson_id": 3,
       "formatId": "number",
       "title": "Number",
       "subtitleBn": "বচন",
-      "uiColumns": ["SL", "Singular", "Plural"],
-      "dataColumns": ["data_1", "data_2"],
-      "ttsColumns": ["text_1", "text_2"]
+      "uiColumns": [
+        "SL",
+        "Singular",
+        "Plural"
+      ],
+      "dataColumns": [
+        "data_1",
+        "data_2"
+      ],
+      "ttsColumns": [
+        "text_1",
+        "text_2"
+      ]
     },
     {
       "lesson_id": 4,
       "formatId": "prefix_and_suffix",
       "title": "Prefix & Suffix",
       "subtitleBn": "উপসর্গ ও প্রত্যয়",
-      "uiColumns": ["SL", "Root Word", "Prefix", "Suffix"],
-      "dataColumns": ["data_1", "data_2", "data_3"],
-      "ttsColumns": ["text_1", "text_2", "text_3"]
+      "uiColumns": [
+        "SL",
+        "Root Word",
+        "Prefix",
+        "Suffix"
+      ],
+      "dataColumns": [
+        "data_1",
+        "data_2",
+        "data_3"
+      ],
+      "ttsColumns": [
+        "text_1",
+        "text_2",
+        "text_3"
+      ]
     },
     {
       "lesson_id": 5,
       "formatId": "synonyms_and_antonyms",
       "title": "Synonyms & Antonyms",
       "subtitleBn": "সমার্থক ও বিপরীতার্থক শব্দ",
-      "uiColumns": ["SL", "Root Word", "Synonyms", "Antonyms"],
-      "dataColumns": ["data_1", "data_2", "data_3"],
-      "ttsColumns": ["text_1", "text_2", "text_3"]
+      "uiColumns": [
+        "SL",
+        "Root Word",
+        "Synonyms",
+        "Antonyms"
+      ],
+      "dataColumns": [
+        "data_1",
+        "data_2",
+        "data_3"
+      ],
+      "ttsColumns": [
+        "text_1",
+        "text_2",
+        "text_3"
+      ]
     }
   ],
   "versions": [
@@ -67,42 +130,69 @@
       "order": 1,
       "name": "Green Meadow",
       "visualId": "meadow",
-      "levelIds": ["level_001", "level_002", "level_003", "level_004", "level_005"],
+      "levelIds": [
+        "level_001",
+        "level_002",
+        "level_003",
+        "level_004",
+        "level_005"
+      ],
       "levels": [
         {
           "levelId": "level_001",
           "label": "Level 1",
           "version": 1,
           "url": "versions/v_1/level_1.json",
+          "prerequisites": [],
           "prerequisiteLevelIds": []
         },
         {
           "levelId": "level_002",
           "label": "Level 2",
-          "version": 1,
+          "version": 2,
           "url": "versions/v_1/level_2.json",
-          "prerequisiteLevelIds": ["level_001"]
+          "prerequisites": [
+            "level_001"
+          ],
+          "prerequisiteLevelIds": [
+            "level_001"
+          ]
         },
         {
           "levelId": "level_003",
           "label": "Level 3",
-          "version": 1,
+          "version": 3,
           "url": "versions/v_1/level_3.json",
-          "prerequisiteLevelIds": ["level_002"]
+          "prerequisites": [
+            "level_002"
+          ],
+          "prerequisiteLevelIds": [
+            "level_002"
+          ]
         },
         {
           "levelId": "level_004",
           "label": "Level 4",
-          "version": 1,
+          "version": 4,
           "url": "versions/v_1/level_4.json",
-          "prerequisiteLevelIds": ["level_003"]
+          "prerequisites": [
+            "level_003"
+          ],
+          "prerequisiteLevelIds": [
+            "level_003"
+          ]
         },
         {
           "levelId": "level_005",
           "label": "Level 5",
-          "version": 1,
+          "version": 5,
           "url": "versions/v_1/level_5.json",
-          "prerequisiteLevelIds": ["level_004"]
+          "prerequisites": [
+            "level_004"
+          ],
+          "prerequisiteLevelIds": [
+            "level_004"
+          ]
         }
       ]
     },
@@ -111,28 +201,47 @@
       "order": 2,
       "name": "Forest Valley",
       "visualId": "forest",
-      "levelIds": ["level_006", "level_007", "level_008"]
+      "levelIds": [
+        "level_006",
+        "level_007",
+        "level_008"
+      ]
     },
     {
       "islandId": "island_03",
       "order": 3,
       "name": "Riverland",
       "visualId": "river",
-      "levelIds": ["level_009", "level_010", "level_011", "level_012"]
+      "levelIds": [
+        "level_009",
+        "level_010",
+        "level_011",
+        "level_012"
+      ]
     },
     {
       "islandId": "island_04",
       "order": 4,
       "name": "Highland",
       "visualId": "highland",
-      "levelIds": ["level_013", "level_014", "level_015"]
+      "levelIds": [
+        "level_013",
+        "level_014",
+        "level_015"
+      ]
     },
     {
       "islandId": "island_05",
       "order": 5,
       "name": "Coastal Delta",
       "visualId": "delta",
-      "levelIds": ["level_016", "level_017", "level_018", "level_019", "level_020"]
+      "levelIds": [
+        "level_016",
+        "level_017",
+        "level_018",
+        "level_019",
+        "level_020"
+      ]
     }
   ]
 }
