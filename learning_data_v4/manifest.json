@@ -120,7 +120,7 @@
     {
       "version": 1,
       "title": "Version 1",
-      "indexUrl": "versions/v_1/index.json"
+      "indexUrl": "version/v_1/index.json"
     }
   ],
   "islands": [
@@ -130,15 +130,55 @@
       "name": "Green Meadow",
       "visualId": "meadow",
       "levelIds": [
-        "level_001"
+        "level_001",
+        "level_002",
+        "level_003",
+        "level_004",
+        "level_005"
       ],
       "levels": [
         {
           "levelId": "level_001",
           "label": "Level 1",
           "version": 1,
-          "url": "versions/v_1/level_1.json",
+          "url": "version/v_1/level_1.json",
           "prerequisiteLevelIds": []
+        },
+        {
+          "levelId": "level_002",
+          "label": "Level 2",
+          "version": 1,
+          "url": "version/v_1/level_2.json",
+          "prerequisiteLevelIds": [
+            "level_001"
+          ]
+        },
+        {
+          "levelId": "level_003",
+          "label": "Level 3",
+          "version": 1,
+          "url": "version/v_1/level_3.json",
+          "prerequisiteLevelIds": [
+            "level_002"
+          ]
+        },
+        {
+          "levelId": "level_004",
+          "label": "Level 4",
+          "version": 1,
+          "url": "version/v_1/level_4.json",
+          "prerequisiteLevelIds": [
+            "level_003"
+          ]
+        },
+        {
+          "levelId": "level_005",
+          "label": "Level 5",
+          "version": 1,
+          "url": "version/v_1/level_5.json",
+          "prerequisiteLevelIds": [
+            "level_004"
+          ]
         }
       ]
     }
