@@ -1,7 +1,8 @@
 {
   "file_id": "daily_l1_01",
+  "level_id": 101,
   "version": 1,
-  "items": [
+  "contents_item": [
     {
       "lessons_item_id": 1,
       "sl_id": 1,
@@ -71,6 +72,36 @@
       "source_1_text": "Fond",
       "source_2_text": "of",
       "source_3_text": "He is fond of music."
+    },
+    {
+      "lessons_item_id": 1,
+      "sl_id": 2,
+      "col_1_value": "Write (লেখা)",
+      "col_2_value": "Wrote (লিখেছিল)",
+      "col_3_value": "Written (লিখিত)",
+      "source_1_text": "Write",
+      "source_2_text": "Wrote",
+      "source_3_text": "Written"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 2,
+      "col_1_value": "Small (ছোট)",
+      "col_2_value": "Smaller (আরও ছোট)",
+      "col_3_value": "Smallest (সবচেয়ে ছোট)",
+      "source_1_text": "Small",
+      "source_2_text": "Smaller",
+      "source_3_text": "Smallest"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 2,
+      "col_1_value": "Begin (শুরু করা)",
+      "col_2_value": "Start (আরম্ভ করা)",
+      "col_3_value": "Finish (শেষ করা)",
+      "source_1_text": "Begin",
+      "source_2_text": "Start",
+      "source_3_text": "Finish"
     }
   ]
 }
