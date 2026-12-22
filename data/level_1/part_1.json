@@ -1,7 +1,7 @@
 {
   "file_id": "lvl1_01",
   "level_id": 1,
-  "version": 1,
+  "version": 2,
   "contents_item": [
     {
       "lessons_item_id": 6,
@@ -14,6 +14,196 @@
       "source_3_text": "I read a book."
     },
     {
+      "lessons_item_id": 6,
+      "sl_id": 2,
+      "col_1_value": "We (আমরা)",
+      "col_2_value": "Personal Pronoun (ব্যক্তিবাচক সর্বনাম)",
+      "col_3_value": "We play together. (আমরা একসঙ্গে খেলি।)",
+      "source_1_text": "We",
+      "source_2_text": "Personal Pronoun",
+      "source_3_text": "We play together."
+    },
+    {
+      "lessons_item_id": 6,
+      "sl_id": 3,
+      "col_1_value": "You (তুমি/আপনি)",
+      "col_2_value": "Personal Pronoun (ব্যক্তিবাচক সর্বনাম)",
+      "col_3_value": "You are kind. (তুমি দয়ালু।)",
+      "source_1_text": "You",
+      "source_2_text": "Personal Pronoun",
+      "source_3_text": "You are kind."
+    },
+    {
+      "lessons_item_id": 6,
+      "sl_id": 4,
+      "col_1_value": "He (সে)",
+      "col_2_value": "Personal Pronoun (ব্যক্তিবাচক সর্বনাম)",
+      "col_3_value": "He is a student. (সে একজন ছাত্র।)",
+      "source_1_text": "He",
+      "source_2_text": "Personal Pronoun",
+      "source_3_text": "He is a student."
+    },
+    {
+      "lessons_item_id": 6,
+      "sl_id": 5,
+      "col_1_value": "She (সে)",
+      "col_2_value": "Personal Pronoun (ব্যক্তিবাচক সর্বনাম)",
+      "col_3_value": "She sings well. (সে ভালো গান গায়।)",
+      "source_1_text": "She",
+      "source_2_text": "Personal Pronoun",
+      "source_3_text": "She sings well."
+    },
+    {
+      "lessons_item_id": 6,
+      "sl_id": 6,
+      "col_1_value": "They (তারা)",
+      "col_2_value": "Personal Pronoun (ব্যক্তিবাচক সর্বনাম)",
+      "col_3_value": "They are friends. (তারা বন্ধু।)",
+      "source_1_text": "They",
+      "source_2_text": "Personal Pronoun",
+      "source_3_text": "They are friends."
+    },
+    {
+      "lessons_item_id": 6,
+      "sl_id": 7,
+      "col_1_value": "It (এটি/ওটি)",
+      "col_2_value": "Personal Pronoun (ব্যক্তিবাচক সর্বনাম)",
+      "col_3_value": "It is a cat. (এটি একটি বিড়াল।)",
+      "source_1_text": "It",
+      "source_2_text": "Personal Pronoun",
+      "source_3_text": "It is a cat."
+    },
+    {
+      "lessons_item_id": 6,
+      "sl_id": 8,
+      "col_1_value": "Me (আমাকে)",
+      "col_2_value": "Object Pronoun (কর্মবাচক সর্বনাম)",
+      "col_3_value": "He called me. (সে আমাকে ডাকল।)",
+      "source_1_text": "Me",
+      "source_2_text": "Object Pronoun",
+      "source_3_text": "He called me."
+    },
+    {
+      "lessons_item_id": 6,
+      "sl_id": 9,
+      "col_1_value": "Us (আমাদের)",
+      "col_2_value": "Object Pronoun (কর্মবাচক সর্বনাম)",
+      "col_3_value": "Teacher helps us. (শিক্ষক আমাদের সাহায্য করেন।)",
+      "source_1_text": "Us",
+      "source_2_text": "Object Pronoun",
+      "source_3_text": "Teacher helps us."
+    },
+    {
+      "lessons_item_id": 6,
+      "sl_id": 10,
+      "col_1_value": "Him (তাকে)",
+      "col_2_value": "Object Pronoun (কর্মবাচক সর্বনাম)",
+      "col_3_value": "I know him. (আমি তাকে চিনি।)",
+      "source_1_text": "Him",
+      "source_2_text": "Object Pronoun",
+      "source_3_text": "I know him."
+    },
+    {
+      "lessons_item_id": 6,
+      "sl_id": 11,
+      "col_1_value": "Her (তাকে)",
+      "col_2_value": "Object Pronoun (কর্মবাচক সর্বনাম)",
+      "col_3_value": "We saw her. (আমরা তাকে দেখেছি।)",
+      "source_1_text": "Her",
+      "source_2_text": "Object Pronoun",
+      "source_3_text": "We saw her."
+    },
+    {
+      "lessons_item_id": 6,
+      "sl_id": 12,
+      "col_1_value": "Them (তাদের)",
+      "col_2_value": "Object Pronoun (কর্মবাচক সর্বনাম)",
+      "col_3_value": "I invited them. (আমি তাদের আমন্ত্রণ জানিয়েছি।)",
+      "source_1_text": "Them",
+      "source_2_text": "Object Pronoun",
+      "source_3_text": "I invited them."
+    },
+    {
+      "lessons_item_id": 6,
+      "sl_id": 13,
+      "col_1_value": "My (আমার)",
+      "col_2_value": "Possessive Determiner (অধিকারসূচক)",
+      "col_3_value": "This is my pen. (এটি আমার কলম।)",
+      "source_1_text": "My",
+      "source_2_text": "Possessive Determiner",
+      "source_3_text": "This is my pen."
+    },
+    {
+      "lessons_item_id": 6,
+      "sl_id": 14,
+      "col_1_value": "Our (আমাদের)",
+      "col_2_value": "Possessive Determiner (অধিকারসূচক)",
+      "col_3_value": "Our school is big. (আমাদের স্কুল বড়।)",
+      "source_1_text": "Our",
+      "source_2_text": "Possessive Determiner",
+      "source_3_text": "Our school is big."
+    },
+    {
+      "lessons_item_id": 6,
+      "sl_id": 15,
+      "col_1_value": "Your (তোমার)",
+      "col_2_value": "Possessive Determiner (অধিকারসূচক)",
+      "col_3_value": "Your bag is blue. (তোমার ব্যাগ নীল।)",
+      "source_1_text": "Your",
+      "source_2_text": "Possessive Determiner",
+      "source_3_text": "Your bag is blue."
+    },
+    {
+      "lessons_item_id": 6,
+      "sl_id": 16,
+      "col_1_value": "His (তার)",
+      "col_2_value": "Possessive Determiner (অধিকারসূচক)",
+      "col_3_value": "His name is Rahim. (তার নাম রহিম।)",
+      "source_1_text": "His",
+      "source_2_text": "Possessive Determiner",
+      "source_3_text": "His name is Rahim."
+    },
+    {
+      "lessons_item_id": 6,
+      "sl_id": 17,
+      "col_1_value": "Their (তাদের)",
+      "col_2_value": "Possessive Determiner (অধিকারসূচক)",
+      "col_3_value": "Their house is new. (তাদের বাড়ি নতুন।)",
+      "source_1_text": "Their",
+      "source_2_text": "Possessive Determiner",
+      "source_3_text": "Their house is new."
+    },
+    {
+      "lessons_item_id": 6,
+      "sl_id": 18,
+      "col_1_value": "Mine (আমারটি)",
+      "col_2_value": "Possessive Pronoun (অধিকারবাচক সর্বনাম)",
+      "col_3_value": "The book is mine. (বইটি আমার।)",
+      "source_1_text": "Mine",
+      "source_2_text": "Possessive Pronoun",
+      "source_3_text": "The book is mine."
+    },
+    {
+      "lessons_item_id": 6,
+      "sl_id": 19,
+      "col_1_value": "Ours (আমাদেরটি)",
+      "col_2_value": "Possessive Pronoun (অধিকারবাচক সর্বনাম)",
+      "col_3_value": "The victory is ours. (জয়টি আমাদের।)",
+      "source_1_text": "Ours",
+      "source_2_text": "Possessive Pronoun",
+      "source_3_text": "The victory is ours."
+    },
+    {
+      "lessons_item_id": 6,
+      "sl_id": 20,
+      "col_1_value": "Yourself (নিজে)",
+      "col_2_value": "Reflexive Pronoun (আত্মবাচক সর্বনাম)",
+      "col_3_value": "Help yourself. (নিজে সাহায্য নাও।)",
+      "source_1_text": "Yourself",
+      "source_2_text": "Reflexive Pronoun",
+      "source_3_text": "Help yourself."
+    },
+    {
       "lessons_item_id": 8,
       "sl_id": 1,
       "col_1_value": "Dhaka (ঢাকা)",
@@ -24,13 +214,393 @@
       "source_3_text": "Dhaka is a big city."
     },
     {
+      "lessons_item_id": 8,
+      "sl_id": 2,
+      "col_1_value": "Rahim (রহিম)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "Rahim is my friend. (রহিম আমার বন্ধু।)",
+      "source_1_text": "Rahim",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "Rahim is my friend."
+    },
+    {
+      "lessons_item_id": 8,
+      "sl_id": 3,
+      "col_1_value": "Bangladesh (বাংলাদেশ)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "Bangladesh is beautiful. (বাংলাদেশ সুন্দর।)",
+      "source_1_text": "Bangladesh",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "Bangladesh is beautiful."
+    },
+    {
+      "lessons_item_id": 8,
+      "sl_id": 4,
+      "col_1_value": "Asia (এশিয়া)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "Asia is a large continent. (এশিয়া বড় মহাদেশ।)",
+      "source_1_text": "Asia",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "Asia is a large continent."
+    },
+    {
+      "lessons_item_id": 8,
+      "sl_id": 5,
+      "col_1_value": "Padma (পদ্মা)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "The Padma is a river. (পদ্মা একটি নদী।)",
+      "source_1_text": "Padma",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "The Padma is a river."
+    },
+    {
+      "lessons_item_id": 8,
+      "sl_id": 6,
+      "col_1_value": "Monday (সোমবার)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "Monday is a school day. (সোমবার স্কুলের দিন।)",
+      "source_1_text": "Monday",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "Monday is a school day."
+    },
+    {
+      "lessons_item_id": 8,
+      "sl_id": 7,
+      "col_1_value": "January (জানুয়ারি)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "January is the first month. (জানুয়ারি প্রথম মাস।)",
+      "source_1_text": "January",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "January is the first month."
+    },
+    {
+      "lessons_item_id": 8,
+      "sl_id": 8,
+      "col_1_value": "English (ইংরেজি)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "I learn English. (আমি ইংরেজি শিখি।)",
+      "source_1_text": "English",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "I learn English."
+    },
+    {
+      "lessons_item_id": 8,
+      "sl_id": 9,
+      "col_1_value": "Nile (নীল নদ)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "The Nile is a long river. (নীল নদ দীর্ঘ নদী।)",
+      "source_1_text": "Nile",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "The Nile is a long river."
+    },
+    {
+      "lessons_item_id": 8,
+      "sl_id": 10,
+      "col_1_value": "Asia (এশিয়া)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "Many countries are in Asia. (এশিয়ায় অনেক দেশ আছে।)",
+      "source_1_text": "Asia",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "Many countries are in Asia."
+    },
+    {
+      "lessons_item_id": 8,
+      "sl_id": 11,
+      "col_1_value": "Karim (করিম)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "Karim reads daily. (করিম প্রতিদিন পড়ে।)",
+      "source_1_text": "Karim",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "Karim reads daily."
+    },
+    {
+      "lessons_item_id": 8,
+      "sl_id": 12,
+      "col_1_value": "Chittagong (চট্টগ্রাম)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "Chittagong is a port city. (চট্টগ্রাম বন্দরনগরী।)",
+      "source_1_text": "Chittagong",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "Chittagong is a port city."
+    },
+    {
+      "lessons_item_id": 8,
+      "sl_id": 13,
+      "col_1_value": "Sunday (রবিবার)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "Sunday is a holiday. (রবিবার ছুটির দিন।)",
+      "source_1_text": "Sunday",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "Sunday is a holiday."
+    },
+    {
+      "lessons_item_id": 8,
+      "sl_id": 14,
+      "col_1_value": "April (এপ্রিল)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "April comes after March. (মার্চের পরে এপ্রিল আসে।)",
+      "source_1_text": "April",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "April comes after March."
+    },
+    {
+      "lessons_item_id": 8,
+      "sl_id": 15,
+      "col_1_value": "Sundarbans (সুন্দরবন)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "The Sundarbans is famous. (সুন্দরবন বিখ্যাত।)",
+      "source_1_text": "Sundarbans",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "The Sundarbans is famous."
+    },
+    {
+      "lessons_item_id": 8,
+      "sl_id": 16,
+      "col_1_value": "Eid (ঈদ)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "Eid is a festival. (ঈদ একটি উৎসব।)",
+      "source_1_text": "Eid",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "Eid is a festival."
+    },
+    {
+      "lessons_item_id": 8,
+      "sl_id": 17,
+      "col_1_value": "Asia (এশিয়া)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "Asia has many people. (এশিয়ায় অনেক মানুষ বাস করে।)",
+      "source_1_text": "Asia",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "Asia has many people."
+    },
+    {
+      "lessons_item_id": 8,
+      "sl_id": 18,
+      "col_1_value": "Jamuna (যমুনা)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "The Jamuna is a river. (যমুনা একটি নদী।)",
+      "source_1_text": "Jamuna",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "The Jamuna is a river."
+    },
+    {
+      "lessons_item_id": 8,
+      "sl_id": 19,
+      "col_1_value": "Mina (মিনা)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "Mina is a good student. (মিনা ভালো ছাত্রী।)",
+      "source_1_text": "Mina",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "Mina is a good student."
+    },
+    {
+      "lessons_item_id": 8,
+      "sl_id": 20,
+      "col_1_value": "Bangla (বাংলা)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "Bangla is our language. (বাংলা আমাদের ভাষা।)",
+      "source_1_text": "Bangla",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "Bangla is our language."
+    },
+    {
       "lessons_item_id": 9,
       "sl_id": 1,
       "col_1_value": "Indefinite Article (অনির্দিষ্ট পদাশ্রিত নির্দেশক)",
-      "col_2_value": "A, An — He has an umbrella. (তার একটি ছাতা আছে।)",
-      "col_3_value": null,
+      "col_2_value": "A — a book (একটি বই)",
+      "col_3_value": "An — an apple (একটি আপেল)",
       "source_1_text": "Indefinite Article",
-      "source_2_text": "A, An. He has an umbrella.",
+      "source_2_text": "A — a book",
+      "source_3_text": "An — an apple"
+    },
+    {
+      "lessons_item_id": 9,
+      "sl_id": 2,
+      "col_1_value": "A",
+      "col_2_value": "A cat is an animal. (একটি বিড়াল প্রাণী।)",
+      "col_3_value": null,
+      "source_1_text": "A",
+      "source_2_text": "A cat is an animal.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 9,
+      "sl_id": 3,
+      "col_1_value": "An",
+      "col_2_value": "An egg is white. (একটি ডিম সাদা।)",
+      "col_3_value": null,
+      "source_1_text": "An",
+      "source_2_text": "An egg is white.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 9,
+      "sl_id": 4,
+      "col_1_value": "A",
+      "col_2_value": "He is a teacher. (তিনি একজন শিক্ষক।)",
+      "col_3_value": null,
+      "source_1_text": "A",
+      "source_2_text": "He is a teacher.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 9,
+      "sl_id": 5,
+      "col_1_value": "An",
+      "col_2_value": "She ate an orange. (সে একটি কমলা খেল।)",
+      "col_3_value": null,
+      "source_1_text": "An",
+      "source_2_text": "She ate an orange.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 9,
+      "sl_id": 6,
+      "col_1_value": "A",
+      "col_2_value": "I saw a bird. (আমি একটি পাখি দেখেছি।)",
+      "col_3_value": null,
+      "source_1_text": "A",
+      "source_2_text": "I saw a bird.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 9,
+      "sl_id": 7,
+      "col_1_value": "An",
+      "col_2_value": "It is an umbrella. (এটি একটি ছাতা।)",
+      "col_3_value": null,
+      "source_1_text": "An",
+      "source_2_text": "It is an umbrella.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 9,
+      "sl_id": 8,
+      "col_1_value": "A",
+      "col_2_value": "There is a pen. (সেখানে একটি কলম আছে।)",
+      "col_3_value": null,
+      "source_1_text": "A",
+      "source_2_text": "There is a pen.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 9,
+      "sl_id": 9,
+      "col_1_value": "An",
+      "col_2_value": "He is an honest man. (তিনি একজন সৎ মানুষ।)",
+      "col_3_value": null,
+      "source_1_text": "An",
+      "source_2_text": "He is an honest man.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 9,
+      "sl_id": 10,
+      "col_1_value": "A",
+      "col_2_value": "She has a bag. (তার একটি ব্যাগ আছে।)",
+      "col_3_value": null,
+      "source_1_text": "A",
+      "source_2_text": "She has a bag.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 9,
+      "sl_id": 11,
+      "col_1_value": "An",
+      "col_2_value": "This is an old house. (এটি একটি পুরোনো বাড়ি।)",
+      "col_3_value": null,
+      "source_1_text": "An",
+      "source_2_text": "This is an old house.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 9,
+      "sl_id": 12,
+      "col_1_value": "A",
+      "col_2_value": "I need a glass. (আমার একটি গ্লাস দরকার।)",
+      "col_3_value": null,
+      "source_1_text": "A",
+      "source_2_text": "I need a glass.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 9,
+      "sl_id": 13,
+      "col_1_value": "An",
+      "col_2_value": "He saw an elephant. (সে একটি হাতি দেখেছিল।)",
+      "col_3_value": null,
+      "source_1_text": "An",
+      "source_2_text": "He saw an elephant.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 9,
+      "sl_id": 14,
+      "col_1_value": "A",
+      "col_2_value": "A dog is faithful. (কুকুর বিশ্বস্ত।)",
+      "col_3_value": null,
+      "source_1_text": "A",
+      "source_2_text": "A dog is faithful.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 9,
+      "sl_id": 15,
+      "col_1_value": "An",
+      "col_2_value": "An hour is sixty minutes. (এক ঘণ্টা ষাট মিনিট।)",
+      "col_3_value": null,
+      "source_1_text": "An",
+      "source_2_text": "An hour is sixty minutes.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 9,
+      "sl_id": 16,
+      "col_1_value": "A",
+      "col_2_value": "She bought a dress. (সে একটি পোশাক কিনেছে।)",
+      "col_3_value": null,
+      "source_1_text": "A",
+      "source_2_text": "She bought a dress.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 9,
+      "sl_id": 17,
+      "col_1_value": "An",
+      "col_2_value": "It was an interesting story. (এটি মজার গল্প ছিল।)",
+      "col_3_value": null,
+      "source_1_text": "An",
+      "source_2_text": "It was an interesting story.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 9,
+      "sl_id": 18,
+      "col_1_value": "A",
+      "col_2_value": "He lives in a village. (সে একটি গ্রামে থাকে।)",
+      "col_3_value": null,
+      "source_1_text": "A",
+      "source_2_text": "He lives in a village.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 9,
+      "sl_id": 19,
+      "col_1_value": "An",
+      "col_2_value": "I have an idea. (আমার একটি ধারণা আছে।)",
+      "col_3_value": null,
+      "source_1_text": "An",
+      "source_2_text": "I have an idea.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 9,
+      "sl_id": 20,
+      "col_1_value": "A",
+      "col_2_value": "Please give me a cup. (আমাকে একটি কাপ দিন।)",
+      "col_3_value": null,
+      "source_1_text": "A",
+      "source_2_text": "Please give me a cup.",
       "source_3_text": null
     },
     {
@@ -44,14 +614,395 @@
       "source_3_text": "His"
     },
     {
+      "lessons_item_id": 13,
+      "sl_id": 2,
+      "col_1_value": "She (সে - কর্তা)",
+      "col_2_value": "Her (তাকে - কর্ম)",
+      "col_3_value": "Hers (তারটি - অধিকার)",
+      "source_1_text": "She",
+      "source_2_text": "Her",
+      "source_3_text": "Hers"
+    },
+    {
+      "lessons_item_id": 13,
+      "sl_id": 3,
+      "col_1_value": "I (আমি - কর্তা)",
+      "col_2_value": "Me (আমাকে - কর্ম)",
+      "col_3_value": "Mine (আমারটি - অধিকার)",
+      "source_1_text": "I",
+      "source_2_text": "Me",
+      "source_3_text": "Mine"
+        },
+    {
+      "lessons_item_id": 13,
+      "sl_id": 4,
+      "col_1_value": "We (আমরা - কর্তা)",
+      "col_2_value": "Us (আমাদের - কর্ম)",
+      "col_3_value": "Ours (আমাদেরটি - অধিকার)",
+      "source_1_text": "We",
+      "source_2_text": "Us",
+      "source_3_text": "Ours"
+    },
+    {
+      "lessons_item_id": 13,
+      "sl_id": 5,
+      "col_1_value": "They (তারা - কর্তা)",
+      "col_2_value": "Them (তাদের - কর্ম)",
+      "col_3_value": "Theirs (তাদেরটি - অধিকার)",
+      "source_1_text": "They",
+      "source_2_text": "Them",
+      "source_3_text": "Theirs"
+    },
+    {
+      "lessons_item_id": 13,
+      "sl_id": 6,
+      "col_1_value": "You (তুমি - কর্তা)",
+      "col_2_value": "You (তোমাকে - কর্ম)",
+      "col_3_value": "Yours (তোমারটি - অধিকার)",
+      "source_1_text": "You",
+      "source_2_text": "You",
+      "source_3_text": "Yours"
+    },
+    {
+      "lessons_item_id": 13,
+      "sl_id": 7,
+      "col_1_value": "It (এটি - কর্তা)",
+      "col_2_value": "It (এটিকে - কর্ম)",
+      "col_3_value": "Its (এর - সম্বন্ধ)",
+      "source_1_text": "It",
+      "source_2_text": "It",
+      "source_3_text": "Its"
+    },
+    {
+      "lessons_item_id": 13,
+      "sl_id": 8,
+      "col_1_value": "Rahim (রহিম)",
+      "col_2_value": "Rahim (রহিমকে)",
+      "col_3_value": "Rahim's (রহিমের)",
+      "source_1_text": "Rahim",
+      "source_2_text": "Rahim",
+      "source_3_text": "Rahim's"
+    },
+    {
+      "lessons_item_id": 13,
+      "sl_id": 9,
+      "col_1_value": "The boy (ছেলেটি)",
+      "col_2_value": "The boy (ছেলেটিকে)",
+      "col_3_value": "The boy's (ছেলেটির)",
+      "source_1_text": "The boy",
+      "source_2_text": "The boy",
+      "source_3_text": "The boy's"
+    },
+    {
+      "lessons_item_id": 13,
+      "sl_id": 10,
+      "col_1_value": "The girl (মেয়েটি)",
+      "col_2_value": "The girl (মেয়েটিকে)",
+      "col_3_value": "The girl's (মেয়েটির)",
+      "source_1_text": "The girl",
+      "source_2_text": "The girl",
+      "source_3_text": "The girl's"
+    },
+    {
+      "lessons_item_id": 13,
+      "sl_id": 11,
+      "col_1_value": "My father (আমার বাবা)",
+      "col_2_value": "My father (আমার বাবাকে)",
+      "col_3_value": "My father's (আমার বাবার)",
+      "source_1_text": "My father",
+      "source_2_text": "My father",
+      "source_3_text": "My father's"
+    },
+    {
+      "lessons_item_id": 13,
+      "sl_id": 12,
+      "col_1_value": "The teacher (শিক্ষক)",
+      "col_2_value": "The teacher (শিক্ষককে)",
+      "col_3_value": "The teacher's (শিক্ষকের)",
+      "source_1_text": "The teacher",
+      "source_2_text": "The teacher",
+      "source_3_text": "The teacher's"
+    },
+    {
+      "lessons_item_id": 13,
+      "sl_id": 13,
+      "col_1_value": "The cat (বিড়ালটি)",
+      "col_2_value": "The cat (বিড়ালটিকে)",
+      "col_3_value": "The cat's (বিড়ালটির)",
+      "source_1_text": "The cat",
+      "source_2_text": "The cat",
+      "source_3_text": "The cat's"
+    },
+    {
+      "lessons_item_id": 13,
+      "sl_id": 14,
+      "col_1_value": "The student (শিক্ষার্থী)",
+      "col_2_value": "The student (শিক্ষার্থীকে)",
+      "col_3_value": "The student's (শিক্ষার্থীর)",
+      "source_1_text": "The student",
+      "source_2_text": "The student",
+      "source_3_text": "The student's"
+    },
+    {
+      "lessons_item_id": 13,
+      "sl_id": 15,
+      "col_1_value": "The woman (নারীটি)",
+      "col_2_value": "The woman (নারীটিকে)",
+      "col_3_value": "The woman's (নারীর)",
+      "source_1_text": "The woman",
+      "source_2_text": "The woman",
+      "source_3_text": "The woman's"
+    },
+    {
+      "lessons_item_id": 13,
+      "sl_id": 16,
+      "col_1_value": "The man (পুরুষটি)",
+      "col_2_value": "The man (পুরুষটিকে)",
+      "col_3_value": "The man's (পুরুষের)",
+      "source_1_text": "The man",
+      "source_2_text": "The man",
+      "source_3_text": "The man's"
+    },
+    {
+      "lessons_item_id": 13,
+      "sl_id": 17,
+      "col_1_value": "The child (শিশুটি)",
+      "col_2_value": "The child (শিশুটিকে)",
+      "col_3_value": "The child's (শিশুটির)",
+      "source_1_text": "The child",
+      "source_2_text": "The child",
+      "source_3_text": "The child's"
+    },
+    {
+      "lessons_item_id": 13,
+      "sl_id": 18,
+      "col_1_value": "The doctor (ডাক্তার)",
+      "col_2_value": "The doctor (ডাক্তারকে)",
+      "col_3_value": "The doctor's (ডাক্তারের)",
+      "source_1_text": "The doctor",
+      "source_2_text": "The doctor",
+      "source_3_text": "The doctor's"
+    },
+    {
+      "lessons_item_id": 13,
+      "sl_id": 19,
+      "col_1_value": "The bird (পাখিটি)",
+      "col_2_value": "The bird (পাখিটিকে)",
+      "col_3_value": "The bird's (পাখিটির)",
+      "source_1_text": "The bird",
+      "source_2_text": "The bird",
+      "source_3_text": "The bird's"
+    },
+    {
+      "lessons_item_id": 13,
+      "sl_id": 20,
+      "col_1_value": "The farmer (কৃষক)",
+      "col_2_value": "The farmer (কৃষককে)",
+      "col_3_value": "The farmer's (কৃষকের)",
+      "source_1_text": "The farmer",
+      "source_2_text": "The farmer",
+      "source_3_text": "The farmer's"
+    },
+    {
       "lessons_item_id": 14,
       "sl_id": 1,
       "col_1_value": "I / We (উত্তম পুরুষ)",
       "col_2_value": "You (মধ্যম পুরুষ)",
       "col_3_value": "He / She / They (নাম পুরুষ)",
-      "source_1_text": "I, We",
+      "source_1_text": "I / We",
       "source_2_text": "You",
-      "source_3_text": "He, She, They"
+      "source_3_text": "He / She / They"
+    },
+    {
+      "lessons_item_id": 14,
+      "sl_id": 2,
+      "col_1_value": "I am ready. (আমি প্রস্তুত।)",
+      "col_2_value": "You are ready. (তুমি প্রস্তুত।)",
+      "col_3_value": "He is ready. (সে প্রস্তুত।)",
+      "source_1_text": "I am ready.",
+      "source_2_text": "You are ready.",
+      "source_3_text": "He is ready."
+    },
+    {
+      "lessons_item_id": 14,
+      "sl_id": 3,
+      "col_1_value": "We are students. (আমরা শিক্ষার্থী।)",
+      "col_2_value": "You are students. (তোমরা শিক্ষার্থী।)",
+      "col_3_value": "They are students. (তারা শিক্ষার্থী।)",
+      "source_1_text": "We are students.",
+      "source_2_text": "You are students.",
+      "source_3_text": "They are students."
+    },
+    {
+      "lessons_item_id": 14,
+      "sl_id": 4,
+      "col_1_value": "I play. (আমি খেলি।)",
+      "col_2_value": "You play. (তুমি খেলো।)",
+      "col_3_value": "She plays. (সে খেলে।)",
+      "source_1_text": "I play.",
+      "source_2_text": "You play.",
+      "source_3_text": "She plays."
+    },
+    {
+      "lessons_item_id": 14,
+      "sl_id": 5,
+      "col_1_value": "We read. (আমরা পড়ি।)",
+      "col_2_value": "You read. (তোমরা পড়ো।)",
+      "col_3_value": "He reads. (সে পড়ে।)",
+      "source_1_text": "We read.",
+      "source_2_text": "You read.",
+      "source_3_text": "He reads."
+    },
+    {
+      "lessons_item_id": 14,
+      "sl_id": 6,
+      "col_1_value": "I work. (আমি কাজ করি।)",
+      "col_2_value": "You work. (তুমি কাজ করো।)",
+      "col_3_value": "They work. (তারা কাজ করে।)",
+      "source_1_text": "I work.",
+      "source_2_text": "You work.",
+      "source_3_text": "They work."
+    },
+    {
+      "lessons_item_id": 14,
+      "sl_id": 7,
+      "col_1_value": "We sing. (আমরা গান গাই।)",
+      "col_2_value": "You sing. (তুমি গান গাও।)",
+      "col_3_value": "She sings. (সে গান গায়।)",
+      "source_1_text": "We sing.",
+      "source_2_text": "You sing.",
+      "source_3_text": "She sings."
+    },
+    {
+      "lessons_item_id": 14,
+      "sl_id": 8,
+      "col_1_value": "I write. (আমি লিখি।)",
+      "col_2_value": "You write. (তুমি লেখো।)",
+      "col_3_value": "He writes. (সে লেখে।)",
+      "source_1_text": "I write.",
+      "source_2_text": "You write.",
+      "source_3_text": "He writes."
+    },
+    {
+      "lessons_item_id": 14,
+      "sl_id": 9,
+      "col_1_value": "We go. (আমরা যাই।)",
+      "col_2_value": "You go. (তুমি যাও।)",
+      "col_3_value": "They go. (তারা যায়।)",
+      "source_1_text": "We go.",
+      "source_2_text": "You go.",
+      "source_3_text": "They go."
+    },
+    {
+      "lessons_item_id": 14,
+      "sl_id": 10,
+      "col_1_value": "I have a pen. (আমার কলম আছে।)",
+      "col_2_value": "You have a pen. (তোমার কলম আছে।)",
+      "col_3_value": "He has a pen. (তার কলম আছে।)",
+      "source_1_text": "I have a pen.",
+      "source_2_text": "You have a pen.",
+      "source_3_text": "He has a pen."
+    },
+    {
+      "lessons_item_id": 14,
+      "sl_id": 11,
+      "col_1_value": "We are happy. (আমরা সুখী।)",
+      "col_2_value": "You are happy. (তোমরা সুখী।)",
+      "col_3_value": "They are happy. (তারা সুখী।)",
+      "source_1_text": "We are happy.",
+      "source_2_text": "You are happy.",
+      "source_3_text": "They are happy."
+    },
+    {
+      "lessons_item_id": 14,
+      "sl_id": 12,
+      "col_1_value": "I can swim. (আমি সাঁতার পারি।)",
+      "col_2_value": "You can swim. (তুমি সাঁতার পারো।)",
+      "col_3_value": "She can swim. (সে সাঁতার পারে।)",
+      "source_1_text": "I can swim.",
+      "source_2_text": "You can swim.",
+      "source_3_text": "She can swim."
+    },
+    {
+      "lessons_item_id": 14,
+      "sl_id": 13,
+      "col_1_value": "We like tea. (আমরা চা পছন্দ করি।)",
+      "col_2_value": "You like tea. (তুমি চা পছন্দ করো।)",
+      "col_3_value": "He likes tea. (সে চা পছন্দ করে।)",
+      "source_1_text": "We like tea.",
+      "source_2_text": "You like tea.",
+      "source_3_text": "He likes tea."
+    },
+    {
+      "lessons_item_id": 14,
+      "sl_id": 14,
+      "col_1_value": "I know him. (আমি তাকে চিনি।)",
+      "col_2_value": "You know him. (তুমি তাকে চেনো।)",
+      "col_3_value": "They know him. (তারা তাকে চেনে।)",
+      "source_1_text": "I know him.",
+      "source_2_text": "You know him.",
+      "source_3_text": "They know him."
+    },
+    {
+      "lessons_item_id": 14,
+      "sl_id": 15,
+      "col_1_value": "We study English. (আমরা ইংরেজি পড়ি।)",
+      "col_2_value": "You study English. (তুমি ইংরেজি পড়ো।)",
+      "col_3_value": "She studies English. (সে ইংরেজি পড়ে।)",
+      "source_1_text": "We study English.",
+      "source_2_text": "You study English.",
+      "source_3_text": "She studies English."
+    },
+    {
+      "lessons_item_id": 14,
+      "sl_id": 16,
+      "col_1_value": "I am a learner. (আমি একজন শিক্ষার্থী।)",
+      "col_2_value": "You are a learner. (তুমি একজন শিক্ষার্থী।)",
+      "col_3_value": "He is a learner. (সে একজন শিক্ষার্থী।)",
+      "source_1_text": "I am a learner.",
+      "source_2_text": "You are a learner.",
+      "source_3_text": "He is a learner."
+    },
+    {
+      "lessons_item_id": 14,
+      "sl_id": 17,
+      "col_1_value": "We help others. (আমরা অন্যদের সাহায্য করি।)",
+      "col_2_value": "You help others. (তুমি অন্যদের সাহায্য করো।)",
+      "col_3_value": "They help others. (তারা অন্যদের সাহায্য করে।)",
+      "source_1_text": "We help others.",
+      "source_2_text": "You help others.",
+      "source_3_text": "They help others."
+    },
+    {
+      "lessons_item_id": 14,
+      "sl_id": 18,
+      "col_1_value": "I love my country. (আমি দেশকে ভালোবাসি।)",
+      "col_2_value": "You love your country. (তুমি দেশকে ভালোবাসো।)",
+      "col_3_value": "She loves her country. (সে দেশকে ভালোবাসে।)",
+      "source_1_text": "I love my country.",
+      "source_2_text": "You love your country.",
+      "source_3_text": "She loves her country."
+    },
+    {
+      "lessons_item_id": 14,
+      "sl_id": 19,
+      "col_1_value": "We watch films. (আমরা চলচ্চিত্র দেখি।)",
+      "col_2_value": "You watch films. (তুমি চলচ্চিত্র দেখো।)",
+      "col_3_value": "He watches films. (সে চলচ্চিত্র দেখে।)",
+      "source_1_text": "We watch films.",
+      "source_2_text": "You watch films.",
+      "source_3_text": "He watches films."
+    },
+    {
+      "lessons_item_id": 14,
+      "sl_id": 20,
+      "col_1_value": "I speak Bangla. (আমি বাংলা বলি।)",
+      "col_2_value": "You speak Bangla. (তুমি বাংলা বলো।)",
+      "col_3_value": "They speak Bangla. (তারা বাংলা বলে।)",
+      "source_1_text": "I speak Bangla.",
+      "source_2_text": "You speak Bangla.",
+      "source_3_text": "They speak Bangla."
     }
   ]
 }
+      
