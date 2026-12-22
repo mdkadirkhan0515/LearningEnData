@@ -1,7 +1,7 @@
 {
   "file_id": "lvl3_01",
   "level_id": 3,
-  "version": 1,
+  "version": 2,
   "contents_item": [
     {
       "lessons_item_id": 11,
@@ -14,23 +14,593 @@
       "source_3_text": null
     },
     {
+      "lessons_item_id": 11,
+      "sl_id": 2,
+      "col_1_value": "Who (কে)",
+      "col_2_value": "Who is your teacher? (তোমার শিক্ষক কে?)",
+      "col_3_value": null,
+      "source_1_text": "Who",
+      "source_2_text": "Who is your teacher?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 11,
+      "sl_id": 3,
+      "col_1_value": "Where (কোথায়)",
+      "col_2_value": "Where do you live? (তুমি কোথায় থাকো?)",
+      "col_3_value": null,
+      "source_1_text": "Where",
+      "source_2_text": "Where do you live?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 11,
+      "sl_id": 4,
+      "col_1_value": "When (কখন)",
+      "col_2_value": "When will you come? (তুমি কখন আসবে?)",
+      "col_3_value": null,
+      "source_1_text": "When",
+      "source_2_text": "When will you come?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 11,
+      "sl_id": 5,
+      "col_1_value": "Why (কেন)",
+      "col_2_value": "Why are you late? (তোমার দেরি হলো কেন?)",
+      "col_3_value": null,
+      "source_1_text": "Why",
+      "source_2_text": "Why are you late?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 11,
+      "sl_id": 6,
+      "col_1_value": "Which (কোনটি)",
+      "col_2_value": "Which book is yours? (কোন বইটি তোমার?)",
+      "col_3_value": null,
+      "source_1_text": "Which",
+      "source_2_text": "Which book is yours?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 11,
+      "sl_id": 7,
+      "col_1_value": "Whose (কার)",
+      "col_2_value": "Whose pen is this? (এটি কার কলম?)",
+      "col_3_value": null,
+      "source_1_text": "Whose",
+      "source_2_text": "Whose pen is this?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 11,
+      "sl_id": 8,
+      "col_1_value": "Whom (কাকে)",
+      "col_2_value": "Whom did you meet? (তুমি কার সঙ্গে দেখা করেছিলে?)",
+      "col_3_value": null,
+      "source_1_text": "Whom",
+      "source_2_text": "Whom did you meet?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 11,
+      "sl_id": 9,
+      "col_1_value": "How (কীভাবে)",
+      "col_2_value": "How are you? (তুমি কেমন আছ?)",
+      "col_3_value": null,
+      "source_1_text": "How",
+      "source_2_text": "How are you?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 11,
+      "sl_id": 10,
+      "col_1_value": "How many (কতগুলো)",
+      "col_2_value": "How many books do you have? (তোমার কয়টি বই আছে?)",
+      "col_3_value": null,
+      "source_1_text": "How many",
+      "source_2_text": "How many books do you have?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 11,
+      "sl_id": 11,
+      "col_1_value": "How much (কতটুকু)",
+      "col_2_value": "How much water do you need? (তোমার কতটুকু পানি দরকার?)",
+      "col_3_value": null,
+      "source_1_text": "How much",
+      "source_2_text": "How much water do you need?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 11,
+      "sl_id": 12,
+      "col_1_value": "How old (কত বছর)",
+      "col_2_value": "How old are you? (তোমার বয়স কত?)",
+      "col_3_value": null,
+      "source_1_text": "How old",
+      "source_2_text": "How old are you?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 11,
+      "sl_id": 13,
+      "col_1_value": "How far (কত দূর)",
+      "col_2_value": "How far is the school? (স্কুল কত দূরে?)",
+      "col_3_value": null,
+      "source_1_text": "How far",
+      "source_2_text": "How far is the school?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 11,
+      "sl_id": 14,
+      "col_1_value": "How long (কতক্ষণ)",
+      "col_2_value": "How long will it take? (এতে কতক্ষণ লাগবে?)",
+      "col_3_value": null,
+      "source_1_text": "How long",
+      "source_2_text": "How long will it take?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 11,
+      "sl_id": 15,
+      "col_1_value": "What time (কয়টা)",
+      "col_2_value": "What time is it? (এখন কয়টা বাজে?)",
+      "col_3_value": null,
+      "source_1_text": "What time",
+      "source_2_text": "What time is it?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 11,
+      "sl_id": 16,
+      "col_1_value": "How often (কতবার)",
+      "col_2_value": "How often do you read? (তুমি কতবার পড়?)",
+      "col_3_value": null,
+      "source_1_text": "How often",
+      "source_2_text": "How often do you read?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 11,
+      "sl_id": 17,
+      "col_1_value": "What kind (কেমন ধরনের)",
+      "col_2_value": "What kind of music do you like? (তুমি কেমন গান পছন্দ কর?)",
+      "col_3_value": null,
+      "source_1_text": "What kind",
+      "source_2_text": "What kind of music do you like?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 11,
+      "sl_id": 18,
+      "col_1_value": "Where from (কোথা থেকে)",
+      "col_2_value": "Where are you from? (তুমি কোথা থেকে এসেছ?)",
+      "col_3_value": null,
+      "source_1_text": "Where from",
+      "source_2_text": "Where are you from?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 11,
+      "sl_id": 19,
+      "col_1_value": "What for (কী জন্য)",
+      "col_2_value": "What is this for? (এটি কী জন্য?)",
+      "col_3_value": null,
+      "source_1_text": "What for",
+      "source_2_text": "What is this for?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 11,
+      "sl_id": 20,
+      "col_1_value": "How soon (কত শিগগির)",
+      "col_2_value": "How soon can you return? (তুমি কত শিগগির ফিরতে পারবে?)",
+      "col_3_value": null,
+      "source_1_text": "How soon",
+      "source_2_text": "How soon can you return?",
+      "source_3_text": null
+    },
+    {
       "lessons_item_id": 12,
       "sl_id": 1,
       "col_1_value": "Can — Ability (সক্ষমতা)",
       "col_2_value": "I can swim well. (আমি ভালো সাঁতার কাটতে পারি।)",
       "col_3_value": null,
-      "source_1_text": "Can, Ability",
+      "source_1_text": "Can — Ability",
       "source_2_text": "I can swim well.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 12,
+      "sl_id": 2,
+      "col_1_value": "Could — Past ability (অতীতের সক্ষমতা)",
+      "col_2_value": "She could read at five. (সে পাঁচ বছর বয়সে পড়তে পারত।)",
+      "col_3_value": null,
+      "source_1_text": "Could — Past ability",
+      "source_2_text": "She could read at five.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 12,
+      "sl_id": 3,
+      "col_1_value": "May — Permission (অনুমতি)",
+      "col_2_value": "May I come in? (আমি কি ভিতরে আসতে পারি?)",
+      "col_3_value": null,
+      "source_1_text": "May — Permission",
+      "source_2_text": "May I come in?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 12,
+      "sl_id": 4,
+      "col_1_value": "Might — Possibility (সম্ভাবনা)",
+      "col_2_value": "It might rain today. (আজ বৃষ্টি হতে পারে।)",
+      "col_3_value": null,
+      "source_1_text": "Might — Possibility",
+      "source_2_text": "It might rain today.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 12,
+      "sl_id": 5,
+      "col_1_value": "Must — Obligation (বাধ্যবাধকতা)",
+      "col_2_value": "You must obey rules. (তোমাকে নিয়ম মানতেই হবে।)",
+      "col_3_value": null,
+      "source_1_text": "Must — Obligation",
+      "source_2_text": "You must obey rules.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 12,
+      "sl_id": 6,
+      "col_1_value": "Should — Advice (উপদেশ)",
+      "col_2_value": "You should study daily. (তোমার প্রতিদিন পড়া উচিত।)",
+      "col_3_value": null,
+      "source_1_text": "Should — Advice",
+      "source_2_text": "You should study daily.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 12,
+      "sl_id": 7,
+      "col_1_value": "Would — Polite request (ভদ্র অনুরোধ)",
+      "col_2_value": "Would you help me? (আপনি কি আমাকে সাহায্য করবেন?)",
+      "col_3_value": null,
+      "source_1_text": "Would — Polite request",
+      "source_2_text": "Would you help me?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 12,
+      "sl_id": 8,
+      "col_1_value": "Will — Future (ভবিষ্যৎ)",
+      "col_2_value": "I will call you. (আমি তোমাকে ফোন করব।)",
+      "col_3_value": null,
+      "source_1_text": "Will — Future",
+      "source_2_text": "I will call you.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 12,
+      "sl_id": 9,
+      "col_1_value": "Shall — Offer (প্রস্তাব)",
+      "col_2_value": "Shall I open the door? (আমি কি দরজাটি খুলব?)",
+      "col_3_value": null,
+      "source_1_text": "Shall — Offer",
+      "source_2_text": "Shall I open the door?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 12,
+      "sl_id": 10,
+      "col_1_value": "Have to — Necessity (প্রয়োজন)",
+      "col_2_value": "I have to go now. (আমাকে এখন যেতে হবে।)",
+      "col_3_value": null,
+      "source_1_text": "Have to — Necessity",
+      "source_2_text": "I have to go now.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 12,
+      "sl_id": 11,
+      "col_1_value": "Has to — Necessity (প্রয়োজন)",
+      "col_2_value": "He has to work. (তাকে কাজ করতে হয়।)",
+      "col_3_value": null,
+      "source_1_text": "Has to — Necessity",
+      "source_2_text": "He has to work.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 12,
+      "sl_id": 12,
+      "col_1_value": "Need — Necessity (প্রয়োজন)",
+      "col_2_value": "You need to rest. (তোমার বিশ্রাম নেওয়া প্রয়োজন।)",
+      "col_3_value": null,
+      "source_1_text": "Need — Necessity",
+      "source_2_text": "You need to rest.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 12,
+      "sl_id": 13,
+      "col_1_value": "Must not — Prohibition (নিষেধ)",
+      "col_2_value": "You must not run here. (এখানে দৌড়ানো যাবে না।)",
+      "col_3_value": null,
+      "source_1_text": "Must not — Prohibition",
+      "source_2_text": "You must not run here.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 12,
+      "sl_id": 14,
+      "col_1_value": "Should not — Advice (নিষেধমূলক উপদেশ)",
+      "col_2_value": "You should not waste time. (তোমার সময় নষ্ট করা উচিত নয়।)",
+      "col_3_value": null,
+      "source_1_text": "Should not — Advice",
+      "source_2_text": "You should not waste time.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 12,
+      "sl_id": 15,
+      "col_1_value": "Could you — Request (অনুরোধ)",
+      "col_2_value": "Could you explain it? (আপনি কি এটি বুঝিয়ে বলবেন?)",
+      "col_3_value": null,
+      "source_1_text": "Could you — Request",
+      "source_2_text": "Could you explain it?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 12,
+      "sl_id": 16,
+      "col_1_value": "Might — Weak possibility (কম সম্ভাবনা)",
+      "col_2_value": "He might be busy. (সে ব্যস্ত থাকতে পারে।)",
+      "col_3_value": null,
+      "source_1_text": "Might — Weak possibility",
+      "source_2_text": "He might be busy.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 12,
+      "sl_id": 17,
+      "col_1_value": "Can — Permission (অনুমতি)",
+      "col_2_value": "Can I use your pen? (আমি কি তোমার কলম ব্যবহার করতে পারি?)",
+      "col_3_value": null,
+      "source_1_text": "Can — Permission",
+      "source_2_text": "Can I use your pen?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 12,
+      "sl_id": 18,
+      "col_1_value": "Would like — Wish (ইচ্ছা)",
+      "col_2_value": "I would like some tea. (আমি কিছু চা চাই।)",
+      "col_3_value": null,
+      "source_1_text": "Would like — Wish",
+      "source_2_text": "I would like some tea.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 12,
+      "sl_id": 19,
+      "col_1_value": "Ought to — Duty (কর্তব্য)",
+      "col_2_value": "We ought to help others. (আমাদের অন্যদের সাহায্য করা উচিত।)",
+      "col_3_value": null,
+      "source_1_text": "Ought to — Duty",
+      "source_2_text": "We ought to help others.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 12,
+      "sl_id": 20,
+      "col_1_value": "Dare — Courage (সাহস)",
+      "col_2_value": "He dare not speak. (সে কথা বলার সাহস করে না।)",
+      "col_3_value": null,
+      "source_1_text": "Dare — Courage",
+      "source_2_text": "He dare not speak.",
       "source_3_text": null
     },
     {
       "lessons_item_id": 19,
       "sl_id": 1,
       "col_1_value": "He writes a letter. (সে একটি চিঠি লেখে।)",
-      "col_2_value": "A letter is written by him. (তার দ্বারা একটি চিঠি লেখা হয়।)",
+      "col_2_value": "A letter is written by him. (তার দ্বারা একটি চিঠি লেখা হয়।)",
       "col_3_value": null,
       "source_1_text": "He writes a letter.",
       "source_2_text": "A letter is written by him.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 19,
+      "sl_id": 2,
+      "col_1_value": "She cleans the room. (সে ঘর পরিষ্কার করে।)",
+      "col_2_value": "The room is cleaned by her. (ঘরটি তার দ্বারা পরিষ্কার করা হয়।)",
+      "col_3_value": null,
+      "source_1_text": "She cleans the room.",
+      "source_2_text": "The room is cleaned by her.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 19,
+      "sl_id": 3,
+      "col_1_value": "They play cricket. (তারা ক্রিকেট খেলে।)",
+      "col_2_value": "Cricket is played by them. (তাদের দ্বারা ক্রিকেট খেলা হয়।)",
+      "col_3_value": null,
+      "source_1_text": "They play cricket.",
+      "source_2_text": "Cricket is played by them.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 19,
+      "sl_id": 4,
+      "col_1_value": "The boy kicks the ball. (ছেলেটি বলটিকে লাথি মারে।)",
+      "col_2_value": "The ball is kicked by the boy. (বলটিকে ছেলেটি লাথি মারে।)",
+      "col_3_value": null,
+      "source_1_text": "The boy kicks the ball.",
+      "source_2_text": "The ball is kicked by the boy.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 19,
+      "sl_id": 5,
+      "col_1_value": "I read a book. (আমি বই পড়ি।)",
+      "col_2_value": "A book is read by me. (বইটি আমার দ্বারা পড়া হয়।)",
+      "col_3_value": null,
+      "source_1_text": "I read a book.",
+      "source_2_text": "A book is read by me.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 19,
+      "sl_id": 6,
+      "col_1_value": "The teacher teaches English. (শিক্ষক ইংরেজি শেখান।)",
+      "col_2_value": "English is taught by the teacher. (ইংরেজি শিক্ষকের দ্বারা শেখানো হয়।)",
+      "col_3_value": null,
+      "source_1_text": "The teacher teaches English.",
+      "source_2_text": "English is taught by the teacher.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 19,
+      "sl_id": 7,
+      "col_1_value": "She made a cake. (সে কেক বানিয়েছিল।)",
+      "col_2_value": "A cake was made by her. (কেকটি তার দ্বারা বানানো হয়েছিল।)",
+      "col_3_value": null,
+      "source_1_text": "She made a cake.",
+      "source_2_text": "A cake was made by her.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 19,
+      "sl_id": 8,
+      "col_1_value": "He opened the door. (সে দরজা খুলেছিল।)",
+      "col_2_value": "The door was opened by him. (দরজাটি তার দ্বারা খোলা হয়েছিল।)",
+      "col_3_value": null,
+      "source_1_text": "He opened the door.",
+      "source_2_text": "The door was opened by him.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 19,
+      "sl_id": 9,
+      "col_1_value": "They built a bridge. (তারা সেতু নির্মাণ করেছিল।)",
+      "col_2_value": "A bridge was built by them. (সেতুটি তাদের দ্বারা নির্মিত হয়েছিল।)",
+      "col_3_value": null,
+      "source_1_text": "They built a bridge.",
+      "source_2_text": "A bridge was built by them.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 19,
+      "sl_id": 10,
+      "col_1_value": "The police caught the thief. (পুলিশ চোরকে ধরেছিল।)",
+      "col_2_value": "The thief was caught by the police. (চোরটি পুলিশের হাতে ধরা পড়েছিল।)",
+      "col_3_value": null,
+      "source_1_text": "The police caught the thief.",
+      "source_2_text": "The thief was caught by the police.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 19,
+      "sl_id": 11,
+      "col_1_value": "We will finish the work. (আমরা কাজটি শেষ করব।)",
+      "col_2_value": "The work will be finished by us. (কাজটি আমাদের দ্বারা শেষ করা হবে।)",
+      "col_3_value": null,
+      "source_1_text": "We will finish the work.",
+      "source_2_text": "The work will be finished by us.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 19,
+      "sl_id": 12,
+      "col_1_value": "She will write a story. (সে গল্প লিখবে।)",
+      "col_2_value": "A story will be written by her. (গল্পটি তার দ্বারা লেখা হবে।)",
+      "col_3_value": null,
+      "source_1_text": "She will write a story.",
+      "source_2_text": "A story will be written by her.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 19,
+      "sl_id": 13,
+      "col_1_value": "He is washing the car. (সে গাড়ি ধুচ্ছে।)",
+      "col_2_value": "The car is being washed by him. (গাড়িটি তার দ্বারা ধোয়া হচ্ছে।)",
+      "col_3_value": null,
+      "source_1_text": "He is washing the car.",
+      "source_2_text": "The car is being washed by him.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 19,
+      "sl_id": 14,
+      "col_1_value": "They are making a house. (তারা বাড়ি বানাচ্ছে।)",
+      "col_2_value": "A house is being made by them. (বাড়িটি তাদের দ্বারা বানানো হচ্ছে।)",
+      "col_3_value": null,
+      "source_1_text": "They are making a house.",
+      "source_2_text": "A house is being made by them.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 19,
+      "sl_id": 15,
+      "col_1_value": "I have completed the task. (আমি কাজটি শেষ করেছি।)",
+      "col_2_value": "The task has been completed by me. (কাজটি আমার দ্বারা শেষ করা হয়েছে।)",
+      "col_3_value": null,
+      "source_1_text": "I have completed the task.",
+      "source_2_text": "The task has been completed by me.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 19,
+      "sl_id": 16,
+      "col_1_value": "She has sent the email. (সে ইমেইল পাঠিয়েছে।)",
+      "col_2_value": "The email has been sent by her. (ইমেইলটি তার দ্বারা পাঠানো হয়েছে।)",
+      "col_3_value": null,
+      "source_1_text": "She has sent the email.",
+      "source_2_text": "The email has been sent by her.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 19,
+      "sl_id": 17,
+      "col_1_value": "The farmer grows rice. (কৃষক ধান ফলান।)",
+      "col_2_value": "Rice is grown by the farmer. (ধান কৃষকের দ্বারা উৎপাদিত হয়।)",
+      "col_3_value": null,
+      "source_1_text": "The farmer grows rice.",
+      "source_2_text": "Rice is grown by the farmer.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 19,
+      "sl_id": 18,
+      "col_1_value": "Someone stole my bag. (কেউ আমার ব্যাগ চুরি করেছে।)",
+      "col_2_value": "My bag was stolen. (আমার ব্যাগ চুরি হয়েছিল।)",
+      "col_3_value": null,
+      "source_1_text": "Someone stole my bag.",
+      "source_2_text": "My bag was stolen.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 19,
+      "sl_id": 19,
+      "col_1_value": "The students respect the teacher. (শিক্ষার্থীরা শিক্ষককে সম্মান করে।)",
+      "col_2_value": "The teacher is respected by the students. (শিক্ষক শিক্ষার্থীদের দ্বারা সম্মানিত হন।)",
+      "col_3_value": null,
+      "source_1_text": "The students respect the teacher.",
+      "source_2_text": "The teacher is respected by the students.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 19,
+      "sl_id": 20,
+      "col_1_value": "The wind moved the leaves. (বাতাস পাতাগুলো নড়িয়েছিল।)",
+      "col_2_value": "The leaves were moved by the wind. (পাতাগুলো বাতাসে নড়েছিল।)",
+      "col_3_value": null,
+      "source_1_text": "The wind moved the leaves.",
+      "source_2_text": "The leaves were moved by the wind.",
       "source_3_text": null
     },
     {
@@ -39,8 +609,198 @@
       "col_1_value": "He said, \"I am happy.\"",
       "col_2_value": "He said that he was happy.",
       "col_3_value": null,
-      "source_1_text": "He said, I am happy.",
+      "source_1_text": "He said, \"I am happy.\"",
       "source_2_text": "He said that he was happy.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 20,
+      "sl_id": 2,
+      "col_1_value": "She said, \"I am busy.\"",
+      "col_2_value": "She said that she was busy.",
+      "col_3_value": null,
+      "source_1_text": "She said, \"I am busy.\"",
+      "source_2_text": "She said that she was busy.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 20,
+      "sl_id": 3,
+      "col_1_value": "Rina said, \"I like tea.\"",
+      "col_2_value": "Rina said that she liked tea.",
+      "col_3_value": null,
+      "source_1_text": "Rina said, \"I like tea.\"",
+      "source_2_text": "Rina said that she liked tea.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 20,
+      "sl_id": 4,
+      "col_1_value": "He said, \"I can swim.\"",
+      "col_2_value": "He said that he could swim.",
+      "col_3_value": null,
+      "source_1_text": "He said, \"I can swim.\"",
+      "source_2_text": "He said that he could swim.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 20,
+      "sl_id": 5,
+      "col_1_value": "They said, \"We are ready.\"",
+      "col_2_value": "They said that they were ready.",
+      "col_3_value": null,
+      "source_1_text": "They said, \"We are ready.\"",
+      "source_2_text": "They said that they were ready.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 20,
+      "sl_id": 6,
+      "col_1_value": "Mother said, \"The baby is sleeping.\"",
+      "col_2_value": "Mother said that the baby was sleeping.",
+      "col_3_value": null,
+      "source_1_text": "Mother said, \"The baby is sleeping.\"",
+      "source_2_text": "Mother said that the baby was sleeping.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 20,
+      "sl_id": 7,
+      "col_1_value": "He said, \"I have a pen.\"",
+      "col_2_value": "He said that he had a pen.",
+      "col_3_value": null,
+      "source_1_text": "He said, \"I have a pen.\"",
+      "source_2_text": "He said that he had a pen.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 20,
+      "sl_id": 8,
+      "col_1_value": "She said, \"I will come.\"",
+      "col_2_value": "She said that she would come.",
+      "col_3_value": null,
+      "source_1_text": "She said, \"I will come.\"",
+      "source_2_text": "She said that she would come.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 20,
+      "sl_id": 9,
+      "col_1_value": "The teacher said, \"The earth moves round the sun.\"",
+      "col_2_value": "The teacher said that the earth moves round the sun.",
+      "col_3_value": null,
+      "source_1_text": "The teacher said, \"The earth moves round the sun.\"",
+      "source_2_text": "The teacher said that the earth moves round the sun.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 20,
+      "sl_id": 10,
+      "col_1_value": "He said to me, \"You are kind.\"",
+      "col_2_value": "He told me that I was kind.",
+      "col_3_value": null,
+      "source_1_text": "He said to me, \"You are kind.\"",
+      "source_2_text": "He told me that I was kind.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 20,
+      "sl_id": 11,
+      "col_1_value": "Mina said, \"I went to school.\"",
+      "col_2_value": "Mina said that she had gone to school.",
+      "col_3_value": null,
+      "source_1_text": "Mina said, \"I went to school.\"",
+      "source_2_text": "Mina said that she had gone to school.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 20,
+      "sl_id": 12,
+      "col_1_value": "He said, \"I am reading.\"",
+      "col_2_value": "He said that he was reading.",
+      "col_3_value": null,
+      "source_1_text": "He said, \"I am reading.\"",
+      "source_2_text": "He said that he was reading.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 20,
+      "sl_id": 13,
+      "col_1_value": "They said, \"We have finished.\"",
+      "col_2_value": "They said that they had finished.",
+      "col_3_value": null,
+      "source_1_text": "They said, \"We have finished.\"",
+      "source_2_text": "They said that they had finished.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 20,
+      "sl_id": 14,
+      "col_1_value": "Father said, \"Work hard.\"",
+      "col_2_value": "Father advised me to work hard.",
+      "col_3_value": null,
+      "source_1_text": "Father said, \"Work hard.\"",
+      "source_2_text": "Father advised me to work hard.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 20,
+      "sl_id": 15,
+      "col_1_value": "The teacher said, \"Open your book.\"",
+      "col_2_value": "The teacher told us to open our books.",
+      "col_3_value": null,
+      "source_1_text": "The teacher said, \"Open your book.\"",
+      "source_2_text": "The teacher told us to open our books.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 20,
+      "sl_id": 16,
+      "col_1_value": "He said to me, \"Do you know him?\"",
+      "col_2_value": "He asked me if I knew him.",
+      "col_3_value": null,
+      "source_1_text": "He said to me, \"Do you know him?\"",
+      "source_2_text": "He asked me if I knew him.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 20,
+      "sl_id": 17,
+      "col_1_value": "She said, \"Where do you live?\"",
+      "col_2_value": "She asked where I lived.",
+      "col_3_value": null,
+      "source_1_text": "She said, \"Where do you live?\"",
+      "source_2_text": "She asked where I lived.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 20,
+      "sl_id": 18,
+      "col_1_value": "He said, \"Please help me.\"",
+      "col_2_value": "He requested me to help him.",
+      "col_3_value": null,
+      "source_1_text": "He said, \"Please help me.\"",
+      "source_2_text": "He requested me to help him.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 20,
+      "sl_id": 19,
+      "col_1_value": "The boy said, \"Alas! I am lost.\"",
+      "col_2_value": "The boy exclaimed with sorrow that he was lost.",
+      "col_3_value": null,
+      "source_1_text": "The boy said, \"Alas! I am lost.\"",
+      "source_2_text": "The boy exclaimed with sorrow that he was lost.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 20,
+      "sl_id": 20,
+      "col_1_value": "She said, \"What a beautiful flower!\"",
+      "col_2_value": "She exclaimed that it was a very beautiful flower.",
+      "col_3_value": null,
+      "source_1_text": "She said, \"What a beautiful flower!\"",
+      "source_2_text": "She exclaimed that it was a very beautiful flower.",
       "source_3_text": null
     }
   ]
