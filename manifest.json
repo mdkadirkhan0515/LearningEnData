@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "app_name": "LearningEn",
-  "last_updated": "2026-12-22T10:27:00+06:00",
+  "last_updated": "2026-12-22T23:12:00+06:00",
   "lessons_item": [
     {
       "id": 1,
@@ -213,7 +213,7 @@
         {
           "file_id": "lvl1_01",
           "path": "data/level_1/part_1.json",
-          "version": 1
+          "version": 2
         }
       ],
       "level_id": 1
@@ -226,7 +226,7 @@
         {
           "file_id": "lvl2_01",
           "path": "data/level_2/part_1.json",
-          "version": 1
+          "version": 2
         }
       ],
       "level_id": 2
@@ -239,7 +239,7 @@
         {
           "file_id": "lvl3_01",
           "path": "data/level_3/part_1.json",
-          "version": 1
+          "version": 2
         }
       ],
       "level_id": 3
@@ -256,7 +256,7 @@
             {
               "file_id": "daily_l1_01",
               "path": "data/daily/level_1/part_1.json",
-              "version": 1
+              "version": 2
             }
           ],
           "level_id": 101
@@ -268,7 +268,7 @@
             {
               "file_id": "daily_l2_01",
               "path": "data/daily/level_2/part_1.json",
-              "version": 1
+              "version": 2
             }
           ],
           "level_id": 102
