@@ -1,0 +1,76 @@
+{
+  "file_id": "daily_l1_01",
+  "version": 1,
+  "items": [
+    {
+      "lessons_item_id": 1,
+      "sl_id": 1,
+      "col_1_value": "Go (যাওয়া)",
+      "col_2_value": "Went (গিয়েছিল)",
+      "col_3_value": "Gone (গিয়েছে)",
+      "source_1_text": "Go",
+      "source_2_text": "Went",
+      "source_3_text": "Gone"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 1,
+      "col_1_value": "Good (ভালো)",
+      "col_2_value": "Better (অধিকতর ভালো)",
+      "col_3_value": "Best (সর্বোত্তম)",
+      "source_1_text": "Good",
+      "source_2_text": "Better",
+      "source_3_text": "Best"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 1,
+      "col_1_value": "Happy (সুখী)",
+      "col_2_value": "Joyful (আনন্দিত)",
+      "col_3_value": "Sad (দুঃখিত)",
+      "source_1_text": "Happy",
+      "source_2_text": "Joyful",
+      "source_3_text": "Sad"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 1,
+      "col_1_value": "Kind (দয়ালু)",
+      "col_2_value": "Unkind (নির্দয়)",
+      "col_3_value": "Kindness (দয়া)",
+      "source_1_text": "Kind",
+      "source_2_text": "Unkind",
+      "source_3_text": "Kindness"
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 1,
+      "col_1_value": "Child (শিশু)",
+      "col_2_value": "Children (শিশুরা)",
+      "col_3_value": null,
+      "source_1_text": "Child",
+      "source_2_text": "Children",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 1,
+      "col_1_value": "Actor (অভিনেতা)",
+      "col_2_value": "Actress (অভিনেত্রী)",
+      "col_3_value": null,
+      "source_1_text": "Actor",
+      "source_2_text": "Actress",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 1,
+      "col_1_value": "Fond (অনুরাগী)",
+      "col_2_value": "of",
+      "col_3_value": "He is fond of music. (সে সঙ্গীতের অনুরাগী।)",
+      "source_1_text": "Fond",
+      "source_2_text": "of",
+      "source_3_text": "He is fond of music."
+    }
+  ]
+}
