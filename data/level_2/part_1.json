@@ -1,0 +1,47 @@
+{
+  "file_id": "lvl2_01",
+  "level_id": 2,
+  "version": 1,
+  "contents_item": [
+    {
+      "lessons_item_id": 5,
+      "sl_id": 1,
+      "col_1_value": "I eat rice. (আমি ভাত খাই।)",
+      "col_2_value": "I ate rice. (আমি ভাত খেয়েছিলাম।)",
+      "col_3_value": "I will eat rice. (আমি ভাত খাব।)",
+      "source_1_text": "I eat rice.",
+      "source_2_text": "I ate rice.",
+      "source_3_text": "I will eat rice."
+    },
+    {
+      "lessons_item_id": 7,
+      "sl_id": 1,
+      "col_1_value": "Assertive Sentence (বিবৃতিমূলক বাক্য)",
+      "col_2_value": "The sun rises in the east. (সূর্য পূর্ব দিকে ওঠে।)",
+      "col_3_value": null,
+      "source_1_text": "Assertive Sentence",
+      "source_2_text": "The sun rises in the east.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 16,
+      "sl_id": 1,
+      "col_1_value": "Good / Honest (ভালো / সৎ)",
+      "col_2_value": "Adjective of Quality (গুণবাচক বিশেষণ)",
+      "col_3_value": "She is an honest girl. (সে একজন সৎ মেয়ে।)",
+      "source_1_text": "Good, Honest",
+      "source_2_text": "Adjective of Quality",
+      "source_3_text": "She is an honest girl."
+    },
+    {
+      "lessons_item_id": 17,
+      "sl_id": 1,
+      "col_1_value": "Quickly / Slowly (দ্রুত / ধীরে)",
+      "col_2_value": "Adverb of Manner (রীতিবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "He walks slowly. (সে ধীরে হাঁটে।)",
+      "source_1_text": "Quickly, Slowly",
+      "source_2_text": "Adverb of Manner",
+      "source_3_text": "He walks slowly."
+    }
+  ]
+}
