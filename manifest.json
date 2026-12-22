@@ -11,7 +11,7 @@
       "col_1_header": "present",
       "col_2_header": "past",
       "col_3_header": "past participle",
-      "bucket": "Daily"
+      "bucket": "level 3"
     },
     {
       "id": 2,
@@ -21,7 +21,7 @@
       "col_1_header": "positive",
       "col_2_header": "comparative",
       "col_3_header": "superlative",
-      "bucket": "Daily"
+      "bucket": "level 2"
     },
     {
       "id": 3,
@@ -41,7 +41,7 @@
       "col_1_header": "root word",
       "col_2_header": "prefix",
       "col_3_header": "suffix",
-      "bucket": "Daily"
+      "bucket": "level 2"
     },
     {
       "id": 5,
