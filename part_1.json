@@ -1,0 +1,1407 @@
+{
+  "file_id": "daily_l1_01",
+  "level_id": 101,
+  "version": 2,
+  "contents_item": [
+    {
+      "lessons_item_id": 1,
+      "sl_id": 1,
+      "col_1_value": "Go (যাওয়া)",
+      "col_2_value": "Went (গিয়েছিল)",
+      "col_3_value": "Gone (গিয়েছে)",
+      "source_1_text": "Go",
+      "source_2_text": "Went",
+      "source_3_text": "Gone"
+    },
+    {
+      "lessons_item_id": 1,
+      "sl_id": 2,
+      "col_1_value": "Write (লেখা)",
+      "col_2_value": "Wrote (লিখেছিল)",
+      "col_3_value": "Written (লিখিত)",
+      "source_1_text": "Write",
+      "source_2_text": "Wrote",
+      "source_3_text": "Written"
+    },
+    {
+      "lessons_item_id": 1,
+      "sl_id": 3,
+      "col_1_value": "Eat (খাওয়া)",
+      "col_2_value": "Ate (খেয়েছিল)",
+      "col_3_value": "Eaten (খাওয়া হয়েছে)",
+      "source_1_text": "Eat",
+      "source_2_text": "Ate",
+      "source_3_text": "Eaten"
+    },
+    {
+      "lessons_item_id": 1,
+      "sl_id": 4,
+      "col_1_value": "See (দেখা)",
+      "col_2_value": "Saw (দেখেছিল)",
+      "col_3_value": "Seen (দেখেছে)",
+      "source_1_text": "See",
+      "source_2_text": "Saw",
+      "source_3_text": "Seen"
+    },
+    {
+      "lessons_item_id": 1,
+      "sl_id": 5,
+      "col_1_value": "Take (নেওয়া)",
+      "col_2_value": "Took (নিয়েছিল)",
+      "col_3_value": "Taken (নেওয়া হয়েছে)",
+      "source_1_text": "Take",
+      "source_2_text": "Took",
+      "source_3_text": "Taken"
+    },
+    {
+      "lessons_item_id": 1,
+      "sl_id": 6,
+      "col_1_value": "Give (দেওয়া)",
+      "col_2_value": "Gave (দিয়েছিল)",
+      "col_3_value": "Given (দেওয়া হয়েছে)",
+      "source_1_text": "Give",
+      "source_2_text": "Gave",
+      "source_3_text": "Given"
+    },
+    {
+      "lessons_item_id": 1,
+      "sl_id": 7,
+      "col_1_value": "Come (আসা)",
+      "col_2_value": "Came (এসেছিল)",
+      "col_3_value": "Come (এসেছে)",
+      "source_1_text": "Come",
+      "source_2_text": "Came",
+      "source_3_text": "Come"
+    },
+    {
+      "lessons_item_id": 1,
+      "sl_id": 8,
+      "col_1_value": "Speak (কথা বলা)",
+      "col_2_value": "Spoke (কথা বলেছিল)",
+      "col_3_value": "Spoken (কথা বলেছে)",
+      "source_1_text": "Speak",
+      "source_2_text": "Spoke",
+      "source_3_text": "Spoken"
+    },
+    {
+      "lessons_item_id": 1,
+      "sl_id": 9,
+      "col_1_value": "Break (ভাঙা)",
+      "col_2_value": "Broke (ভেঙেছিল)",
+      "col_3_value": "Broken (ভাঙা হয়েছে)",
+      "source_1_text": "Break",
+      "source_2_text": "Broke",
+      "source_3_text": "Broken"
+    },
+    {
+      "lessons_item_id": 1,
+      "sl_id": 10,
+      "col_1_value": "Choose (বেছে নেওয়া)",
+      "col_2_value": "Chose (বেছে নিয়েছিল)",
+      "col_3_value": "Chosen (বেছে নেওয়া হয়েছে)",
+      "source_1_text": "Choose",
+      "source_2_text": "Chose",
+      "source_3_text": "Chosen"
+    },
+    {
+      "lessons_item_id": 1,
+      "sl_id": 11,
+      "col_1_value": "Drink (পান করা)",
+      "col_2_value": "Drank (পান করেছিল)",
+      "col_3_value": "Drunk (পান করেছে)",
+      "source_1_text": "Drink",
+      "source_2_text": "Drank",
+      "source_3_text": "Drunk"
+    },
+    {
+      "lessons_item_id": 1,
+      "sl_id": 12,
+      "col_1_value": "Drive (গাড়ি চালানো)",
+      "col_2_value": "Drove (চালিয়েছিল)",
+      "col_3_value": "Driven (চালিয়েছে)",
+      "source_1_text": "Drive",
+      "source_2_text": "Drove",
+      "source_3_text": "Driven"
+    },
+    {
+      "lessons_item_id": 1,
+      "sl_id": 13,
+      "col_1_value": "Begin (শুরু করা)",
+      "col_2_value": "Began (শুরু করেছিল)",
+      "col_3_value": "Begun (শুরু হয়েছে)",
+      "source_1_text": "Begin",
+      "source_2_text": "Began",
+      "source_3_text": "Begun"
+    },
+    {
+      "lessons_item_id": 1,
+      "sl_id": 14,
+      "col_1_value": "Sing (গান গাওয়া)",
+      "col_2_value": "Sang (গান গেয়েছিল)",
+      "col_3_value": "Sung (গান গেয়েছে)",
+      "source_1_text": "Sing",
+      "source_2_text": "Sang",
+      "source_3_text": "Sung"
+    },
+    {
+      "lessons_item_id": 1,
+      "sl_id": 15,
+      "col_1_value": "Run (দৌড়ানো)",
+      "col_2_value": "Ran (দৌড়েছিল)",
+      "col_3_value": "Run (দৌড়েছে)",
+      "source_1_text": "Run",
+      "source_2_text": "Ran",
+      "source_3_text": "Run"
+    },
+    {
+      "lessons_item_id": 1,
+      "sl_id": 16,
+      "col_1_value": "Know (জানা)",
+      "col_2_value": "Knew (জেনেছিল)",
+      "col_3_value": "Known (জানা আছে)",
+      "source_1_text": "Know",
+      "source_2_text": "Knew",
+      "source_3_text": "Known"
+    },
+    {
+      "lessons_item_id": 1,
+      "sl_id": 17,
+      "col_1_value": "Make (তৈরি করা)",
+      "col_2_value": "Made (তৈরি করেছিল)",
+      "col_3_value": "Made (তৈরি করেছে)",
+      "source_1_text": "Make",
+      "source_2_text": "Made",
+      "source_3_text": "Made"
+    },
+    {
+      "lessons_item_id": 1,
+      "sl_id": 18,
+      "col_1_value": "Read (পড়া)",
+      "col_2_value": "Read (পড়েছিল)",
+      "col_3_value": "Read (পড়েছে)",
+      "source_1_text": "Read",
+      "source_2_text": "Read",
+      "source_3_text": "Read"
+    },
+    {
+      "lessons_item_id": 1,
+      "sl_id": 19,
+      "col_1_value": "Buy (কেনা)",
+      "col_2_value": "Bought (কিনেছিল)",
+      "col_3_value": "Bought (কেনা হয়েছে)",
+      "source_1_text": "Buy",
+      "source_2_text": "Bought",
+      "source_3_text": "Bought"
+    },
+    {
+      "lessons_item_id": 1,
+      "sl_id": 20,
+      "col_1_value": "Teach (শেখানো)",
+      "col_2_value": "Taught (শিখিয়েছিল)",
+      "col_3_value": "Taught (শিখিয়েছে)",
+      "source_1_text": "Teach",
+      "source_2_text": "Taught",
+      "source_3_text": "Taught"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 1,
+      "col_1_value": "Good (ভালো)",
+      "col_2_value": "Better (আরও ভালো)",
+      "col_3_value": "Best (সর্বোত্তম)",
+      "source_1_text": "Good",
+      "source_2_text": "Better",
+      "source_3_text": "Best"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 2,
+      "col_1_value": "Small (ছোট)",
+      "col_2_value": "Smaller (আরও ছোট)",
+      "col_3_value": "Smallest (সবচেয়ে ছোট)",
+      "source_1_text": "Small",
+      "source_2_text": "Smaller",
+      "source_3_text": "Smallest"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 3,
+      "col_1_value": "Big (বড়)",
+      "col_2_value": "Bigger (আরও বড়)",
+      "col_3_value": "Biggest (সবচেয়ে বড়)",
+      "source_1_text": "Big",
+      "source_2_text": "Bigger",
+      "source_3_text": "Biggest"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 4,
+      "col_1_value": "Tall (লম্বা)",
+      "col_2_value": "Taller (আরও লম্বা)",
+      "col_3_value": "Tallest (সবচেয়ে লম্বা)",
+      "source_1_text": "Tall",
+      "source_2_text": "Taller",
+      "source_3_text": "Tallest"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 5,
+      "col_1_value": "Fast (দ্রুত)",
+      "col_2_value": "Faster (আরও দ্রুত)",
+      "col_3_value": "Fastest (সবচেয়ে দ্রুত)",
+      "source_1_text": "Fast",
+      "source_2_text": "Faster",
+      "source_3_text": "Fastest"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 6,
+      "col_1_value": "Slow (ধীর)",
+      "col_2_value": "Slower (আরও ধীর)",
+      "col_3_value": "Slowest (সবচেয়ে ধীর)",
+      "source_1_text": "Slow",
+      "source_2_text": "Slower",
+      "source_3_text": "Slowest"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 7,
+      "col_1_value": "Happy (সুখী)",
+      "col_2_value": "Happier (আরও সুখী)",
+      "col_3_value": "Happiest (সবচেয়ে সুখী)",
+      "source_1_text": "Happy",
+      "source_2_text": "Happier",
+      "source_3_text": "Happiest"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 8,
+      "col_1_value": "Easy (সহজ)",
+      "col_2_value": "Easier (আরও সহজ)",
+      "col_3_value": "Easiest (সবচেয়ে সহজ)",
+      "source_1_text": "Easy",
+      "source_2_text": "Easier",
+      "source_3_text": "Easiest"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 9,
+      "col_1_value": "Beautiful (সুন্দর)",
+      "col_2_value": "More beautiful (আরও সুন্দর)",
+      "col_3_value": "Most beautiful (সবচেয়ে সুন্দর)",
+      "source_1_text": "Beautiful",
+      "source_2_text": "More beautiful",
+      "source_3_text": "Most beautiful"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 10,
+      "col_1_value": "Difficult (কঠিন)",
+      "col_2_value": "More difficult (আরও কঠিন)",
+      "col_3_value": "Most difficult (সবচেয়ে কঠিন)",
+      "source_1_text": "Difficult",
+      "source_2_text": "More difficult",
+      "source_3_text": "Most difficult"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 11,
+      "col_1_value": "Important (গুরুত্বপূর্ণ)",
+      "col_2_value": "More important (আরও গুরুত্বপূর্ণ)",
+      "col_3_value": "Most important (সবচেয়ে গুরুত্বপূর্ণ)",
+      "source_1_text": "Important",
+      "source_2_text": "More important",
+      "source_3_text": "Most important"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 12,
+      "col_1_value": "Careful (সতর্ক)",
+      "col_2_value": "More careful (আরও সতর্ক)",
+      "col_3_value": "Most careful (সবচেয়ে সতর্ক)",
+      "source_1_text": "Careful",
+      "source_2_text": "More careful",
+      "source_3_text": "Most careful"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 13,
+      "col_1_value": "Rich (ধনী)",
+      "col_2_value": "Richer (আরও ধনী)",
+      "col_3_value": "Richest (সবচেয়ে ধনী)",
+      "source_1_text": "Rich",
+      "source_2_text": "Richer",
+      "source_3_text": "Richest"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 14,
+      "col_1_value": "Poor (দরিদ্র)",
+      "col_2_value": "Poorer (আরও দরিদ্র)",
+      "col_3_value": "Poorest (সবচেয়ে দরিদ্র)",
+      "source_1_text": "Poor",
+      "source_2_text": "Poorer",
+      "source_3_text": "Poorest"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 15,
+      "col_1_value": "Hot (গরম)",
+      "col_2_value": "Hotter (আরও গরম)",
+      "col_3_value": "Hottest (সবচেয়ে গরম)",
+      "source_1_text": "Hot",
+      "source_2_text": "Hotter",
+      "source_3_text": "Hottest"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 16,
+      "col_1_value": "Cold (ঠান্ডা)",
+      "col_2_value": "Colder (আরও ঠান্ডা)",
+      "col_3_value": "Coldest (সবচেয়ে ঠান্ডা)",
+      "source_1_text": "Cold",
+      "source_2_text": "Colder",
+      "source_3_text": "Coldest"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 17,
+      "col_1_value": "Wise (জ্ঞানী)",
+      "col_2_value": "Wiser (আরও জ্ঞানী)",
+      "col_3_value": "Wisest (সবচেয়ে জ্ঞানী)",
+      "source_1_text": "Wise",
+      "source_2_text": "Wiser",
+      "source_3_text": "Wisest"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 18,
+      "col_1_value": "Strong (শক্তিশালী)",
+      "col_2_value": "Stronger (আরও শক্তিশালী)",
+      "col_3_value": "Strongest (সবচেয়ে শক্তিশালী)",
+      "source_1_text": "Strong",
+      "source_2_text": "Stronger",
+      "source_3_text": "Strongest"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 19,
+      "col_1_value": "Far (দূর)",
+      "col_2_value": "Farther (আরও দূরে)",
+      "col_3_value": "Farthest (সবচেয়ে দূরে)",
+      "source_1_text": "Far",
+      "source_2_text": "Farther",
+      "source_3_text": "Farthest"
+    },
+    {
+      "lessons_item_id": 2,
+      "sl_id": 20,
+      "col_1_value": "Little (অল্প)",
+      "col_2_value": "Less (আরও কম)",
+      "col_3_value": "Least (সর্বনিম্ন)",
+      "source_1_text": "Little",
+      "source_2_text": "Less",
+      "source_3_text": "Least"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 1,
+      "col_1_value": "Happy (সুখী)",
+      "col_2_value": "Joyful (আনন্দিত)",
+      "col_3_value": "Sad (দুঃখিত)",
+      "source_1_text": "Happy",
+      "source_2_text": "Joyful",
+      "source_3_text": "Sad"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 2,
+      "col_1_value": "Begin (শুরু করা)",
+      "col_2_value": "Start (আরম্ভ করা)",
+      "col_3_value": "Finish (শেষ করা)",
+      "source_1_text": "Begin",
+      "source_2_text": "Start",
+      "source_3_text": "Finish"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 3,
+      "col_1_value": "Big (বড়)",
+      "col_2_value": "Large (বিশাল)",
+      "col_3_value": "Small (ছোট)",
+      "source_1_text": "Big",
+      "source_2_text": "Large",
+      "source_3_text": "Small"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 4,
+      "col_1_value": "Brave (সাহসী)",
+      "col_2_value": "Courageous (নির্ভীক)",
+      "col_3_value": "Cowardly (ভীরু)",
+      "source_1_text": "Brave",
+      "source_2_text": "Courageous",
+      "source_3_text": "Cowardly"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 5,
+      "col_1_value": "Quick (দ্রুত)",
+      "col_2_value": "Fast (তাড়াতাড়ি)",
+      "col_3_value": "Slow (ধীর)",
+      "source_1_text": "Quick",
+      "source_2_text": "Fast",
+      "source_3_text": "Slow"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 6,
+      "col_1_value": "Beautiful (সুন্দর)",
+      "col_2_value": "Pretty (মনোরম)",
+      "col_3_value": "Ugly (কুৎসিত)",
+      "source_1_text": "Beautiful",
+      "source_2_text": "Pretty",
+      "source_3_text": "Ugly"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 7,
+      "col_1_value": "Smart (বুদ্ধিমান)",
+      "col_2_value": "Clever (চতুর)",
+      "col_3_value": "Foolish (বোকা)",
+      "source_1_text": "Smart",
+      "source_2_text": "Clever",
+      "source_3_text": "Foolish"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 8,
+      "col_1_value": "Rich (ধনী)",
+      "col_2_value": "Wealthy (সম্পদশালী)",
+      "col_3_value": "Poor (গরিব)",
+      "source_1_text": "Rich",
+      "source_2_text": "Wealthy",
+      "source_3_text": "Poor"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 9,
+      "col_1_value": "Strong (শক্তিশালী)",
+      "col_2_value": "Powerful (ক্ষমতাবান)",
+      "col_3_value": "Weak (দুর্বল)",
+      "source_1_text": "Strong",
+      "source_2_text": "Powerful",
+      "source_3_text": "Weak"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 10,
+      "col_1_value": "Help (সাহায্য)",
+      "col_2_value": "Assist (সহায়তা)",
+      "col_3_value": "Hinder (বাধা দেওয়া)",
+      "source_1_text": "Help",
+      "source_2_text": "Assist",
+      "source_3_text": "Hinder"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 11,
+      "col_1_value": "Quiet (শান্ত)",
+      "col_2_value": "Silent (নীরব)",
+      "col_3_value": "Noisy (কোলাহলপূর্ণ)",
+      "source_1_text": "Quiet",
+      "source_2_text": "Silent",
+      "source_3_text": "Noisy"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 12,
+      "col_1_value": "Angry (রাগান্বিত)",
+      "col_2_value": "Furious (ক্রুদ্ধ)",
+      "col_3_value": "Calm (শান্ত)",
+      "source_1_text": "Angry",
+      "source_2_text": "Furious",
+      "source_3_text": "Calm"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 13,
+      "col_1_value": "Correct (সঠিক)",
+      "col_2_value": "Right (ঠিক)",
+      "col_3_value": "Wrong (ভুল)",
+      "source_1_text": "Correct",
+      "source_2_text": "Right",
+      "source_3_text": "Wrong"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 14,
+      "col_1_value": "Old (পুরোনো)",
+      "col_2_value": "Ancient (প্রাচীন)",
+      "col_3_value": "New (নতুন)",
+      "source_1_text": "Old",
+      "source_2_text": "Ancient",
+      "source_3_text": "New"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 15,
+      "col_1_value": "Near (কাছে)",
+      "col_2_value": "Close (নিকটে)",
+      "col_3_value": "Far (দূরে)",
+      "source_1_text": "Near",
+      "source_2_text": "Close",
+      "source_3_text": "Far"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 16,
+      "col_1_value": "Honest (সৎ)",
+      "col_2_value": "Truthful (সত্যবাদী)",
+      "col_3_value": "Dishonest (অসৎ)",
+      "source_1_text": "Honest",
+      "source_2_text": "Truthful",
+      "source_3_text": "Dishonest"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 17,
+      "col_1_value": "Kind (দয়ালু)",
+      "col_2_value": "Gentle (ভদ্র)",
+      "col_3_value": "Unkind (নির্দয়)",
+      "source_1_text": "Kind",
+      "source_2_text": "Gentle",
+      "source_3_text": "Unkind"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 18,
+      "col_1_value": "End (শেষ)",
+      "col_2_value": "Conclude (সমাপ্ত করা)",
+      "col_3_value": "Start (শুরু)",
+      "source_1_text": "End",
+      "source_2_text": "Conclude",
+      "source_3_text": "Start"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 19,
+      "col_1_value": "Allow (অনুমতি দেওয়া)",
+      "col_2_value": "Permit (অনুমোদন করা)",
+      "col_3_value": "Forbid (নিষেধ করা)",
+      "source_1_text": "Allow",
+      "source_2_text": "Permit",
+      "source_3_text": "Forbid"
+    },
+    {
+      "lessons_item_id": 3,
+      "sl_id": 20,
+      "col_1_value": "Safe (নিরাপদ)",
+      "col_2_value": "Secure (সুরক্ষিত)",
+      "col_3_value": "Dangerous (বিপজ্জনক)",
+      "source_1_text": "Safe",
+      "source_2_text": "Secure",
+      "source_3_text": "Dangerous"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 1,
+      "col_1_value": "Kind (দয়ালু)",
+      "col_2_value": "Unkind (নির্দয়)",
+      "col_3_value": "Kindness (দয়া)",
+      "source_1_text": "Kind",
+      "source_2_text": "Unkind",
+      "source_3_text": "Kindness"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 2,
+      "col_1_value": "Happy (সুখী)",
+      "col_2_value": "Unhappy (অসুখী)",
+      "col_3_value": "Happiness (সুখ)",
+      "source_1_text": "Happy",
+      "source_2_text": "Unhappy",
+      "source_3_text": "Happiness"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 3,
+      "col_1_value": "Agree (একমত হওয়া)",
+      "col_2_value": "Disagree (একমত না হওয়া)",
+      "col_3_value": "Agreement (সম্মতি)",
+      "source_1_text": "Agree",
+      "source_2_text": "Disagree",
+      "source_3_text": "Agreement"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 4,
+      "col_1_value": "Possible (সম্ভব)",
+      "col_2_value": "Impossible (অসম্ভব)",
+      "col_3_value": "Possibility (সম্ভাবনা)",
+      "source_1_text": "Possible",
+      "source_2_text": "Impossible",
+      "source_3_text": "Possibility"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 5,
+      "col_1_value": "Honest (সৎ)",
+      "col_2_value": "Dishonest (অসৎ)",
+      "col_3_value": "Honesty (সততা)",
+      "source_1_text": "Honest",
+      "source_2_text": "Dishonest",
+      "source_3_text": "Honesty"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 6,
+      "col_1_value": "Like (পছন্দ করা)",
+      "col_2_value": "Dislike (অপছন্দ করা)",
+      "col_3_value": "Liking (পছন্দ)",
+      "source_1_text": "Like",
+      "source_2_text": "Dislike",
+      "source_3_text": "Liking"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 7,
+      "col_1_value": "Use (ব্যবহার করা)",
+      "col_2_value": "Reuse (পুনর্ব্যবহার করা)",
+      "col_3_value": "Useful (উপকারী)",
+      "source_1_text": "Use",
+      "source_2_text": "Reuse",
+      "source_3_text": "Useful"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 8,
+      "col_1_value": "Care (যত্ন)",
+      "col_2_value": "Careless (অসতর্ক)",
+      "col_3_value": "Careful (সতর্ক)",
+      "source_1_text": "Care",
+      "source_2_text": "Careless",
+      "source_3_text": "Careful"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 9,
+      "col_1_value": "Help (সাহায্য)",
+      "col_2_value": "Helpful (সহায়ক)",
+      "col_3_value": "Helpless (অসহায়)",
+      "source_1_text": "Help",
+      "source_2_text": "Helpful",
+      "source_3_text": "Helpless"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 10,
+      "col_1_value": "Hope (আশা)",
+      "col_2_value": "Hopeless (আশাহীন)",
+      "col_3_value": "Hopeful (আশাবাদী)",
+      "source_1_text": "Hope",
+      "source_2_text": "Hopeless",
+      "source_3_text": "Hopeful"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 11,
+      "col_1_value": "Read (পড়া)",
+      "col_2_value": "Reread (আবার পড়া)",
+      "col_3_value": "Reader (পাঠক)",
+      "source_1_text": "Read",
+      "source_2_text": "Reread",
+      "source_3_text": "Reader"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 12,
+      "col_1_value": "Write (লেখা)",
+      "col_2_value": "Rewrite (পুনরায় লেখা)",
+      "col_3_value": "Writer (লেখক)",
+      "source_1_text": "Write",
+      "source_2_text": "Rewrite",
+      "source_3_text": "Writer"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 13,
+      "col_1_value": "Act (কাজ করা)",
+      "col_2_value": "React (প্রতিক্রিয়া করা)",
+      "col_3_value": "Action (কর্ম)",
+      "source_1_text": "Act",
+      "source_2_text": "React",
+      "source_3_text": "Action"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 14,
+      "col_1_value": "Appear (দেখা দেওয়া)",
+      "col_2_value": "Disappear (অদৃশ্য হওয়া)",
+      "col_3_value": "Appearance (উপস্থিতি)",
+      "source_1_text": "Appear",
+      "source_2_text": "Disappear",
+      "source_3_text": "Appearance"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 15,
+      "col_1_value": "Comfort (সান্ত্বনা)",
+      "col_2_value": "Uncomfortable (অস্বস্তিকর)",
+      "col_3_value": "Comfortable (আরামদায়ক)",
+      "source_1_text": "Comfort",
+      "source_2_text": "Uncomfortable",
+      "source_3_text": "Comfortable"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 16,
+      "col_1_value": "Move (সরানো)",
+      "col_2_value": "Remove (সরিয়ে ফেলা)",
+      "col_3_value": "Movement (চলাচল)",
+      "source_1_text": "Move",
+      "source_2_text": "Remove",
+      "source_3_text": "Movement"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 17,
+      "col_1_value": "Friend (বন্ধু)",
+      "col_2_value": "Friendship (বন্ধুত্ব)",
+      "col_3_value": "Friendly (বন্ধুসুলভ)",
+      "source_1_text": "Friend",
+      "source_2_text": "Friendship",
+      "source_3_text": "Friendly"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 18,
+      "col_1_value": "Beauty (সৌন্দর্য)",
+      "col_2_value": "Beautiful (সুন্দর)",
+      "col_3_value": "Beautify (সুন্দর করা)",
+      "source_1_text": "Beauty",
+      "source_2_text": "Beautiful",
+      "source_3_text": "Beautify"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 19,
+      "col_1_value": "Power (শক্তি)",
+      "col_2_value": "Powerful (শক্তিশালী)",
+      "col_3_value": "Powerless (ক্ষমতাহীন)",
+      "source_1_text": "Power",
+      "source_2_text": "Powerful",
+      "source_3_text": "Powerless"
+    },
+    {
+      "lessons_item_id": 4,
+      "sl_id": 20,
+      "col_1_value": "Nation (জাতি)",
+      "col_2_value": "National (জাতীয়)",
+      "col_3_value": "International (আন্তর্জাতিক)",
+      "source_1_text": "Nation",
+      "source_2_text": "National",
+      "source_3_text": "International"
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 1,
+      "col_1_value": "Child (শিশু)",
+      "col_2_value": "Children (শিশুরা)",
+      "col_3_value": null,
+      "source_1_text": "Child",
+      "source_2_text": "Children",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 2,
+      "col_1_value": "Book (বই)",
+      "col_2_value": "Books (বইগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Book",
+      "source_2_text": "Books",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 3,
+      "col_1_value": "Boy (ছেলে)",
+      "col_2_value": "Boys (ছেলেরা)",
+      "col_3_value": null,
+      "source_1_text": "Boy",
+      "source_2_text": "Boys",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 4,
+      "col_1_value": "Girl (মেয়ে)",
+      "col_2_value": "Girls (মেয়েরা)",
+      "col_3_value": null,
+      "source_1_text": "Girl",
+      "source_2_text": "Girls",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 5,
+      "col_1_value": "Box (বাক্স)",
+      "col_2_value": "Boxes (বাক্সগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Box",
+      "source_2_text": "Boxes",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 6,
+      "col_1_value": "Bus (বাস)",
+      "col_2_value": "Buses (বাসগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Bus",
+      "source_2_text": "Buses",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 7,
+      "col_1_value": "Baby (শিশু)",
+      "col_2_value": "Babies (শিশুরা)",
+      "col_3_value": null,
+      "source_1_text": "Baby",
+      "source_2_text": "Babies",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 8,
+      "col_1_value": "City (শহর)",
+      "col_2_value": "Cities (শহরগুলো)",
+      "col_3_value": null,
+      "source_1_text": "City",
+      "source_2_text": "Cities",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 9,
+      "col_1_value": "Leaf (পাতা)",
+      "col_2_value": "Leaves (পাতাগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Leaf",
+      "source_2_text": "Leaves",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 10,
+      "col_1_value": "Knife (ছুরি)",
+      "col_2_value": "Knives (ছুরিগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Knife",
+      "source_2_text": "Knives",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 11,
+      "col_1_value": "Man (পুরুষ)",
+      "col_2_value": "Men (পুরুষেরা)",
+      "col_3_value": null,
+      "source_1_text": "Man",
+      "source_2_text": "Men",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 12,
+      "col_1_value": "Woman (নারী)",
+      "col_2_value": "Women (নারীরা)",
+      "col_3_value": null,
+      "source_1_text": "Woman",
+      "source_2_text": "Women",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 13,
+      "col_1_value": "Tooth (দাঁত)",
+      "col_2_value": "Teeth (দাঁতগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Tooth",
+      "source_2_text": "Teeth",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 14,
+      "col_1_value": "Foot (পা)",
+      "col_2_value": "Feet (পাগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Foot",
+      "source_2_text": "Feet",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 15,
+      "col_1_value": "Mouse (ইঁদুর)",
+      "col_2_value": "Mice (ইঁদুরগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Mouse",
+      "source_2_text": "Mice",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 16,
+      "col_1_value": "Ox (ষাঁড়)",
+      "col_2_value": "Oxen (ষাঁড়গুলো)",
+      "col_3_value": null,
+      "source_1_text": "Ox",
+      "source_2_text": "Oxen",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 17,
+      "col_1_value": "Class (শ্রেণি)",
+      "col_2_value": "Classes (শ্রেণিগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Class",
+      "source_2_text": "Classes",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 18,
+      "col_1_value": "Tomato (টমেটো)",
+      "col_2_value": "Tomatoes (টমেটোগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Tomato",
+      "source_2_text": "Tomatoes",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 19,
+      "col_1_value": "Sheep (ভেড়া)",
+      "col_2_value": "Sheep (ভেড়াগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Sheep",
+      "source_2_text": "Sheep",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 10,
+      "sl_id": 20,
+      "col_1_value": "Deer (হরিণ)",
+      "col_2_value": "Deer (হরিণগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Deer",
+      "source_2_text": "Deer",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 1,
+      "col_1_value": "Actor (অভিনেতা)",
+      "col_2_value": "Actress (অভিনেত্রী)",
+      "col_3_value": null,
+      "source_1_text": "Actor",
+      "source_2_text": "Actress",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 2,
+      "col_1_value": "Boy (ছেলে)",
+      "col_2_value": "Girl (মেয়ে)",
+      "col_3_value": null,
+      "source_1_text": "Boy",
+      "source_2_text": "Girl",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 3,
+      "col_1_value": "Man (পুরুষ)",
+      "col_2_value": "Woman (নারী)",
+      "col_3_value": null,
+      "source_1_text": "Man",
+      "source_2_text": "Woman",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 4,
+      "col_1_value": "Father (বাবা)",
+      "col_2_value": "Mother (মা)",
+      "col_3_value": null,
+      "source_1_text": "Father",
+      "source_2_text": "Mother",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 5,
+      "col_1_value": "Brother (ভাই)",
+      "col_2_value": "Sister (বোন)",
+      "col_3_value": null,
+      "source_1_text": "Brother",
+      "source_2_text": "Sister",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 6,
+      "col_1_value": "Son (ছেলে সন্তান)",
+      "col_2_value": "Daughter (মেয়ে সন্তান)",
+      "col_3_value": null,
+      "source_1_text": "Son",
+      "source_2_text": "Daughter",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 7,
+      "col_1_value": "King (রাজা)",
+      "col_2_value": "Queen (রানি)",
+      "col_3_value": null,
+      "source_1_text": "King",
+      "source_2_text": "Queen",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 8,
+      "col_1_value": "Prince (রাজপুত্র)",
+      "col_2_value": "Princess (রাজকন্যা)",
+      "col_3_value": null,
+      "source_1_text": "Prince",
+      "source_2_text": "Princess",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 9,
+      "col_1_value": "Uncle (চাচা/মামা)",
+      "col_2_value": "Aunt (চাচি/মামী)",
+      "col_3_value": null,
+      "source_1_text": "Uncle",
+      "source_2_text": "Aunt",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 10,
+      "col_1_value": "Husband (স্বামী)",
+      "col_2_value": "Wife (স্ত্রী)",
+      "col_3_value": null,
+      "source_1_text": "Husband",
+      "source_2_text": "Wife",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 11,
+      "col_1_value": "Nephew (ভাইপো/ভাগনে)",
+      "col_2_value": "Niece (ভাইঝি/ভাগনি)",
+      "col_3_value": null,
+      "source_1_text": "Nephew",
+      "source_2_text": "Niece",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 12,
+      "col_1_value": "Bull (ষাঁড়)",
+      "col_2_value": "Cow (গাভি)",
+      "col_3_value": null,
+      "source_1_text": "Bull",
+      "source_2_text": "Cow",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 13,
+      "col_1_value": "Horse (পুরুষ ঘোড়া)",
+      "col_2_value": "Mare (মাদি ঘোড়া)",
+      "col_3_value": null,
+      "source_1_text": "Horse",
+      "source_2_text": "Mare",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 14,
+      "col_1_value": "Lion (সিংহ)",
+      "col_2_value": "Lioness (সিংহী)",
+      "col_3_value": null,
+      "source_1_text": "Lion",
+      "source_2_text": "Lioness",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 15,
+      "col_1_value": "Tiger (বাঘ)",
+      "col_2_value": "Tigress (বাঘিনী)",
+      "col_3_value": null,
+      "source_1_text": "Tiger",
+      "source_2_text": "Tigress",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 16,
+      "col_1_value": "Waiter (পরিবেশক)",
+      "col_2_value": "Waitress (নারী পরিবেশক)",
+      "col_3_value": null,
+      "source_1_text": "Waiter",
+      "source_2_text": "Waitress",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 17,
+      "col_1_value": "Host (আয়োজক)",
+      "col_2_value": "Hostess (নারী আয়োজক)",
+      "col_3_value": null,
+      "source_1_text": "Host",
+      "source_2_text": "Hostess",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 18,
+      "col_1_value": "Hero (নায়ক)",
+      "col_2_value": "Heroine (নায়িকা)",
+      "col_3_value": null,
+      "source_1_text": "Hero",
+      "source_2_text": "Heroine",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 19,
+      "col_1_value": "Gentleman (ভদ্রলোক)",
+      "col_2_value": "Lady (ভদ্রমহিলা)",
+      "col_3_value": null,
+      "source_1_text": "Gentleman",
+      "source_2_text": "Lady",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 15,
+      "sl_id": 20,
+      "col_1_value": "Bridegroom (বর)",
+      "col_2_value": "Bride (কনে)",
+      "col_3_value": null,
+      "source_1_text": "Bridegroom",
+      "source_2_text": "Bride",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 1,
+      "col_1_value": "Fond (অনুরাগী)",
+      "col_2_value": "of",
+      "col_3_value": "He is fond of music. (সে সঙ্গীতের অনুরাগী।)",
+      "source_1_text": "Fond",
+      "source_2_text": "of",
+      "source_3_text": "He is fond of music."
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 2,
+      "col_1_value": "Interested (আগ্রহী)",
+      "col_2_value": "in",
+      "col_3_value": "I am interested in English. (আমি ইংরেজিতে আগ্রহী।)",
+      "source_1_text": "Interested",
+      "source_2_text": "in",
+      "source_3_text": "I am interested in English."
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 3,
+      "col_1_value": "Good (ভালো)",
+      "col_2_value": "at",
+      "col_3_value": "She is good at drawing. (সে ছবি আঁকায় ভালো।)",
+      "source_1_text": "Good",
+      "source_2_text": "at",
+      "source_3_text": "She is good at drawing."
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 4,
+      "col_1_value": "Afraid (ভীত)",
+      "col_2_value": "of",
+      "col_3_value": "The child is afraid of dogs. (শিশুটি কুকুরকে ভয় পায়।)",
+      "source_1_text": "Afraid",
+      "source_2_text": "of",
+      "source_3_text": "The child is afraid of dogs."
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 5,
+      "col_1_value": "Depend (নির্ভর করা)",
+      "col_2_value": "on",
+      "col_3_value": "Success depends on hard work. (সাফল্য কঠোর পরিশ্রমের ওপর নির্ভর করে।)",
+      "source_1_text": "Depend",
+      "source_2_text": "on",
+      "source_3_text": "Success depends on hard work."
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 6,
+      "col_1_value": "Listen (শোনা)",
+      "col_2_value": "to",
+      "col_3_value": "Listen to your teacher. (তোমার শিক্ষকের কথা শোনো।)",
+      "source_1_text": "Listen",
+      "source_2_text": "to",
+      "source_3_text": "Listen to your teacher."
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 7,
+      "col_1_value": "Look (তাকানো)",
+      "col_2_value": "at",
+      "col_3_value": "Look at the board. (বোর্ডের দিকে তাকাও।)",
+      "source_1_text": "Look",
+      "source_2_text": "at",
+      "source_3_text": "Look at the board."
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 8,
+      "col_1_value": "Wait (অপেক্ষা করা)",
+      "col_2_value": "for",
+      "col_3_value": "I am waiting for you. (আমি তোমার জন্য অপেক্ষা করছি।)",
+      "source_1_text": "Wait",
+      "source_2_text": "for",
+      "source_3_text": "I am waiting for you."
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 9,
+      "col_1_value": "Belong (অন্তর্ভুক্ত হওয়া)",
+      "col_2_value": "to",
+      "col_3_value": "This book belongs to me. (বইটি আমার।)",
+      "source_1_text": "Belong",
+      "source_2_text": "to",
+      "source_3_text": "This book belongs to me."
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 10,
+      "col_1_value": "Proud (গর্বিত)",
+      "col_2_value": "of",
+      "col_3_value": "We are proud of our country. (আমরা দেশ নিয়ে গর্বিত।)",
+      "source_1_text": "Proud",
+      "source_2_text": "of",
+      "source_3_text": "We are proud of our country."
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 11,
+      "col_1_value": "Married (বিবাহিত)",
+      "col_2_value": "to",
+      "col_3_value": "She is married to a doctor. (সে একজন ডাক্তারকে বিয়ে করেছে।)",
+      "source_1_text": "Married",
+      "source_2_text": "to",
+      "source_3_text": "She is married to a doctor."
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 12,
+      "col_1_value": "Famous (বিখ্যাত)",
+      "col_2_value": "for",
+      "col_3_value": "The place is famous for tea. (জায়গাটি চায়ের জন্য বিখ্যাত।)",
+      "source_1_text": "Famous",
+      "source_2_text": "for",
+      "source_3_text": "The place is famous for tea."
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 13,
+      "col_1_value": "Angry (রাগান্বিত)",
+      "col_2_value": "with",
+      "col_3_value": "He is angry with me. (সে আমার ওপর রাগ করেছে।)",
+      "source_1_text": "Angry",
+      "source_2_text": "with",
+      "source_3_text": "He is angry with me."
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 14,
+      "col_1_value": "Full (পূর্ণ)",
+      "col_2_value": "of",
+      "col_3_value": "The glass is full of water. (গ্লাসটি পানিতে পূর্ণ।)",
+      "source_1_text": "Full",
+      "source_2_text": "of",
+      "source_3_text": "The glass is full of water."
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 15,
+      "col_1_value": "Apologize (ক্ষমা চাওয়া)",
+      "col_2_value": "for",
+      "col_3_value": "I apologized for my mistake. (আমি ভুলের জন্য ক্ষমা চেয়েছি।)",
+      "source_1_text": "Apologize",
+      "source_2_text": "for",
+      "source_3_text": "I apologized for my mistake."
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 16,
+      "col_1_value": "Believe (বিশ্বাস করা)",
+      "col_2_value": "in",
+      "col_3_value": "I believe in honesty. (আমি সততায় বিশ্বাস করি।)",
+      "source_1_text": "Believe",
+      "source_2_text": "in",
+      "source_3_text": "I believe in honesty."
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 17,
+      "col_1_value": "Suffer (কষ্ট পাওয়া)",
+      "col_2_value": "from",
+      "col_3_value": "He suffers from fever. (সে জ্বরে ভুগছে।)",
+      "source_1_text": "Suffer",
+      "source_2_text": "from",
+      "source_3_text": "He suffers from fever."
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 18,
+      "col_1_value": "Arrive (পৌঁছানো)",
+      "col_2_value": "at",
+      "col_3_value": "We arrived at school. (আমরা স্কুলে পৌঁছালাম।)",
+      "source_1_text": "Arrive",
+      "source_2_text": "at",
+      "source_3_text": "We arrived at school."
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 19,
+      "col_1_value": "Agree (একমত হওয়া)",
+      "col_2_value": "with",
+      "col_3_value": "I agree with you. (আমি তোমার সঙ্গে একমত।)",
+      "source_1_text": "Agree",
+      "source_2_text": "with",
+      "source_3_text": "I agree with you."
+    },
+    {
+      "lessons_item_id": 18,
+      "sl_id": 20,
+      "col_1_value": "Think (ভাবা)",
+      "col_2_value": "about",
+      "col_3_value": "Think about the answer. (উত্তরটি নিয়ে ভাবো।)",
+      "source_1_text": "Think",
+      "source_2_text": "about",
+      "source_3_text": "Think about the answer."
+    }
+  ]
+}
