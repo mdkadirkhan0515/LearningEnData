@@ -1,0 +1,56 @@
+{
+  "file_id": "lvl1_01",
+  "version": 1,
+  "items": [
+    {
+      "lessons_item_id": 6,
+      "sl_id": 1,
+      "col_1_value": "I (আমি)",
+      "col_2_value": "Personal Pronoun (ব্যক্তিবাচক সর্বনাম)",
+      "col_3_value": "I read a book. (আমি একটি বই পড়ি।)",
+      "source_1_text": "I",
+      "source_2_text": "Personal Pronoun",
+      "source_3_text": "I read a book."
+    },
+    {
+      "lessons_item_id": 8,
+      "sl_id": 1,
+      "col_1_value": "Dhaka (ঢাকা)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "Dhaka is a big city. (ঢাকা একটি বড় শহর।)",
+      "source_1_text": "Dhaka",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "Dhaka is a big city."
+    },
+    {
+      "lessons_item_id": 9,
+      "sl_id": 1,
+      "col_1_value": "Indefinite Article (অনির্দিষ্ট পদাশ্রিত নির্দেশক)",
+      "col_2_value": "A, An — He has an umbrella. (তার একটি ছাতা আছে।)",
+      "col_3_value": null,
+      "source_1_text": "Indefinite Article",
+      "source_2_text": "A, An. He has an umbrella.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 13,
+      "sl_id": 1,
+      "col_1_value": "He (সে - কর্তা)",
+      "col_2_value": "Him (তাকে - কর্ম)",
+      "col_3_value": "His (তার - সম্বন্ধ)",
+      "source_1_text": "He",
+      "source_2_text": "Him",
+      "source_3_text": "His"
+    },
+    {
+      "lessons_item_id": 14,
+      "sl_id": 1,
+      "col_1_value": "I / We (উত্তম পুরুষ)",
+      "col_2_value": "You (মধ্যম পুরুষ)",
+      "col_3_value": "He / She / They (নাম পুরুষ)",
+      "source_1_text": "I, We",
+      "source_2_text": "You",
+      "source_3_text": "He, She, They"
+    }
+  ]
+}
