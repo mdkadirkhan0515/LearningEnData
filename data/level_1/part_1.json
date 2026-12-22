@@ -1,7 +1,8 @@
 {
   "file_id": "lvl1_01",
+  "level_id": 1,
   "version": 1,
-  "items": [
+  "contents_item": [
     {
       "lessons_item_id": 6,
       "sl_id": 1,
