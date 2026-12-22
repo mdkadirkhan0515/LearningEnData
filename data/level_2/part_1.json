@@ -1,17 +1,207 @@
 {
   "file_id": "lvl2_01",
   "level_id": 2,
-  "version": 1,
+  "version": 2,
   "contents_item": [
     {
       "lessons_item_id": 5,
       "sl_id": 1,
       "col_1_value": "I eat rice. (আমি ভাত খাই।)",
-      "col_2_value": "I ate rice. (আমি ভাত খেয়েছিলাম।)",
+      "col_2_value": "I ate rice. (আমি ভাত খেয়েছিলাম।)",
       "col_3_value": "I will eat rice. (আমি ভাত খাব।)",
       "source_1_text": "I eat rice.",
       "source_2_text": "I ate rice.",
       "source_3_text": "I will eat rice."
+    },
+    {
+      "lessons_item_id": 5,
+      "sl_id": 2,
+      "col_1_value": "She reads a book. (সে বই পড়ে।)",
+      "col_2_value": "She read a book. (সে বই পড়েছিল।)",
+      "col_3_value": "She will read a book. (সে বই পড়বে।)",
+      "source_1_text": "She reads a book.",
+      "source_2_text": "She read a book.",
+      "source_3_text": "She will read a book."
+    },
+    {
+      "lessons_item_id": 5,
+      "sl_id": 3,
+      "col_1_value": "They play football. (তারা ফুটবল খেলে।)",
+      "col_2_value": "They played football. (তারা ফুটবল খেলেছিল।)",
+      "col_3_value": "They will play football. (তারা ফুটবল খেলবে।)",
+      "source_1_text": "They play football.",
+      "source_2_text": "They played football.",
+      "source_3_text": "They will play football."
+    },
+    {
+      "lessons_item_id": 5,
+      "sl_id": 4,
+      "col_1_value": "He writes a letter. (সে চিঠি লেখে।)",
+      "col_2_value": "He wrote a letter. (সে চিঠি লিখেছিল।)",
+      "col_3_value": "He will write a letter. (সে চিঠি লিখবে।)",
+      "source_1_text": "He writes a letter.",
+      "source_2_text": "He wrote a letter.",
+      "source_3_text": "He will write a letter."
+    },
+    {
+      "lessons_item_id": 5,
+      "sl_id": 5,
+      "col_1_value": "We go to school. (আমরা স্কুলে যাই।)",
+      "col_2_value": "We went to school. (আমরা স্কুলে গিয়েছিলাম।)",
+      "col_3_value": "We will go to school. (আমরা স্কুলে যাব।)",
+      "source_1_text": "We go to school.",
+      "source_2_text": "We went to school.",
+      "source_3_text": "We will go to school."
+    },
+    {
+      "lessons_item_id": 5,
+      "sl_id": 6,
+      "col_1_value": "I drink water. (আমি পানি পান করি।)",
+      "col_2_value": "I drank water. (আমি পানি পান করেছিলাম।)",
+      "col_3_value": "I will drink water. (আমি পানি পান করব।)",
+      "source_1_text": "I drink water.",
+      "source_2_text": "I drank water.",
+      "source_3_text": "I will drink water."
+    },
+    {
+      "lessons_item_id": 5,
+      "sl_id": 7,
+      "col_1_value": "Birds fly. (পাখিরা ওড়ে।)",
+      "col_2_value": "Birds flew. (পাখিরা উড়েছিল।)",
+      "col_3_value": "Birds will fly. (পাখিরা উড়বে।)",
+      "source_1_text": "Birds fly.",
+      "source_2_text": "Birds flew.",
+      "source_3_text": "Birds will fly."
+    },
+    {
+      "lessons_item_id": 5,
+      "sl_id": 8,
+      "col_1_value": "He helps me. (সে আমাকে সাহায্য করে।)",
+      "col_2_value": "He helped me. (সে আমাকে সাহায্য করেছিল।)",
+      "col_3_value": "He will help me. (সে আমাকে সাহায্য করবে।)",
+      "source_1_text": "He helps me.",
+      "source_2_text": "He helped me.",
+      "source_3_text": "He will help me."
+    },
+    {
+      "lessons_item_id": 5,
+      "sl_id": 9,
+      "col_1_value": "She cooks rice. (সে ভাত রান্না করে।)",
+      "col_2_value": "She cooked rice. (সে ভাত রান্না করেছিল।)",
+      "col_3_value": "She will cook rice. (সে ভাত রান্না করবে।)",
+      "source_1_text": "She cooks rice.",
+      "source_2_text": "She cooked rice.",
+      "source_3_text": "She will cook rice."
+    },
+    {
+      "lessons_item_id": 5,
+      "sl_id": 10,
+      "col_1_value": "The baby cries. (শিশুটি কাঁদে।)",
+      "col_2_value": "The baby cried. (শিশুটি কেঁদেছিল।)",
+      "col_3_value": "The baby will cry. (শিশুটি কাঁদবে।)",
+      "source_1_text": "The baby cries.",
+      "source_2_text": "The baby cried.",
+      "source_3_text": "The baby will cry."
+    },
+    {
+      "lessons_item_id": 5,
+      "sl_id": 11,
+      "col_1_value": "I learn English. (আমি ইংরেজি শিখি।)",
+      "col_2_value": "I learned English. (আমি ইংরেজি শিখেছিলাম।)",
+      "col_3_value": "I will learn English. (আমি ইংরেজি শিখব।)",
+      "source_1_text": "I learn English.",
+      "source_2_text": "I learned English.",
+      "source_3_text": "I will learn English."
+    },
+    {
+      "lessons_item_id": 5,
+      "sl_id": 12,
+      "col_1_value": "They watch TV. (তারা টিভি দেখে।)",
+      "col_2_value": "They watched TV. (তারা টিভি দেখেছিল।)",
+      "col_3_value": "They will watch TV. (তারা টিভি দেখবে।)",
+      "source_1_text": "They watch TV.",
+      "source_2_text": "They watched TV.",
+      "source_3_text": "They will watch TV."
+    },
+    {
+      "lessons_item_id": 5,
+      "sl_id": 13,
+      "col_1_value": "He opens the door. (সে দরজা খোলে।)",
+      "col_2_value": "He opened the door. (সে দরজা খুলেছিল।)",
+      "col_3_value": "He will open the door. (সে দরজা খুলবে।)",
+      "source_1_text": "He opens the door.",
+      "source_2_text": "He opened the door.",
+      "source_3_text": "He will open the door."
+    },
+    {
+      "lessons_item_id": 5,
+      "sl_id": 14,
+      "col_1_value": "We sing a song. (আমরা গান গাই।)",
+      "col_2_value": "We sang a song. (আমরা গান গেয়েছিলাম।)",
+      "col_3_value": "We will sing a song. (আমরা গান গাইব।)",
+      "source_1_text": "We sing a song.",
+      "source_2_text": "We sang a song.",
+      "source_3_text": "We will sing a song."
+    },
+    {
+      "lessons_item_id": 5,
+      "sl_id": 15,
+      "col_1_value": "She buys a pen. (সে কলম কেনে।)",
+      "col_2_value": "She bought a pen. (সে কলম কিনেছিল।)",
+      "col_3_value": "She will buy a pen. (সে কলম কিনবে।)",
+      "source_1_text": "She buys a pen.",
+      "source_2_text": "She bought a pen.",
+      "source_3_text": "She will buy a pen."
+    },
+    {
+      "lessons_item_id": 5,
+      "sl_id": 16,
+      "col_1_value": "I meet my friend. (আমি বন্ধুর সঙ্গে দেখা করি।)",
+      "col_2_value": "I met my friend. (আমি বন্ধুর সঙ্গে দেখা করেছিলাম।)",
+      "col_3_value": "I will meet my friend. (আমি বন্ধুর সঙ্গে দেখা করব।)",
+      "source_1_text": "I meet my friend.",
+      "source_2_text": "I met my friend.",
+      "source_3_text": "I will meet my friend."
+    },
+    {
+      "lessons_item_id": 5,
+      "sl_id": 17,
+      "col_1_value": "He teaches English. (সে ইংরেজি শেখায়।)",
+      "col_2_value": "He taught English. (সে ইংরেজি শিখিয়েছিল।)",
+      "col_3_value": "He will teach English. (সে ইংরেজি শেখাবে।)",
+      "source_1_text": "He teaches English.",
+      "source_2_text": "He taught English.",
+      "source_3_text": "He will teach English."
+    },
+    {
+      "lessons_item_id": 5,
+      "sl_id": 18,
+      "col_1_value": "The sun shines. (সূর্য আলো দেয়।)",
+      "col_2_value": "The sun shone. (সূর্য আলো দিয়েছিল।)",
+      "col_3_value": "The sun will shine. (সূর্য আলো দেবে।)",
+      "source_1_text": "The sun shines.",
+      "source_2_text": "The sun shone.",
+      "source_3_text": "The sun will shine."
+    },
+    {
+      "lessons_item_id": 5,
+      "sl_id": 19,
+      "col_1_value": "She makes tea. (সে চা বানায়।)",
+      "col_2_value": "She made tea. (সে চা বানিয়েছিল।)",
+      "col_3_value": "She will make tea. (সে চা বানাবে।)",
+      "source_1_text": "She makes tea.",
+      "source_2_text": "She made tea.",
+      "source_3_text": "She will make tea."
+    },
+    {
+      "lessons_item_id": 5,
+      "sl_id": 20,
+      "col_1_value": "I know the answer. (আমি উত্তরটি জানি।)",
+      "col_2_value": "I knew the answer. (আমি উত্তরটি জানতাম।)",
+      "col_3_value": "I will know the answer. (আমি উত্তরটি জানব।)",
+      "source_1_text": "I know the answer.",
+      "source_2_text": "I knew the answer.",
+      "source_3_text": "I will know the answer."
     },
     {
       "lessons_item_id": 7,
@@ -24,24 +214,594 @@
       "source_3_text": null
     },
     {
+      "lessons_item_id": 7,
+      "sl_id": 2,
+      "col_1_value": "Interrogative Sentence (প্রশ্নবোধক বাক্য)",
+      "col_2_value": "Are you a student? (তুমি কি শিক্ষার্থী?)",
+      "col_3_value": null,
+      "source_1_text": "Interrogative Sentence",
+      "source_2_text": "Are you a student?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 7,
+      "sl_id": 3,
+      "col_1_value": "Imperative Sentence (আদেশসূচক বাক্য)",
+      "col_2_value": "Please sit down. (দয়া করে বসো।)",
+      "col_3_value": null,
+      "source_1_text": "Imperative Sentence",
+      "source_2_text": "Please sit down.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 7,
+      "sl_id": 4,
+      "col_1_value": "Exclamatory Sentence (বিস্ময়সূচক বাক্য)",
+      "col_2_value": "What a beautiful day! (কী সুন্দর দিন!)",
+      "col_3_value": null,
+      "source_1_text": "Exclamatory Sentence",
+      "source_2_text": "What a beautiful day!",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 7,
+      "sl_id": 5,
+      "col_1_value": "Optative Sentence (প্রার্থনাসূচক বাক্য)",
+      "col_2_value": "May you live long! (তুমি দীর্ঘজীবী হও!)",
+      "col_3_value": null,
+      "source_1_text": "Optative Sentence",
+      "source_2_text": "May you live long!",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 7,
+      "sl_id": 6,
+      "col_1_value": "Affirmative Sentence (হ্যাঁ-বোধক বাক্য)",
+      "col_2_value": "I like mangoes. (আমি আম পছন্দ করি।)",
+      "col_3_value": null,
+      "source_1_text": "Affirmative Sentence",
+      "source_2_text": "I like mangoes.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 7,
+      "sl_id": 7,
+      "col_1_value": "Negative Sentence (না-বোধক বাক্য)",
+      "col_2_value": "I do not like lies. (আমি মিথ্যা পছন্দ করি না।)",
+      "col_3_value": null,
+      "source_1_text": "Negative Sentence",
+      "source_2_text": "I do not like lies.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 7,
+      "sl_id": 8,
+      "col_1_value": "Simple Sentence (সরল বাক্য)",
+      "col_2_value": "He plays football. (সে ফুটবল খেলে।)",
+      "col_3_value": null,
+      "source_1_text": "Simple Sentence",
+      "source_2_text": "He plays football.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 7,
+      "sl_id": 9,
+      "col_1_value": "Complex Sentence (জটিল বাক্য)",
+      "col_2_value": "I know that he is honest. (আমি জানি যে সে সৎ।)",
+      "col_3_value": null,
+      "source_1_text": "Complex Sentence",
+      "source_2_text": "I know that he is honest.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 7,
+      "sl_id": 10,
+      "col_1_value": "Compound Sentence (যৌগিক বাক্য)",
+      "col_2_value": "He came and sat down. (সে এসে বসে পড়ল।)",
+      "col_3_value": null,
+      "source_1_text": "Compound Sentence",
+      "source_2_text": "He came and sat down.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 7,
+      "sl_id": 11,
+      "col_1_value": "Assertive Sentence (বিবৃতিমূলক বাক্য)",
+      "col_2_value": "She is my sister. (সে আমার বোন।)",
+      "col_3_value": null,
+      "source_1_text": "Assertive Sentence",
+      "source_2_text": "She is my sister.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 7,
+      "sl_id": 12,
+      "col_1_value": "Interrogative Sentence (প্রশ্নবোধক বাক্য)",
+      "col_2_value": "Where do you live? (তুমি কোথায় থাকো?)",
+      "col_3_value": null,
+      "source_1_text": "Interrogative Sentence",
+      "source_2_text": "Where do you live?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 7,
+      "sl_id": 13,
+      "col_1_value": "Imperative Sentence (আদেশসূচক বাক্য)",
+      "col_2_value": "Keep quiet. (চুপ থাকো।)",
+      "col_3_value": null,
+      "source_1_text": "Imperative Sentence",
+      "source_2_text": "Keep quiet.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 7,
+      "sl_id": 14,
+      "col_1_value": "Exclamatory Sentence (বিস্ময়সূচক বাক্য)",
+      "col_2_value": "How clever you are! (তুমি কত বুদ্ধিমান!)",
+      "col_3_value": null,
+      "source_1_text": "Exclamatory Sentence",
+      "source_2_text": "How clever you are!",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 7,
+      "sl_id": 15,
+      "col_1_value": "Optative Sentence (প্রার্থনাসূচক বাক্য)",
+      "col_2_value": "May Allah bless you! (আল্লাহ তোমার মঙ্গল করুন!)",
+      "col_3_value": null,
+      "source_1_text": "Optative Sentence",
+      "source_2_text": "May Allah bless you!",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 7,
+      "sl_id": 16,
+      "col_1_value": "Affirmative Sentence (হ্যাঁ-বোধক বাক্য)",
+      "col_2_value": "They are playing. (তারা খেলছে।)",
+      "col_3_value": null,
+      "source_1_text": "Affirmative Sentence",
+      "source_2_text": "They are playing.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 7,
+      "sl_id": 17,
+      "col_1_value": "Negative Sentence (না-বোধক বাক্য)",
+      "col_2_value": "He cannot swim. (সে সাঁতার কাটতে পারে না।)",
+      "col_3_value": null,
+      "source_1_text": "Negative Sentence",
+      "source_2_text": "He cannot swim.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 7,
+      "sl_id": 18,
+      "col_1_value": "Simple Sentence (সরল বাক্য)",
+      "col_2_value": "Birds fly in the sky. (পাখিরা আকাশে ওড়ে।)",
+      "col_3_value": null,
+      "source_1_text": "Simple Sentence",
+      "source_2_text": "Birds fly in the sky.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 7,
+      "sl_id": 19,
+      "col_1_value": "Complex Sentence (জটিল বাক্য)",
+      "col_2_value": "When it rains, we stay home. (বৃষ্টি হলে আমরা বাড়িতে থাকি।)",
+      "col_3_value": null,
+      "source_1_text": "Complex Sentence",
+      "source_2_text": "When it rains, we stay home.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 7,
+      "sl_id": 20,
+      "col_1_value": "Compound Sentence (যৌগিক বাক্য)",
+      "col_2_value": "I tried hard, but I failed. (আমি চেষ্টা করেছি, কিন্তু ব্যর্থ হয়েছি।)",
+      "col_3_value": null,
+      "source_1_text": "Compound Sentence",
+      "source_2_text": "I tried hard, but I failed.",
+      "source_3_text": null
+    },
+    {
       "lessons_item_id": 16,
       "sl_id": 1,
       "col_1_value": "Good / Honest (ভালো / সৎ)",
       "col_2_value": "Adjective of Quality (গুণবাচক বিশেষণ)",
-      "col_3_value": "She is an honest girl. (সে একজন সৎ মেয়ে।)",
-      "source_1_text": "Good, Honest",
+      "col_3_value": "She is an honest girl. (সে একজন সৎ মেয়ে।)",
+      "source_1_text": "Good / Honest",
       "source_2_text": "Adjective of Quality",
       "source_3_text": "She is an honest girl."
+    },
+    {
+      "lessons_item_id": 16,
+      "sl_id": 2,
+      "col_1_value": "Five (পাঁচ)",
+      "col_2_value": "Adjective of Number (সংখ্যাবাচক বিশেষণ)",
+      "col_3_value": "I have five books. (আমার পাঁচটি বই আছে।)",
+      "source_1_text": "Five",
+      "source_2_text": "Adjective of Number",
+      "source_3_text": "I have five books."
+    },
+    {
+      "lessons_item_id": 16,
+      "sl_id": 3,
+      "col_1_value": "Much (অনেক)",
+      "col_2_value": "Adjective of Quantity (পরিমাণবাচক বিশেষণ)",
+      "col_3_value": "There is much water. (অনেক পানি আছে।)",
+      "source_1_text": "Much",
+      "source_2_text": "Adjective of Quantity",
+      "source_3_text": "There is much water."
+    },
+    {
+      "lessons_item_id": 16,
+      "sl_id": 4,
+      "col_1_value": "This (এই)",
+      "col_2_value": "Demonstrative Adjective (নির্দেশক বিশেষণ)",
+      "col_3_value": "This book is mine. (এই বইটি আমার।)",
+      "source_1_text": "This",
+      "source_2_text": "Demonstrative Adjective",
+      "source_3_text": "This book is mine."
+    },
+    {
+      "lessons_item_id": 16,
+      "sl_id": 5,
+      "col_1_value": "My (আমার)",
+      "col_2_value": "Possessive Adjective (অধিকারসূচক বিশেষণ)",
+      "col_3_value": "My bag is new. (আমার ব্যাগ নতুন।)",
+      "source_1_text": "My",
+      "source_2_text": "Possessive Adjective",
+      "source_3_text": "My bag is new."
+    },
+    {
+      "lessons_item_id": 16,
+      "sl_id": 6,
+      "col_1_value": "Which (কোন)",
+      "col_2_value": "Interrogative Adjective (প্রশ্নবাচক বিশেষণ)",
+      "col_3_value": "Which pen is yours? (কোন কলমটি তোমার?)",
+      "source_1_text": "Which",
+      "source_2_text": "Interrogative Adjective",
+      "source_3_text": "Which pen is yours?"
+    },
+    {
+      "lessons_item_id": 16,
+      "sl_id": 7,
+      "col_1_value": "Beautiful (সুন্দর)",
+      "col_2_value": "Adjective of Quality (গুণবাচক বিশেষণ)",
+      "col_3_value": "It is a beautiful flower. (এটি সুন্দর ফুল।)",
+      "source_1_text": "Beautiful",
+      "source_2_text": "Adjective of Quality",
+      "source_3_text": "It is a beautiful flower."
+    },
+    {
+      "lessons_item_id": 16,
+      "sl_id": 8,
+      "col_1_value": "Several (কয়েকটি)",
+      "col_2_value": "Adjective of Number (সংখ্যাবাচক বিশেষণ)",
+      "col_3_value": "Several students came. (কয়েকজন শিক্ষার্থী এসেছিল।)",
+      "source_1_text": "Several",
+      "source_2_text": "Adjective of Number",
+      "source_3_text": "Several students came."
+    },
+    {
+      "lessons_item_id": 16,
+      "sl_id": 9,
+      "col_1_value": "Little (অল্প)",
+      "col_2_value": "Adjective of Quantity (পরিমাণবাচক বিশেষণ)",
+      "col_3_value": "I have little time. (আমার অল্প সময় আছে।)",
+      "source_1_text": "Little",
+      "source_2_text": "Adjective of Quantity",
+      "source_3_text": "I have little time."
+    },
+    {
+      "lessons_item_id": 16,
+      "sl_id": 10,
+      "col_1_value": "Those (ওগুলো)",
+      "col_2_value": "Demonstrative Adjective (নির্দেশক বিশেষণ)",
+      "col_3_value": "Those houses are tall. (ওই বাড়িগুলো উঁচু।)",
+      "source_1_text": "Those",
+      "source_2_text": "Demonstrative Adjective",
+      "source_3_text": "Those houses are tall."
+    },
+    {
+      "lessons_item_id": 16,
+      "sl_id": 11,
+      "col_1_value": "Your (তোমার)",
+      "col_2_value": "Possessive Adjective (অধিকারসূচক বিশেষণ)",
+      "col_3_value": "Your answer is correct. (তোমার উত্তর সঠিক।)",
+      "source_1_text": "Your",
+      "source_2_text": "Possessive Adjective",
+      "source_3_text": "Your answer is correct."
+    },
+    {
+      "lessons_item_id": 16,
+      "sl_id": 12,
+      "col_1_value": "Whose (কার)",
+      "col_2_value": "Interrogative Adjective (প্রশ্নবাচক বিশেষণ)",
+      "col_3_value": "Whose book is this? (এটি কার বই?)",
+      "source_1_text": "Whose",
+      "source_2_text": "Interrogative Adjective",
+      "source_3_text": "Whose book is this?"
+    },
+    {
+      "lessons_item_id": 16,
+      "sl_id": 13,
+      "col_1_value": "Tall (লম্বা)",
+      "col_2_value": "Adjective of Quality (গুণবাচক বিশেষণ)",
+      "col_3_value": "The tall boy is here. (লম্বা ছেলেটি এখানে।)",
+      "source_1_text": "Tall",
+      "source_2_text": "Adjective of Quality",
+      "source_3_text": "The tall boy is here."
+    },
+    {
+      "lessons_item_id": 16,
+      "sl_id": 14,
+      "col_1_value": "Many (অনেক)",
+      "col_2_value": "Adjective of Number (সংখ্যাবাচক বিশেষণ)",
+      "col_3_value": "Many birds are flying. (অনেক পাখি উড়ছে।)",
+      "source_1_text": "Many",
+      "source_2_text": "Adjective of Number",
+      "source_3_text": "Many birds are flying."
+    },
+    {
+      "lessons_item_id": 16,
+      "sl_id": 15,
+      "col_1_value": "Enough (যথেষ্ট)",
+      "col_2_value": "Adjective of Quantity (পরিমাণবাচক বিশেষণ)",
+      "col_3_value": "We have enough food. (আমাদের যথেষ্ট খাবার আছে।)",
+      "source_1_text": "Enough",
+      "source_2_text": "Adjective of Quantity",
+      "source_3_text": "We have enough food."
+    },
+    {
+      "lessons_item_id": 16,
+      "sl_id": 16,
+      "col_1_value": "That (ওই)",
+      "col_2_value": "Demonstrative Adjective (নির্দেশক বিশেষণ)",
+      "col_3_value": "That tree is old. (ওই গাছটি পুরোনো।)",
+      "source_1_text": "That",
+      "source_2_text": "Demonstrative Adjective",
+      "source_3_text": "That tree is old."
+    },
+    {
+      "lessons_item_id": 16,
+      "sl_id": 17,
+      "col_1_value": "Their (তাদের)",
+            "col_2_value": "Possessive Adjective (অধিকারসূচক বিশেষণ)",
+      "col_3_value": "Their school is nearby. (তাদের স্কুল কাছে।)",
+      "source_1_text": "Their",
+      "source_2_text": "Possessive Adjective",
+      "source_3_text": "Their school is nearby."
+    },
+    {
+      "lessons_item_id": 16,
+      "sl_id": 18,
+      "col_1_value": "What (কী)",
+      "col_2_value": "Interrogative Adjective (প্রশ্নবাচক বিশেষণ)",
+      "col_3_value": "What color do you like? (তুমি কোন রং পছন্দ কর?)",
+      "source_1_text": "What",
+      "source_2_text": "Interrogative Adjective",
+      "source_3_text": "What color do you like?"
+    },
+    {
+      "lessons_item_id": 16,
+      "sl_id": 19,
+      "col_1_value": "Clever (চতুর)",
+      "col_2_value": "Adjective of Quality (গুণবাচক বিশেষণ)",
+      "col_3_value": "The clever fox ran away. (চতুর শিয়ালটি পালাল।)",
+      "source_1_text": "Clever",
+      "source_2_text": "Adjective of Quality",
+      "source_3_text": "The clever fox ran away."
+    },
+    {
+      "lessons_item_id": 16,
+      "sl_id": 20,
+      "col_1_value": "All (সব)",
+      "col_2_value": "Adjective of Number (সংখ্যাবাচক বিশেষণ)",
+      "col_3_value": "All students passed. (সব শিক্ষার্থী পাস করেছে।)",
+      "source_1_text": "All",
+      "source_2_text": "Adjective of Number",
+      "source_3_text": "All students passed."
     },
     {
       "lessons_item_id": 17,
       "sl_id": 1,
       "col_1_value": "Quickly / Slowly (দ্রুত / ধীরে)",
-      "col_2_value": "Adverb of Manner (রীতিবাচক ক্রিয়াবিশেষণ)",
+      "col_2_value": "Adverb of Manner (রীতিবাচক ক্রিয়াবিশেষণ)",
       "col_3_value": "He walks slowly. (সে ধীরে হাঁটে।)",
-      "source_1_text": "Quickly, Slowly",
+      "source_1_text": "Quickly / Slowly",
       "source_2_text": "Adverb of Manner",
       "source_3_text": "He walks slowly."
+    },
+    {
+      "lessons_item_id": 17,
+      "sl_id": 2,
+      "col_1_value": "Very (খুব)",
+      "col_2_value": "Adverb of Degree (মাত্রাবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "She is very kind. (সে খুব দয়ালু।)",
+      "source_1_text": "Very",
+      "source_2_text": "Adverb of Degree",
+      "source_3_text": "She is very kind."
+    },
+    {
+      "lessons_item_id": 17,
+      "sl_id": 3,
+      "col_1_value": "Yesterday (গতকাল)",
+      "col_2_value": "Adverb of Time (সময়বাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "I came yesterday. (আমি গতকাল এসেছিলাম।)",
+      "source_1_text": "Yesterday",
+      "source_2_text": "Adverb of Time",
+      "source_3_text": "I came yesterday."
+    },
+    {
+      "lessons_item_id": 17,
+      "sl_id": 4,
+      "col_1_value": "Here (এখানে)",
+      "col_2_value": "Adverb of Place (স্থানবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "Come here. (এখানে এসো।)",
+      "source_1_text": "Here",
+      "source_2_text": "Adverb of Place",
+      "source_3_text": "Come here."
+    },
+    {
+      "lessons_item_id": 17,
+      "sl_id": 5,
+      "col_1_value": "Always (সবসময়)",
+      "col_2_value": "Adverb of Frequency (ঘটনাবৃত্তিবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "He always studies. (সে সবসময় পড়ে।)",
+      "source_1_text": "Always",
+      "source_2_text": "Adverb of Frequency",
+      "source_3_text": "He always studies."
+    },
+    {
+      "lessons_item_id": 17,
+      "sl_id": 6,
+      "col_1_value": "Carefully (সাবধানে)",
+      "col_2_value": "Adverb of Manner (রীতিবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "Drive carefully. (সাবধানে গাড়ি চালাও।)",
+      "source_1_text": "Carefully",
+      "source_2_text": "Adverb of Manner",
+      "source_3_text": "Drive carefully."
+    },
+    {
+      "lessons_item_id": 17,
+      "sl_id": 7,
+      "col_1_value": "Quite (বেশ)",
+      "col_2_value": "Adverb of Degree (মাত্রাবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "The room is quite large. (ঘরটি বেশ বড়।)",
+      "source_1_text": "Quite",
+      "source_2_text": "Adverb of Degree",
+      "source_3_text": "The room is quite large."
+    },
+    {
+      "lessons_item_id": 17,
+      "sl_id": 8,
+      "col_1_value": "Tomorrow (আগামীকাল)",
+      "col_2_value": "Adverb of Time (সময়বাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "We will meet tomorrow. (আমরা আগামীকাল দেখা করব।)",
+      "source_1_text": "Tomorrow",
+      "source_2_text": "Adverb of Time",
+      "source_3_text": "We will meet tomorrow."
+    },
+    {
+      "lessons_item_id": 17,
+      "sl_id": 9,
+      "col_1_value": "Outside (বাইরে)",
+      "col_2_value": "Adverb of Place (স্থানবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "The children are playing outside. (শিশুরা বাইরে খেলছে।)",
+      "source_1_text": "Outside",
+      "source_2_text": "Adverb of Place",
+      "source_3_text": "The children are playing outside."
+    },
+    {
+      "lessons_item_id": 17,
+      "sl_id": 10,
+      "col_1_value": "Often (প্রায়ই)",
+      "col_2_value": "Adverb of Frequency (ঘটনাবৃত্তিবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "I often read. (আমি প্রায়ই পড়ি।)",
+      "source_1_text": "Often",
+      "source_2_text": "Adverb of Frequency",
+      "source_3_text": "I often read."
+    },
+    {
+      "lessons_item_id": 17,
+      "sl_id": 11,
+      "col_1_value": "Loudly (জোরে)",
+      "col_2_value": "Adverb of Manner (রীতিবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "They spoke loudly. (তারা জোরে কথা বলল।)",
+      "source_1_text": "Loudly",
+      "source_2_text": "Adverb of Manner",
+      "source_3_text": "They spoke loudly."
+    },
+    {
+      "lessons_item_id": 17,
+      "sl_id": 12,
+      "col_1_value": "Almost (প্রায়)",
+      "col_2_value": "Adverb of Degree (মাত্রাবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "The work is almost done. (কাজটি প্রায় শেষ।)",
+      "source_1_text": "Almost",
+      "source_2_text": "Adverb of Degree",
+      "source_3_text": "The work is almost done."
+    },
+    {
+      "lessons_item_id": 17,
+      "sl_id": 13,
+      "col_1_value": "Now (এখন)",
+      "col_2_value": "Adverb of Time (সময়বাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "Start now. (এখন শুরু করো।)",
+      "source_1_text": "Now",
+      "source_2_text": "Adverb of Time",
+      "source_3_text": "Start now."
+    },
+    {
+      "lessons_item_id": 17,
+      "sl_id": 14,
+      "col_1_value": "Everywhere (সব জায়গায়)",
+      "col_2_value": "Adverb of Place (স্থানবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "Flowers grow everywhere. (সব জায়গায় ফুল জন্মায়।)",
+      "source_1_text": "Everywhere",
+      "source_2_text": "Adverb of Place",
+      "source_3_text": "Flowers grow everywhere."
+    },
+    {
+      "lessons_item_id": 17,
+      "sl_id": 15,
+      "col_1_value": "Rarely (কদাচিৎ)",
+      "col_2_value": "Adverb of Frequency (ঘটনাবৃত্তিবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "He rarely comes late. (সে কদাচিৎ দেরি করে আসে।)",
+      "source_1_text": "Rarely",
+      "source_2_text": "Adverb of Frequency",
+      "source_3_text": "He rarely comes late."
+    },
+    {
+      "lessons_item_id": 17,
+      "sl_id": 16,
+      "col_1_value": "Politely (ভদ্রভাবে)",
+      "col_2_value": "Adverb of Manner (রীতিবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "She spoke politely. (সে ভদ্রভাবে কথা বলল।)",
+      "source_1_text": "Politely",
+      "source_2_text": "Adverb of Manner",
+      "source_3_text": "She spoke politely."
+    },
+    {
+      "lessons_item_id": 17,
+      "sl_id": 17,
+      "col_1_value": "Too (অত্যধিক)",
+      "col_2_value": "Adverb of Degree (মাত্রাবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "The tea is too hot. (চা অতিরিক্ত গরম।)",
+      "source_1_text": "Too",
+      "source_2_text": "Adverb of Degree",
+      "source_3_text": "The tea is too hot."
+    },
+    {
+      "lessons_item_id": 17,
+      "sl_id": 18,
+      "col_1_value": "Soon (শিগগির)",
+      "col_2_value": "Adverb of Time (সময়বাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "He will return soon. (সে শিগগির ফিরবে।)",
+      "source_1_text": "Soon",
+      "source_2_text": "Adverb of Time",
+      "source_3_text": "He will return soon."
+    },
+    {
+      "lessons_item_id": 17,
+      "sl_id": 19,
+      "col_1_value": "Nearby (কাছাকাছি)",
+      "col_2_value": "Adverb of Place (স্থানবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "A school is nearby. (কাছেই একটি স্কুল আছে।)",
+      "source_1_text": "Nearby",
+      "source_2_text": "Adverb of Place",
+      "source_3_text": "A school is nearby."
+    },
+    {
+      "lessons_item_id": 17,
+      "sl_id": 20,
+      "col_1_value": "Never (কখনো না)",
+      "col_2_value": "Adverb of Frequency (ঘটনাবৃত্তিবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "Never tell a lie. (কখনো মিথ্যা বলবে না।)",
+      "source_1_text": "Never",
+      "source_2_text": "Adverb of Frequency",
+      "source_3_text": "Never tell a lie."
     }
   ]
 }
