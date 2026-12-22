@@ -11,7 +11,7 @@
       "col_1_header": "present",
       "col_2_header": "past",
       "col_3_header": "past participle",
-      "bucket": "Daily"
+      "bucket": "level 3"
     },
     {
       "id": 2,
@@ -205,123 +205,6 @@
     }
   ],
   "buckets": {
-    "level_1": {
-      "bucket_name": "Level 1",
-      "folder_path": "data/level_1/",
-      "type": "fixed_level",
-      "files": [
-        {
-          "file_id": "lvl1_01",
-          "path": "data/level_1/part_1.json",
-          "version": 1
-        }
-      ],
-      "level_id": 1
-    },
-    "level_2": {
-      "bucket_name": "Level 2",
-      "folder_path": "data/level_2/",
-      "type": "fixed_level",
-      "files": [
-        {
-          "file_id": "lvl2_01",
-          "path": "data/level_2/part_1.json",
-          "version": 1
-        }
-      ],
-      "level_id": 2
-    },
-    "level_3": {
-      "bucket_name": "Level 3",
-      "folder_path": "data/level_3/",
-      "type": "fixed_level",
-      "files": [
-        {
-          "file_id": "lvl3_01",
-          "path": "data/level_3/part_1.json",
-          "version": 1
-        }
-      ],
-      "level_id": 3
-    },
-    "daily": {
-      "bucket_name": "Daily",
-      "folder_path": "data/daily/",
-      "type": "unlimited_levels",
-      "levels": [
-        {
-          "daily_level": 1,
-          "title": "Daily Level 1",
-          "files": [
-            {
-              "file_id": "daily_l1_01",
-              "path": "data/daily/level_1/part_1.json",
-              "version": 1
-            }
-          ],
-          "level_id": 101
-        },
-        {
-          "daily_level": 2,
-          "title": "Daily Level 2",
-          "files": [
-            {
-              "file_id": "daily_l2_01",
-              "path": "data/daily/level_2/part_1.json",
-              "version": 1
-            }
-          ],
-          "level_id": 102
-        },
-        {
-          "daily_level": 3,
-          "title": "Daily Level 3",
-          "files": [
-            {
-              "file_id": "daily_l3_03",
-              "path": "data/daily/level_3/part_1.json",
-              "version": 1
-            }
-          ],
-          "level_id": 103
-        },
-        {
-          "daily_level": 4,
-          "title": "Daily Level 4",
-          "files": [
-            {
-              "file_id": "daily_l4_04",
-              "path": "data/daily/level_4/part_1.json",
-              "version": 1
-            }
-          ],
-          "level_id": 104
-        },
-       {
-          "daily_level": 5,
-          "title": "Daily Level 5",
-          "files": [
-            {
-              "file_id": "daily_l5_05",
-              "path": "data/daily/level_5/part_1.json",
-              "version": 1
-            }
-          ],
-          "level_id": 105
-        },
-         {
-          "daily_level": 6,
-          "title": "Daily Level 6",
-          "files": [
-            {
-              "file_id": "daily_l6_06",
-              "path": "data/daily/level_6/part_1.json",
-              "version": 1
-            }
-          ],
-          "level_id": 106
-        }
-      ]
-    }
+
   }
 }
