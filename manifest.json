@@ -1,0 +1,274 @@
+{
+  "manifest_version": 1,
+  "app_name": "LearningEn",
+  "last_updated": "2026-12-22T06:59:00+06:00",
+  "lessons_item": [
+    {
+      "id": 1,
+      "sl_id": 1,
+      "lessons_text": "Verb",
+      "icon_name": "ic_verb",
+      "col_1_header": "present",
+      "col_2_header": "past",
+      "col_3_header": "past participle",
+      "bucket": "Daily"
+    },
+    {
+      "id": 2,
+      "sl_id": 2,
+      "lessons_text": "Degree",
+      "icon_name": "ic_degree",
+      "col_1_header": "positive",
+      "col_2_header": "comparative",
+      "col_3_header": "superlative",
+      "bucket": "Daily"
+    },
+    {
+      "id": 3,
+      "sl_id": 3,
+      "lessons_text": "Vocabulary",
+      "icon_name": "ic_vocabulary",
+      "col_1_header": "root word",
+      "col_2_header": "synonym",
+      "col_3_header": "antonym",
+      "bucket": "Daily"
+    },
+    {
+      "id": 4,
+      "sl_id": 4,
+      "lessons_text": "Affixes",
+      "icon_name": "ic_affixes",
+      "col_1_header": "root word",
+      "col_2_header": "prefix",
+      "col_3_header": "suffix",
+      "bucket": "Daily"
+    },
+    {
+      "id": 5,
+      "sl_id": 5,
+      "lessons_text": "Tense",
+      "icon_name": "ic_tense",
+      "col_1_header": "present",
+      "col_2_header": "past",
+      "col_3_header": "future",
+      "bucket": "Level 2"
+    },
+    {
+      "id": 6,
+      "sl_id": 6,
+      "lessons_text": "Pronoun",
+      "icon_name": "ic_pronoun",
+      "col_1_header": "pronoun",
+      "col_2_header": "type",
+      "col_3_header": "example",
+      "bucket": "Level 1"
+    },
+    {
+      "id": 7,
+      "sl_id": 7,
+      "lessons_text": "Sentence",
+      "icon_name": "ic_sentence",
+      "col_1_header": "type",
+      "col_2_header": "example",
+      "col_3_header": null,
+      "bucket": "Level 2"
+    },
+    {
+      "id": 8,
+      "sl_id": 8,
+      "lessons_text": "Noun",
+      "icon_name": "ic_noun",
+      "col_1_header": "noun",
+      "col_2_header": "type",
+      "col_3_header": "example",
+      "bucket": "Level 1"
+    },
+    {
+      "id": 9,
+      "sl_id": 9,
+      "lessons_text": "Article",
+      "icon_name": "ic_article",
+      "col_1_header": "type",
+      "col_2_header": "example",
+      "col_3_header": null,
+      "bucket": "Level 1"
+    },
+    {
+      "id": 10,
+      "sl_id": 10,
+      "lessons_text": "Number",
+      "icon_name": "ic_number",
+      "col_1_header": "singular",
+      "col_2_header": "plural",
+      "col_3_header": null,
+      "bucket": "Daily"
+    },
+    {
+      "id": 11,
+      "sl_id": 11,
+      "lessons_text": "WH",
+      "icon_name": "ic_question",
+      "col_1_header": "type",
+      "col_2_header": "example",
+      "col_3_header": null,
+      "bucket": "Level 3"
+    },
+    {
+      "id": 12,
+      "sl_id": 12,
+      "lessons_text": "Modals",
+      "icon_name": "ic_modals",
+      "col_1_header": "type",
+      "col_2_header": "example",
+      "col_3_header": null,
+      "bucket": "Level 3"
+    },
+    {
+      "id": 13,
+      "sl_id": 13,
+      "lessons_text": "Case",
+      "icon_name": "ic_case",
+      "col_1_header": "subject",
+      "col_2_header": "object",
+      "col_3_header": "possessive",
+      "bucket": "Level 1"
+    },
+    {
+      "id": 14,
+      "sl_id": 14,
+      "lessons_text": "Person",
+      "icon_name": "ic_person",
+      "col_1_header": "first person",
+      "col_2_header": "second person",
+      "col_3_header": "third person",
+      "bucket": "Level 1"
+    },
+    {
+      "id": 15,
+      "sl_id": 15,
+      "lessons_text": "Gender",
+      "icon_name": "ic_gender",
+      "col_1_header": "masculine",
+      "col_2_header": "feminine",
+      "col_3_header": null,
+      "bucket": "Daily"
+    },
+    {
+      "id": 16,
+      "sl_id": 16,
+      "lessons_text": "Adjective",
+      "icon_name": "ic_adjective",
+      "col_1_header": "adjective",
+      "col_2_header": "type",
+      "col_3_header": "example",
+      "bucket": "Level 2"
+    },
+    {
+      "id": 17,
+      "sl_id": 17,
+      "lessons_text": "Adverb",
+      "icon_name": "ic_adverb",
+      "col_1_header": "adverb",
+      "col_2_header": "type",
+      "col_3_header": "example",
+      "bucket": "Level 2"
+    },
+    {
+      "id": 18,
+      "sl_id": 18,
+      "lessons_text": "Preposition",
+      "icon_name": "ic_preposition",
+      "col_1_header": "word",
+      "col_2_header": "preposition",
+      "col_3_header": "example",
+      "bucket": "Daily"
+    },
+    {
+      "id": 19,
+      "sl_id": 19,
+      "lessons_text": "Voice",
+      "icon_name": "ic_voice",
+      "col_1_header": "active",
+      "col_2_header": "passive",
+      "col_3_header": null,
+      "bucket": "Level 3"
+    },
+    {
+      "id": 20,
+      "sl_id": 20,
+      "lessons_text": "Narration",
+      "icon_name": "ic_narration",
+      "col_1_header": "direct",
+      "col_2_header": "indirect",
+      "col_3_header": null,
+      "bucket": "Level 3"
+    }
+  ],
+  "buckets": {
+    "level_1": {
+      "bucket_name": "Level 1",
+      "folder_path": "data/level_1/",
+      "type": "fixed_level",
+      "files": [
+        {
+          "file_id": "lvl1_01",
+          "path": "data/level_1/part_1.json",
+          "version": 1
+        }
+      ]
+    },
+    "level_2": {
+      "bucket_name": "Level 2",
+      "folder_path": "data/level_2/",
+      "type": "fixed_level",
+      "files": [
+        {
+          "file_id": "lvl2_01",
+          "path": "data/level_2/part_1.json",
+          "version": 1
+        }
+      ]
+    },
+    "level_3": {
+      "bucket_name": "Level 3",
+      "folder_path": "data/level_3/",
+      "type": "fixed_level",
+      "files": [
+        {
+          "file_id": "lvl3_01",
+          "path": "data/level_3/part_1.json",
+          "version": 1
+        }
+      ]
+    },
+    "daily": {
+      "bucket_name": "Daily",
+      "folder_path": "data/daily/",
+      "type": "unlimited_levels",
+      "levels": [
+        {
+          "daily_level": 1,
+          "title": "Daily Level 1",
+          "files": [
+            {
+              "file_id": "daily_l1_01",
+              "path": "data/daily/level_1/part_1.json",
+              "version": 1
+            }
+          ]
+        },
+        {
+          "daily_level": 2,
+          "title": "Daily Level 2",
+          "files": [
+            {
+              "file_id": "daily_l2_01",
+              "path": "data/daily/level_2/part_1.json",
+              "version": 1
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
