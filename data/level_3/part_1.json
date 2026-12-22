@@ -1,0 +1,47 @@
+{
+  "file_id": "lvl3_01",
+  "level_id": 3,
+  "version": 1,
+  "contents_item": [
+    {
+      "lessons_item_id": 11,
+      "sl_id": 1,
+      "col_1_value": "What (কী)",
+      "col_2_value": "What is your name? (তোমার নাম কী?)",
+      "col_3_value": null,
+      "source_1_text": "What",
+      "source_2_text": "What is your name?",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 12,
+      "sl_id": 1,
+      "col_1_value": "Can — Ability (সক্ষমতা)",
+      "col_2_value": "I can swim well. (আমি ভালো সাঁতার কাটতে পারি।)",
+      "col_3_value": null,
+      "source_1_text": "Can, Ability",
+      "source_2_text": "I can swim well.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 19,
+      "sl_id": 1,
+      "col_1_value": "He writes a letter. (সে একটি চিঠি লেখে।)",
+      "col_2_value": "A letter is written by him. (তার দ্বারা একটি চিঠি লেখা হয়।)",
+      "col_3_value": null,
+      "source_1_text": "He writes a letter.",
+      "source_2_text": "A letter is written by him.",
+      "source_3_text": null
+    },
+    {
+      "lessons_item_id": 20,
+      "sl_id": 1,
+      "col_1_value": "He said, \"I am happy.\"",
+      "col_2_value": "He said that he was happy.",
+      "col_3_value": null,
+      "source_1_text": "He said, I am happy.",
+      "source_2_text": "He said that he was happy.",
+      "source_3_text": null
+    }
+  ]
+}
