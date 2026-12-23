@@ -1,7 +1,9 @@
 {
-  "file_id": "daily_l1_01",
+  "bucket": "daily",
   "level_id": 101,
-  "version": 2,
+  "version": 1,
+  "file_type": "content",
+  "last_synced_at": "2026-12-22T23:12:00+06:00",
   "contents_item": [
     {
       "lessons_item_id": 1,
