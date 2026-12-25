@@ -1,5 +1,5 @@
 {
-  "manifest_version": 2,
+  "manifest_version": 3,
   "app_name": "LearningEn",
   "last_updated": "2026-12-22T09:00:00+06:00",
   "lessons_item": [
@@ -51,7 +51,7 @@
       "col_1_header": "present",
       "col_2_header": "past",
       "col_3_header": "future",
-      "bucket": "level 2"
+      "bucket": "level 4"
     },
     {
       "id": 6,
@@ -71,7 +71,7 @@
       "col_1_header": "type",
       "col_2_header": "example",
       "col_3_header": null,
-      "bucket": "level 2"
+      "bucket": "level 4"
     },
     {
       "id": 8,
