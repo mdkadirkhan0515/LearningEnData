@@ -9,7 +9,7 @@
     {
       "sl_id": 1,
       "lessons_text": "Pronoun",
-      "icon_name": "Person",
+      "icon_name": "Face",
       "col_1_header": "pronoun",
       "col_2_header": "type",
       "col_3_header": "example",
@@ -27,7 +27,7 @@
     {
       "sl_id": 3,
       "lessons_text": "Article",
-      "icon_name": "TextFields",
+      "icon_name": "Article",
       "col_1_header": "type",
       "col_2_header": "example",
       "col_3_header": null,
@@ -72,7 +72,7 @@
     {
       "sl_id": 3,
       "lessons_text": "Sentence",
-      "icon_name": "Notes",
+      "icon_name": "Subject",
       "col_1_header": "type",
       "col_2_header": "example",
       "col_3_header": null,
