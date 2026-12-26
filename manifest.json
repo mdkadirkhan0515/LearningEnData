@@ -45,7 +45,7 @@
     },
     {
       "id": 5,
-      "sl_id": 5,
+      "sl_id": 1,
       "lessons_text": "Tense",
       "icon_name": "Schedule",
       "col_1_header": "present",
@@ -55,7 +55,7 @@
     },
     {
       "id": 6,
-      "sl_id": 6,
+      "sl_id": 1,
       "lessons_text": "Pronoun",
       "icon_name": "Person",
       "col_1_header": "pronoun",
@@ -65,7 +65,7 @@
     },
     {
       "id": 7,
-      "sl_id": 7,
+      "sl_id": 2,
       "lessons_text": "Sentence",
       "icon_name": "Notes",
       "col_1_header": "type",
@@ -75,7 +75,7 @@
     },
     {
       "id": 8,
-      "sl_id": 8,
+      "sl_id": 2,
       "lessons_text": "Noun",
       "icon_name": "Label",
       "col_1_header": "noun",
@@ -85,7 +85,7 @@
     },
     {
       "id": 9,
-      "sl_id": 9,
+      "sl_id": 3,
       "lessons_text": "Article",
       "icon_name": "TextFields",
       "col_1_header": "type",
@@ -95,7 +95,7 @@
     },
     {
       "id": 10,
-      "sl_id": 10,
+      "sl_id": 5,
       "lessons_text": "Number",
       "icon_name": "Pin",
       "col_1_header": "singular",
@@ -105,7 +105,7 @@
     },
     {
       "id": 11,
-      "sl_id": 11,
+      "sl_id": 1,
       "lessons_text": "WH",
       "icon_name": "HelpOutline",
       "col_1_header": "type",
@@ -115,7 +115,7 @@
     },
     {
       "id": 12,
-      "sl_id": 12,
+      "sl_id": 2,
       "lessons_text": "Modals",
       "icon_name": "Tune",
       "col_1_header": "type",
@@ -125,7 +125,7 @@
     },
     {
       "id": 13,
-      "sl_id": 13,
+      "sl_id": 4,
       "lessons_text": "Case",
       "icon_name": "AccountTree",
       "col_1_header": "subject",
@@ -135,7 +135,7 @@
     },
     {
       "id": 14,
-      "sl_id": 14,
+      "sl_id": 5,
       "lessons_text": "Person",
       "icon_name": "Groups",
       "col_1_header": "first person",
@@ -145,7 +145,7 @@
     },
     {
       "id": 15,
-      "sl_id": 15,
+      "sl_id": 6,
       "lessons_text": "Gender",
       "icon_name": "Wc",
       "col_1_header": "masculine",
@@ -155,7 +155,7 @@
     },
     {
       "id": 16,
-      "sl_id": 16,
+      "sl_id": 3,
       "lessons_text": "Adjective",
       "icon_name": "AutoAwesome",
       "col_1_header": "adjective",
@@ -165,7 +165,7 @@
     },
     {
       "id": 17,
-      "sl_id": 17,
+      "sl_id": 4,
       "lessons_text": "Adverb",
       "icon_name": "Speed",
       "col_1_header": "adverb",
@@ -175,7 +175,7 @@
     },
     {
       "id": 18,
-      "sl_id": 18,
+      "sl_id": 7,
       "lessons_text": "Preposition",
       "icon_name": "CompareArrows",
       "col_1_header": "word",
@@ -185,7 +185,7 @@
     },
     {
       "id": 19,
-      "sl_id": 19,
+      "sl_id": 3,
       "lessons_text": "Voice",
       "icon_name": "RecordVoiceOver",
       "col_1_header": "active",
@@ -195,7 +195,7 @@
     },
     {
       "id": 20,
-      "sl_id": 20,
+      "sl_id": 4,
       "lessons_text": "Narration",
       "icon_name": "Forum",
       "col_1_header": "direct",
