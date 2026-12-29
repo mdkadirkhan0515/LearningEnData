@@ -303,15 +303,15 @@
           "level_id": 103,
           "files": [
             {
-              "path": "data/daily/level_2/part_1.json",
+              "path": "data/daily/level_3/part_1.json",
               "version": 1
             },
             {
-              "path": "data/daily/level_2/part_2.json",
+              "path": "data/daily/level_3/part_2.json",
               "version": 2
             },
             {
-              "path": "data/daily/level_2/part_3.json",
+              "path": "data/daily/level_3/part_3.json",
               "version": 3
             }
           ]
@@ -320,15 +320,15 @@
           "level_id": 104,
           "files": [
             {
-              "path": "data/daily/level_2/part_1.json",
+              "path": "data/daily/level_4/part_1.json",
               "version": 1
             },
             {
-              "path": "data/daily/level_2/part_2.json",
+              "path": "data/daily/level_4/part_2.json",
               "version": 2
             },
             {
-              "path": "data/daily/level_2/part_3.json",
+              "path": "data/daily/level_4/part_3.json",
               "version": 3
             }
           ]
