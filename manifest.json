@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "last_synced_at": "2026-12-28T17:09:00+06:00",
+  "last_synced_at": "2026-12-30T07:52:27.636917+06:00",
   "bucket": null,
   "level_id": null,
   "file_type": "manifest",
@@ -208,130 +208,65 @@
     }
   ],
   "buckets": {
+    "daily": {
+      "bucket_name": "Daily",
+      "folder_path": "data/daily/",
+      "type": "daily",
+      "levels": [
+        {
+          "level_id": 101,
+          "folder_path": "data/daily/level_101/",
+          "files": [
+            {
+              "path": "data/daily/level_101/part_1.json",
+              "version": 1,
+              "last_synced_at": "2026-12-30T07:52:27.636832+06:00"
+            },
+            {
+              "path": "data/daily/level_101/part_2.json",
+              "version": 1,
+              "last_synced_at": "2026-12-30T07:52:27.636906+06:00"
+            }
+          ]
+        }
+      ]
+    },
     "level 1": {
-      "bucket": "level 1",
+      "bucket_name": "Level 1",
+      "folder_path": "data/level_1/",
+      "type": "fixed_level",
       "level_id": 1,
       "files": [
         {
           "path": "data/level_1/part_1.json",
-          "version": 1
-        },
-        {
-          "path": "data/level_1/part_2.json",
-          "version": 2
-        },
-        {
-          "path": "data/level_1/part_3.json",
-          "version": 3
+          "version": 1,
+          "last_synced_at": "2026-12-30T07:52:27.586490+06:00"
         }
       ]
     },
     "level 2": {
-      "bucket": "level 2",
+      "bucket_name": "Level 2",
+      "folder_path": "data/level_2/",
+      "type": "fixed_level",
       "level_id": 2,
       "files": [
         {
           "path": "data/level_2/part_1.json",
-          "version": 1
-        },
-        {
-          "path": "data/level_2/part_2.json",
-          "version": 2
-        },
-        {
-          "path": "data/level_2/part_3.json",
-          "version": 3
+          "version": 1,
+          "last_synced_at": "2026-12-30T07:52:27.602504+06:00"
         }
       ]
     },
     "level 3": {
-      "bucket": "level 3",
+      "bucket_name": "Level 3",
+      "folder_path": "data/level_3/",
+      "type": "fixed_level",
       "level_id": 3,
       "files": [
         {
           "path": "data/level_3/part_1.json",
-          "version": 1
-        },
-        {
-          "path": "data/level_3/part_2.json",
-          "version": 2
-        },
-        {
-          "path": "data/level_3/part_3.json",
-          "version": 3
-        }
-      ]
-    },
-    "daily": {
-      "bucket": "daily",
-      "levels": [
-        {
-          "level_id": 101,
-          "files": [
-            {
-              "path": "data/daily/level_1/part_1.json",
-              "version": 1
-            },
-            {
-              "path": "data/daily/level_1/part_2.json",
-              "version": 2
-            },
-            {
-              "path": "data/daily/level_1/part_3.json",
-              "version": 3
-            }
-          ]
-        },
-        {
-          "level_id": 102,
-          "files": [
-            {
-              "path": "data/daily/level_2/part_1.json",
-              "version": 1
-            },
-            {
-              "path": "data/daily/level_2/part_2.json",
-              "version": 2
-            },
-            {
-              "path": "data/daily/level_2/part_3.json",
-              "version": 3
-            }
-          ]
-        },
-                {
-          "level_id": 103,
-          "files": [
-            {
-              "path": "data/daily/level_3/part_1.json",
-              "version": 1
-            },
-            {
-              "path": "data/daily/level_3/part_2.json",
-              "version": 2
-            },
-            {
-              "path": "data/daily/level_3/part_3.json",
-              "version": 3
-            }
-          ]
-          },
-                {
-          "level_id": 104,
-          "files": [
-            {
-              "path": "data/daily/level_4/part_1.json",
-              "version": 1
-            },
-            {
-              "path": "data/daily/level_4/part_2.json",
-              "version": 2
-            },
-            {
-              "path": "data/daily/level_4/part_3.json",
-              "version": 3
-            }
-          ]
+          "version": 1,
+          "last_synced_at": "2026-12-30T07:52:27.615954+06:00"
         }
       ]
     }
